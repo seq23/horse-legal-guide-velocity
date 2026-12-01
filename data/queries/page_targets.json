@@ -2011,10 +2011,13 @@
     "primary_query": "How should someone compare horse owner liability vs trainer liability in an equine legal situation?",
     "supporting_queries": [
       "How should someone compare horse owner liability vs trainer liability in an equine legal situation?",
-      "Horse Owner Liability vs Trainer Liability"
+      "Horse Owner Liability vs Trainer Liability",
+      "Equine Liability: What Horse Business Owners Need to Know — what should I know?",
+      "Equine Liability: What Horse Business Owners Need to Know"
     ],
     "source_signal_ids": [
-      "sig_horse-owner-liability-vs-trainer-liability_0069"
+      "sig_horse-owner-liability-vs-trainer-liability_0069",
+      "youtube_search_comments_equine-liability-what-horse-business-owners-need-to-_9b64550f"
     ],
     "normalized_ids": [
       "norm_0069_horse-owner-liability-vs-trainer-liability"
@@ -2022,7 +2025,8 @@
     "provenance_status": "source_backed",
     "ingestion_priority": "aggressive_rewrite",
     "content_rewrite_rule": "replace_70_to_85_percent_visible_content_with_signal_driven_sections",
-    "accordion_policy": "faq_only_or_secondary_explanations; never hide primary query, signal block, quick answer, or main explanation"
+    "accordion_policy": "faq_only_or_secondary_explanations; never hide primary query, signal block, quick answer, or main explanation",
+    "signal_score": 0.65
   },
   {
     "page_id": "insurance-certificate-vs-actual-policy-coverage",
