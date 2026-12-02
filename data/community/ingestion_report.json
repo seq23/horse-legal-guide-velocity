@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-01T04:54:13.370Z",
-  "total_signals": 4609,
+  "generated_at": "2026-12-02T12:36:52.515Z",
+  "total_signals": 4610,
   "signals_by_source": {
     "reddit_equestrian": 2333,
     "reddit_horses": 727,
@@ -14,27 +14,27 @@
     "reddit_legaladvice": 262,
     "reddit_smallbusiness": 263,
     "reddit_farming_ranching": 143,
-    "forum_horse_and_hound": 108
+    "forum_horse_and_hound": 109
   },
   "signals_by_platform": {
     "reddit": 3728,
-    "equestrian_forums": 174,
+    "equestrian_forums": 175,
     "google_paa": 148,
     "serp_competitors": 217,
     "youtube": 284,
     "instagram": 29,
     "quora": 29
   },
-  "normalized_count": 1944,
+  "normalized_count": 1945,
   "duplicates_collapsed": 2665,
   "pages_created": 0,
   "pages_strengthened": 291,
   "rejected_signals": 0,
-  "pending_owner_review": 1647,
+  "pending_owner_review": 1648,
   "top_clusters": [
     {
       "name": "state-specific",
-      "count": 985
+      "count": 986
     },
     {
       "name": "boarding-training-and-barn-operations",
@@ -108,7 +108,7 @@
     },
     {
       "name": "forum_horse_and_hound",
-      "count": 108
+      "count": 109
     },
     {
       "name": "forum_the_horse_forum",
@@ -154,7 +154,7 @@
       "platform": "reddit",
       "status": "blocked_source",
       "count": 0,
-      "error": "Reddit refused 8 of 8 attempt(s) for reddit_smallbusiness (HTTP 429/403). Reddit public access is blocked for this pipeline; no app credential is available."
+      "error": "Reddit refused 7 of 8 attempt(s) for reddit_smallbusiness (HTTP 403/429). Reddit public access is blocked for this pipeline; no app credential is available."
     },
     {
       "source_key": "reddit_farming_ranching",
@@ -179,13 +179,14 @@
       "source_key": "forum_horse_and_hound",
       "platform": "equestrian_forums",
       "status": "success_with_data",
-      "count": 11
+      "count": 9
     },
     {
       "source_key": "google_paa_manual_or_provider",
       "platform": "google_paa",
-      "status": "success_with_data",
-      "count": 16
+      "status": "timed_out",
+      "count": 0,
+      "error": "source timeout after 25000ms"
     },
     {
       "source_key": "serp_competitor_research",
@@ -197,8 +198,8 @@
     {
       "source_key": "youtube_search_comments",
       "platform": "youtube",
-      "status": "success_with_data",
-      "count": 40
+      "status": "success_empty",
+      "count": 0
     },
     {
       "source_key": "instagram_public_social_framing",
@@ -29759,6 +29760,19 @@
       "llm_bait_phrase": "Boarding On Insanity | Full Documentary with Dr Gabor Maté, Nick Duffell \\u0026 Joy Schaverien",
       "source_signal_ids": [
         "youtube_search_comments_boarding-on-insanity-full-documentary-with-dr-gabor-_8392d9cd"
+      ]
+    },
+    {
+      "approval_id": "approval_1944_horse-refusing-to-move-but-barely-lame",
+      "type": "new_page_or_cluster",
+      "status": "pending",
+      "normalized_id": "norm_4609_cac27d5650",
+      "proposed_slug": "/faq/horse-refusing-to-move-but-barely-lame/",
+      "cluster": "state-specific",
+      "question": "Horse refusing to move but barely lame — what should I know?",
+      "llm_bait_phrase": "Horse refusing to move but barely lame",
+      "source_signal_ids": [
+        "forum_horse_and_hound_horse-refusing-to-move-but-barely-lame-https-forums-_fd8725e0"
       ]
     }
   ]

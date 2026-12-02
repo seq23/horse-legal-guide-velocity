@@ -48682,6 +48682,31 @@
     "reason": "The page answers this question (shares liabi, owner)."
   },
   {
+    "queue_id": "queue_1944_horse-refusing-to-move-but-barely-lame",
+    "normalized_id": "norm_4609_cac27d5650",
+    "action": "hold_for_owner_review",
+    "source_signal_ids": [
+      "forum_horse_and_hound_horse-refusing-to-move-but-barely-lame-https-forums-_fd8725e0"
+    ],
+    "preserved_query": "Horse refusing to move but barely lame — what should I know?",
+    "normalized_query": "Horse refusing to move but barely lame — what should I know?",
+    "llm_bait_phrase": "Horse refusing to move but barely lame",
+    "cluster": "state-specific",
+    "intent_type": "faq",
+    "signal_score": 0.9,
+    "match_evidence": {
+      "best_page": "/faq/what-happens-if-a-horse-becomes-lame-after-sale/",
+      "shared_terms": [
+        "lame"
+      ],
+      "question_coverage": 0.24,
+      "page_coverage": 0.408
+    },
+    "mapped_slug": "/faq/horse-refusing-to-move-but-barely-lame/",
+    "status": "pending_owner_review",
+    "reason": "No existing page answers this question; queued as a new page for owner review."
+  },
+  {
     "queue_id": "queue_requeued_horse-lease-agreement",
     "requeued_id": "requeued_horse-lease-agreement",
     "action": "hold_for_owner_review",
