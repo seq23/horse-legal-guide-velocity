@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "updated_on": "2026-11-24",
-  "gsc_window": "2026-10-25..2026-11-21",
+  "updated_on": "2026-12-02",
+  "gsc_window": "2026-11-02..2026-11-29",
   "rule": "pages: strengthened pages with the date each was strengthened (from strengthening.json). pending: qualifying families with no strengthening yet and the date each first qualified. skipped: qualifying families that are not strengthened, with the reason and the date first recorded.",
   "pages": [
     {
@@ -89,21 +89,45 @@
   ],
   "pending": [
     {
+      "family": "horse sale contract @ /questions/horse-bill-of-sale-template/",
+      "page": "/questions/horse-bill-of-sale-template/",
+      "qualified_on": "2026-12-02",
+      "impressions": 29
+    },
+    {
       "family": "equestrian brand protection @ /compare/use-of-image-rights-vs-copyright-ownership/",
       "page": "/compare/use-of-image-rights-vs-copyright-ownership/",
       "qualified_on": "2026-11-21",
-      "impressions": 7
+      "impressions": 19
     },
     {
-      "family": "horse sale contract @ /faq/what-happens-if-a-horse-is-misrepresented-in-a-sale/",
-      "page": "/faq/what-happens-if-a-horse-is-misrepresented-in-a-sale/",
-      "qualified_on": "2026-11-24",
-      "impressions": 7
+      "family": "horse lease agreement @ /questions/lease-to-own-horse-contract-agreement/",
+      "page": "/questions/lease-to-own-horse-contract-agreement/",
+      "qualified_on": "2026-12-02",
+      "impressions": 3
+    },
+    {
+      "family": "horse sale contract @ /questions/horse-sale-contract-with-buy-back/",
+      "page": "/questions/horse-sale-contract-with-buy-back/",
+      "qualified_on": "2026-12-02",
+      "impressions": 3
+    },
+    {
+      "family": "horse sale contract @ /questions/horse-sale-contract-with-first-right-of-refusal/",
+      "page": "/questions/horse-sale-contract-with-first-right-of-refusal/",
+      "qualified_on": "2026-12-02",
+      "impressions": 2
     },
     {
       "family": "topic:compare @ /compare/release-of-claims-vs-settlement-agreement/",
       "page": "/compare/release-of-claims-vs-settlement-agreement/",
       "qualified_on": "2026-11-24",
+      "impressions": 2
+    },
+    {
+      "family": "horse sale contract @ /questions/horse-sale-agreement-first-right-of-refusal/",
+      "page": "/questions/horse-sale-agreement-first-right-of-refusal/",
+      "qualified_on": "2026-12-02",
       "impressions": 2
     },
     {
@@ -117,7 +141,53 @@
       "page": "/hubs/therapeutic-riding-and-hipaa/",
       "qualified_on": "2026-11-24",
       "impressions": 1
+    },
+    {
+      "family": "topic:questions @ /questions/legalities-of-returning-a-horse/",
+      "page": "/questions/legalities-of-returning-a-horse/",
+      "qualified_on": "2026-12-02",
+      "impressions": 1
+    },
+    {
+      "family": "equine liability @ /liability/do-i-need-insurance-for-my-horse-business/",
+      "page": "/liability/do-i-need-insurance-for-my-horse-business/",
+      "qualified_on": "2026-12-02",
+      "impressions": 1
+    },
+    {
+      "family": "horse sale contract @ /questions/horse-bill-of-sale-with-buy-back-clause/",
+      "page": "/questions/horse-bill-of-sale-with-buy-back-clause/",
+      "qualified_on": "2026-12-02",
+      "impressions": 1
     }
   ],
-  "skipped": []
+  "skipped": [
+    {
+      "family": "equestrian franchise @ /business/how-to-start-a-horse-retail-business/",
+      "page": "/business/how-to-start-a-horse-retail-business/",
+      "status": "intent_mismatch",
+      "reason": "query intent franchise_purchase vs page intent business_formation; strengthening /business/how-to-start-a-horse-retail-business/ for it would blur the page. A new page for it is a content-lane decision (the query is now measured, so the publishing freeze lets it through).",
+      "impressions": 42,
+      "weighted_position": 30.4,
+      "recorded_on": "2026-12-02"
+    },
+    {
+      "family": "index @ /faq/",
+      "page": "/faq/",
+      "status": "no_answer_page",
+      "reason": "lands on /faq/, a index page that lists other pages; no single-answer page there serves \"index\"",
+      "impressions": 4,
+      "weighted_position": 5.8,
+      "recorded_on": "2026-12-02"
+    },
+    {
+      "family": "horse sale contract @ /questions/legalities-of-returning-a-horse/",
+      "page": "/questions/legalities-of-returning-a-horse/",
+      "status": "intent_mismatch",
+      "reason": "query intent sale_contract vs page intent topic:questions; strengthening /questions/legalities-of-returning-a-horse/ for it would blur the page. A new page for it is a content-lane decision (the query is now measured, so the publishing freeze lets it through).",
+      "impressions": 2,
+      "weighted_position": 1,
+      "recorded_on": "2026-12-02"
+    }
+  ]
 }

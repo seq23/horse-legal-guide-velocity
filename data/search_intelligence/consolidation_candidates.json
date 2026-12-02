@@ -1,25 +1,25 @@
 {
   "schema_version": "1.0",
   "status": "LIST_ONLY_NO_REDIRECTS",
-  "gsc_window": "2026-10-25..2026-11-21",
-  "coverage_collected_at": "2026-11-24T23:56:11.247Z",
+  "gsc_window": "2026-11-02..2026-11-29",
+  "coverage_collected_at": "2026-12-02T13:09:40.327Z",
   "rule": "Sitemap leaf pages with 0 impressions in the 28-day export and fewer than 800 visible words in the built page. Nothing is redirected or removed by this file.",
   "thin_word_threshold": 800,
   "sitemap_url_count": 363,
-  "candidate_count": 214,
+  "candidate_count": 222,
   "candidates_by_hub": {
-    "none": 22,
-    "/hubs/equine-business-formation/": 15,
+    "none": 21,
+    "/hubs/equine-business-formation/": 16,
     "/hubs/horse-lease-and-trial/": 18,
     "/hubs/real-property-and-leases/": 3,
-    "/hubs/intellectual-property-and-brand/": 16,
+    "/hubs/intellectual-property-and-brand/": 15,
     "/hubs/demand-letters-and-disputes/": 21,
-    "/hubs/horse-sale-and-purchase/": 44,
-    "/hubs/boarding-training-and-barn-operations/": 29,
+    "/hubs/horse-sale-and-purchase/": 46,
+    "/hubs/boarding-training-and-barn-operations/": 33,
     "/hubs/emotional-am-i-screwed/": 9,
-    "/hubs/liability-waivers-insurance/": 25,
+    "/hubs/liability-waivers-insurance/": 27,
     "/hubs/therapeutic-riding-and-hipaa/": 4,
-    "/hubs/state-specific/": 8
+    "/hubs/state-specific/": 9
   },
   "candidates": [
     {
@@ -37,14 +37,6 @@
       "coverage_state": "Crawled - currently not indexed",
       "fold_into": "/hubs/equine-business-formation/",
       "fold_basis": "page target cluster equine-business-formation"
-    },
-    {
-      "route": "/scenario/a-horse-lease-allows-use-but-not-showing-what-happens-if-the-horse-was-shown/",
-      "word_count": 361,
-      "impressions_28d": 0,
-      "coverage_state": "Submitted and indexed",
-      "fold_into": "/hubs/horse-lease-and-trial/",
-      "fold_basis": "page target cluster horse-lease-and-trial"
     },
     {
       "route": "/scenario/a-horse-lease-ended-early-what-issues-usually-come-up/",
@@ -274,7 +266,7 @@
       "route": "/faq/what-terms-decide-who-pays-after-a-lease-horse-dispute/",
       "word_count": 397,
       "impressions_28d": 0,
-      "coverage_state": "Crawled - currently not indexed",
+      "coverage_state": "Submitted and indexed",
       "fold_into": "/hubs/horse-lease-and-trial/",
       "fold_basis": "page target cluster horse-lease-and-trial"
     },
@@ -551,6 +543,14 @@
       "fold_basis": "page target cluster liability-waivers-insurance"
     },
     {
+      "route": "/business/do-i-need-an-llc-to-start-a-horse-business/",
+      "word_count": 415,
+      "impressions_28d": 0,
+      "coverage_state": "Crawled - currently not indexed",
+      "fold_into": "/hubs/equine-business-formation/",
+      "fold_basis": "page target cluster equine-business-formation"
+    },
+    {
       "route": "/compare/equine-activity-statute-vs-negligence-claim/",
       "word_count": 415,
       "impressions_28d": 0,
@@ -562,7 +562,7 @@
       "route": "/faq/what-documents-matter-most-when-a-waiver-is-tested-after-an-injury/",
       "word_count": 415,
       "impressions_28d": 0,
-      "coverage_state": "Crawled - currently not indexed",
+      "coverage_state": "Submitted and indexed",
       "fold_into": "/hubs/liability-waivers-insurance/",
       "fold_basis": "page target cluster liability-waivers-insurance"
     },
@@ -605,14 +605,6 @@
       "coverage_state": "Crawled - currently not indexed",
       "fold_into": "/hubs/demand-letters-and-disputes/",
       "fold_basis": "page target cluster demand-letters-and-disputes"
-    },
-    {
-      "route": "/business/how-to-start-a-boarding-barn-legally/",
-      "word_count": 417,
-      "impressions_28d": 0,
-      "coverage_state": "Crawled - currently not indexed",
-      "fold_into": "/hubs/equine-business-formation/",
-      "fold_basis": "page target cluster equine-business-formation"
     },
     {
       "route": "/business/how-to-start-a-training-barn-legally/",
@@ -671,6 +663,14 @@
       "fold_basis": "page target cluster horse-sale-and-purchase"
     },
     {
+      "route": "/business/what-legal-documents-do-i-need-for-a-horse-business/",
+      "word_count": 419,
+      "impressions_28d": 0,
+      "coverage_state": "Crawled - currently not indexed",
+      "fold_into": "/hubs/equine-business-formation/",
+      "fold_basis": "page target cluster equine-business-formation"
+    },
+    {
       "route": "/scenario/a-rider-was-injured-at-a-clinic-what-should-organizers-review/",
       "word_count": 420,
       "impressions_28d": 0,
@@ -719,12 +719,28 @@
       "fold_basis": "page target cluster boarding-training-and-barn-operations"
     },
     {
+      "route": "/scenario/a-boarding-barn-changed-ownership-what-happens-to-agreements/",
+      "word_count": 422,
+      "impressions_28d": 0,
+      "coverage_state": "Crawled - currently not indexed",
+      "fold_into": "/hubs/boarding-training-and-barn-operations/",
+      "fold_basis": "page target cluster boarding-training-and-barn-operations"
+    },
+    {
       "route": "/scenario/a-therapeutic-riding-program-uses-volunteers-and-minors-what-should-be-checked/",
       "word_count": 422,
       "impressions_28d": 0,
       "coverage_state": "Submitted and indexed",
       "fold_into": "/hubs/therapeutic-riding-and-hipaa/",
       "fold_basis": "page target cluster therapeutic-riding-and-hipaa"
+    },
+    {
+      "route": "/state/north-carolina/what-does-north-carolina-equine-liability-law-cover/",
+      "word_count": 423,
+      "impressions_28d": 0,
+      "coverage_state": "Crawled - currently not indexed",
+      "fold_into": "/hubs/state-specific/",
+      "fold_basis": "page target cluster state-specific"
     },
     {
       "route": "/scenario/vet-bills-are-disputed-after-a-horse-sale-what-should-be-reviewed/",
@@ -746,7 +762,7 @@
       "route": "/faq/what-documents-should-i-review-before-answering-a-demand-letter/",
       "word_count": 425,
       "impressions_28d": 0,
-      "coverage_state": "Crawled - currently not indexed",
+      "coverage_state": "Submitted and indexed",
       "fold_into": "/hubs/demand-letters-and-disputes/",
       "fold_basis": "page target cluster demand-letters-and-disputes"
     },
@@ -786,7 +802,7 @@
       "route": "/faq/what-documents-matter-most-in-a-horse-sale-dispute/",
       "word_count": 426,
       "impressions_28d": 0,
-      "coverage_state": "Crawled - currently not indexed",
+      "coverage_state": "Submitted and indexed",
       "fold_into": "/hubs/horse-sale-and-purchase/",
       "fold_basis": "page target cluster horse-sale-and-purchase"
     },
@@ -839,10 +855,10 @@
       "fold_basis": "page target cluster emotional-am-i-screwed"
     },
     {
-      "route": "/faq/do-i-need-a-contract-to-sell-a-horse/",
-      "word_count": 430,
+      "route": "/scenario/a-buyer-wants-a-refund-after-changing-their-mind-what-matters/",
+      "word_count": 429,
       "impressions_28d": 0,
-      "coverage_state": "Crawled - currently not indexed",
+      "coverage_state": "Submitted and indexed",
       "fold_into": "/hubs/horse-sale-and-purchase/",
       "fold_basis": "page target cluster horse-sale-and-purchase"
     },
@@ -885,6 +901,14 @@
       "coverage_state": "Crawled - currently not indexed",
       "fold_into": "/hubs/boarding-training-and-barn-operations/",
       "fold_basis": "page target cluster boarding-training-and-barn-operations"
+    },
+    {
+      "route": "/faq/can-a-seller-refuse-to-take-a-horse-back/",
+      "word_count": 432,
+      "impressions_28d": 0,
+      "coverage_state": "Crawled - currently not indexed",
+      "fold_into": "/hubs/horse-sale-and-purchase/",
+      "fold_basis": "page target cluster horse-sale-and-purchase"
     },
     {
       "route": "/liability/what-is-the-equine-activity-liability-act/",
@@ -930,7 +954,7 @@
       "route": "/boarding/what-happens-if-a-contract-does-not-address-responsibility/",
       "word_count": 434,
       "impressions_28d": 0,
-      "coverage_state": "Crawled - currently not indexed",
+      "coverage_state": "Submitted and indexed",
       "fold_into": "/hubs/boarding-training-and-barn-operations/",
       "fold_basis": "page target cluster boarding-training-and-barn-operations"
     },
@@ -943,6 +967,14 @@
       "fold_basis": "page target cluster boarding-training-and-barn-operations"
     },
     {
+      "route": "/liability/do-i-need-a-liability-waiver-for-my-horse-business/",
+      "word_count": 434,
+      "impressions_28d": 0,
+      "coverage_state": "Crawled - currently not indexed",
+      "fold_into": "/hubs/liability-waivers-insurance/",
+      "fold_basis": "page target cluster liability-waivers-insurance"
+    },
+    {
       "route": "/boarding/what-should-be-included-in-a-training-agreement/",
       "word_count": 435,
       "impressions_28d": 0,
@@ -951,20 +983,12 @@
       "fold_basis": "page target cluster boarding-training-and-barn-operations"
     },
     {
-      "route": "/compare/horse-owner-liability-vs-trainer-liability/",
-      "word_count": 435,
-      "impressions_28d": 0,
-      "coverage_state": "Submitted and indexed",
-      "fold_into": "/hubs/liability-waivers-insurance/",
-      "fold_basis": "page target cluster liability-waivers-insurance"
-    },
-    {
-      "route": "/ip/should-i-trademark-my-barn-name/",
+      "route": "/faq/what-happens-if-there-is-no-written-agreement-in-a-horse-sale/",
       "word_count": 435,
       "impressions_28d": 0,
       "coverage_state": "Crawled - currently not indexed",
-      "fold_into": "/hubs/intellectual-property-and-brand/",
-      "fold_basis": "page target cluster intellectual-property-and-brand"
+      "fold_into": "/hubs/horse-sale-and-purchase/",
+      "fold_basis": "page target cluster horse-sale-and-purchase"
     },
     {
       "route": "/scenario/is-it-too-late-to-fix-a-bad-horse-sale/",
@@ -1026,7 +1050,7 @@
       "route": "/ip/do-i-need-a-contract-for-a-sponsorship/",
       "word_count": 438,
       "impressions_28d": 0,
-      "coverage_state": "Crawled - currently not indexed",
+      "coverage_state": "Submitted and indexed",
       "fold_into": "/hubs/intellectual-property-and-brand/",
       "fold_basis": "page target cluster intellectual-property-and-brand"
     },
@@ -1066,7 +1090,7 @@
       "route": "/liability/can-i-still-be-sued-if-i-have-a-waiver/",
       "word_count": 439,
       "impressions_28d": 0,
-      "coverage_state": "Crawled - currently not indexed",
+      "coverage_state": "Submitted and indexed",
       "fold_into": "/hubs/liability-waivers-insurance/",
       "fold_basis": "page target cluster liability-waivers-insurance"
     },
@@ -1077,6 +1101,22 @@
       "coverage_state": "Crawled - currently not indexed",
       "fold_into": "/hubs/state-specific/",
       "fold_basis": "page target cluster state-specific"
+    },
+    {
+      "route": "/boarding/what-legal-documents-do-i-need-to-run-a-boarding-barn/",
+      "word_count": 440,
+      "impressions_28d": 0,
+      "coverage_state": "Crawled - currently not indexed",
+      "fold_into": "/hubs/boarding-training-and-barn-operations/",
+      "fold_basis": "page target cluster boarding-training-and-barn-operations"
+    },
+    {
+      "route": "/compare/do-i-need-both-a-waiver-and-insurance-for-a-horse-business/",
+      "word_count": 440,
+      "impressions_28d": 0,
+      "coverage_state": "Crawled - currently not indexed",
+      "fold_into": "/hubs/liability-waivers-insurance/",
+      "fold_basis": "page target cluster liability-waivers-insurance"
     },
     {
       "route": "/compare/facility-lease-vs-pasture-lease/",
@@ -1125,22 +1165,6 @@
       "coverage_state": "Crawled - currently not indexed",
       "fold_into": "/hubs/demand-letters-and-disputes/",
       "fold_basis": "page target cluster demand-letters-and-disputes"
-    },
-    {
-      "route": "/faq/can-a-buyer-sue-after-an-as-is-horse-sale/",
-      "word_count": 443,
-      "impressions_28d": 0,
-      "coverage_state": "Submitted and indexed",
-      "fold_into": "/hubs/horse-sale-and-purchase/",
-      "fold_basis": "page target cluster horse-sale-and-purchase"
-    },
-    {
-      "route": "/liability/what-does-equine-liability-law-actually-protect-me-from/",
-      "word_count": 443,
-      "impressions_28d": 0,
-      "coverage_state": "Crawled - currently not indexed",
-      "fold_into": "/hubs/liability-waivers-insurance/",
-      "fold_basis": "page target cluster liability-waivers-insurance"
     },
     {
       "route": "/scenario/a-horse-sale-crossed-state-lines-what-should-be-reviewed/",
@@ -1215,6 +1239,14 @@
       "fold_basis": "page target cluster emotional-am-i-screwed"
     },
     {
+      "route": "/compare/lease-vs-purchase-horse/",
+      "word_count": 447,
+      "impressions_28d": 0,
+      "coverage_state": "Crawled - currently not indexed",
+      "fold_into": "/hubs/horse-lease-and-trial/",
+      "fold_basis": "page target cluster horse-lease-and-trial"
+    },
+    {
       "route": "/compare/statutory-warning-signs-vs-liability-waivers/",
       "word_count": 447,
       "impressions_28d": 0,
@@ -1258,7 +1290,7 @@
       "route": "/disputes/what-happens-if-i-do-not-respond-to-a-legal-letter/",
       "word_count": 453,
       "impressions_28d": 0,
-      "coverage_state": "Crawled - currently not indexed",
+      "coverage_state": "Submitted and indexed",
       "fold_into": "/hubs/demand-letters-and-disputes/",
       "fold_basis": "page target cluster demand-letters-and-disputes"
     },
@@ -1287,18 +1319,10 @@
       "fold_basis": "page target cluster horse-sale-and-purchase"
     },
     {
-      "route": "/scenario/what-if-i-sold-a-horse-without-a-contract/",
-      "word_count": 456,
-      "impressions_28d": 0,
-      "coverage_state": "Submitted and indexed",
-      "fold_into": "/hubs/horse-sale-and-purchase/",
-      "fold_basis": "page target cluster horse-sale-and-purchase"
-    },
-    {
       "route": "/faq/when-does-ownership-legally-transfer-in-a-horse-sale/",
       "word_count": 457,
       "impressions_28d": 0,
-      "coverage_state": "Crawled - currently not indexed",
+      "coverage_state": "Submitted and indexed",
       "fold_into": "/hubs/horse-sale-and-purchase/",
       "fold_basis": "page target cluster horse-sale-and-purchase"
     },
@@ -1335,6 +1359,22 @@
       "fold_basis": "page target cluster horse-sale-and-purchase"
     },
     {
+      "route": "/compare/purchase-deposit-agreement-vs-refundable-trial-payment/",
+      "word_count": 463,
+      "impressions_28d": 0,
+      "coverage_state": "Crawled - currently not indexed",
+      "fold_into": "/hubs/horse-lease-and-trial/",
+      "fold_basis": "page target cluster horse-lease-and-trial"
+    },
+    {
+      "route": "/scenario/a-client-wants-to-cancel-a-training-agreement-what-terms-matter/",
+      "word_count": 463,
+      "impressions_28d": 0,
+      "coverage_state": "Crawled - currently not indexed",
+      "fold_into": "/hubs/boarding-training-and-barn-operations/",
+      "fold_basis": "page target cluster boarding-training-and-barn-operations"
+    },
+    {
       "route": "/scenario/a-contract-has-no-state-law-clause-why-can-that-matter/",
       "word_count": 463,
       "impressions_28d": 0,
@@ -1354,7 +1394,7 @@
       "route": "/compare/lease-termination-clause-vs-informal-cancellation/",
       "word_count": 466,
       "impressions_28d": 0,
-      "coverage_state": "Crawled - currently not indexed",
+      "coverage_state": "Submitted and indexed",
       "fold_into": "/hubs/horse-lease-and-trial/",
       "fold_basis": "page target cluster horse-lease-and-trial"
     },
@@ -1365,6 +1405,14 @@
       "coverage_state": "Crawled - currently not indexed",
       "fold_into": "/hubs/horse-sale-and-purchase/",
       "fold_basis": "page target cluster horse-sale-and-purchase"
+    },
+    {
+      "route": "/compare/boarding-lien-rights-vs-collections-lawsuit/",
+      "word_count": 472,
+      "impressions_28d": 0,
+      "coverage_state": "Crawled - currently not indexed",
+      "fold_into": "/hubs/boarding-training-and-barn-operations/",
+      "fold_basis": "page target cluster boarding-training-and-barn-operations"
     },
     {
       "route": "/scenario/a-horse-was-misrepresented-in-texts-before-sale-what-should-be-preserved/",
@@ -1439,6 +1487,14 @@
       "fold_basis": "page target cluster boarding-training-and-barn-operations"
     },
     {
+      "route": "/faq/do-i-need-a-contract-to-sell-a-horse/",
+      "word_count": 484,
+      "impressions_28d": 0,
+      "coverage_state": "Crawled - currently not indexed",
+      "fold_into": "/hubs/horse-sale-and-purchase/",
+      "fold_basis": "page target cluster horse-sale-and-purchase"
+    },
+    {
       "route": "/scenario/a-seller-relied-on-a-verbal-as-is-statement-what-should-be-reviewed/",
       "word_count": 484,
       "impressions_28d": 0,
@@ -1455,12 +1511,28 @@
       "fold_basis": "page target cluster boarding-training-and-barn-operations"
     },
     {
+      "route": "/compare/horse-owner-liability-vs-trainer-liability/",
+      "word_count": 492,
+      "impressions_28d": 0,
+      "coverage_state": "Submitted and indexed",
+      "fold_into": "/hubs/liability-waivers-insurance/",
+      "fold_basis": "page target cluster liability-waivers-insurance"
+    },
+    {
       "route": "/compare/stable-rules-document-vs-boarding-contract/",
       "word_count": 492,
       "impressions_28d": 0,
       "coverage_state": "Crawled - currently not indexed",
       "fold_into": "/hubs/boarding-training-and-barn-operations/",
       "fold_basis": "page target cluster boarding-training-and-barn-operations"
+    },
+    {
+      "route": "/faq/what-should-be-included-in-a-horse-bill-of-sale/",
+      "word_count": 492,
+      "impressions_28d": 0,
+      "coverage_state": "Submitted and indexed",
+      "fold_into": "/hubs/horse-sale-and-purchase/",
+      "fold_basis": "page target cluster horse-sale-and-purchase"
     },
     {
       "route": "/compare/state-equine-liability-act-vs-private-contract/",
@@ -1479,20 +1551,20 @@
       "fold_basis": "page target cluster demand-letters-and-disputes"
     },
     {
-      "route": "/compare/horse-lease-vs-horse-trial-agreement/",
-      "word_count": 500,
-      "impressions_28d": 0,
-      "coverage_state": "Submitted and indexed",
-      "fold_into": "/hubs/horse-lease-and-trial/",
-      "fold_basis": "page target cluster horse-lease-and-trial"
-    },
-    {
       "route": "/compare/sale-disclosure-form-vs-veterinary-records/",
       "word_count": 501,
       "impressions_28d": 0,
       "coverage_state": "Submitted and indexed",
       "fold_into": "/hubs/horse-sale-and-purchase/",
       "fold_basis": "page target cluster horse-sale-and-purchase"
+    },
+    {
+      "route": "/liability/what-does-equine-liability-law-actually-protect-me-from/",
+      "word_count": 501,
+      "impressions_28d": 0,
+      "coverage_state": "Crawled - currently not indexed",
+      "fold_into": "/hubs/liability-waivers-insurance/",
+      "fold_basis": "page target cluster liability-waivers-insurance"
     },
     {
       "route": "/faq/do-i-need-a-contract-to-buy-a-horse/",
@@ -1570,7 +1642,7 @@
       "route": "/insights/2026-04-25/a-plain-english-note-on-do-i-need-a-contract-to-buy-a-horse/",
       "word_count": 540,
       "impressions_28d": 0,
-      "coverage_state": "Discovered - currently not indexed",
+      "coverage_state": "Submitted and indexed",
       "fold_into": null,
       "fold_basis": "no page target; section index"
     },
@@ -1608,14 +1680,6 @@
     },
     {
       "route": "/insights/2026-05-03/the-quiet-risk-inside-can-a-buyer-return-a-horse-after-purchase/",
-      "word_count": 545,
-      "impressions_28d": 0,
-      "coverage_state": "Submitted and indexed",
-      "fold_into": null,
-      "fold_basis": "no page target; section index"
-    },
-    {
-      "route": "/insights/2026-05-06/what-equestrians-often-miss-about-can-a-buyer-sue-after-an-as-is-horse-sale/",
       "word_count": 545,
       "impressions_28d": 0,
       "coverage_state": "Submitted and indexed",
@@ -1703,6 +1767,14 @@
       "fold_basis": "no page target; section index"
     },
     {
+      "route": "/insights/2026-05-13/a-plain-english-note-on-pre-purchase-exam-vs-no-exam-legal-risk/",
+      "word_count": 654,
+      "impressions_28d": 0,
+      "coverage_state": "Submitted and indexed",
+      "fold_into": null,
+      "fold_basis": "no page target; section index"
+    },
+    {
       "route": "/insights/2026-04-24/what-equestrians-often-miss-about-do-i-need-a-contract-to-sell-a-horse/",
       "word_count": 673,
       "impressions_28d": 0,
@@ -1721,14 +1793,6 @@
     {
       "route": "/insights/2026-05-08/why-what-if-i-sold-a-horse-without-a-contract-creates-confusion/",
       "word_count": 674,
-      "impressions_28d": 0,
-      "coverage_state": "Submitted and indexed",
-      "fold_into": null,
-      "fold_basis": "no page target; section index"
-    },
-    {
-      "route": "/insights/2026-04-27/the-quiet-risk-inside-what-should-be-included-in-a-horse-sale-contract/",
-      "word_count": 682,
       "impressions_28d": 0,
       "coverage_state": "Submitted and indexed",
       "fold_into": null,
