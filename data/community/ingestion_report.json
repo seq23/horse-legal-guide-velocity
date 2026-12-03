@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T12:36:52.515Z",
+  "generated_at": "2026-12-03T16:48:06.197Z",
   "total_signals": 4610,
   "signals_by_source": {
     "reddit_equestrian": 2333,
@@ -140,7 +140,7 @@
       "platform": "reddit",
       "status": "blocked_source",
       "count": 0,
-      "error": "Reddit refused 8 of 8 attempt(s) for reddit_horses (HTTP 429/403). Reddit public access is blocked for this pipeline; no app credential is available."
+      "error": "Reddit refused 7 of 8 attempt(s) for reddit_horses (HTTP 429/403). Reddit public access is blocked for this pipeline; no app credential is available."
     },
     {
       "source_key": "reddit_legaladvice",
@@ -154,7 +154,7 @@
       "platform": "reddit",
       "status": "blocked_source",
       "count": 0,
-      "error": "Reddit refused 7 of 8 attempt(s) for reddit_smallbusiness (HTTP 403/429). Reddit public access is blocked for this pipeline; no app credential is available."
+      "error": "Reddit refused 8 of 8 attempt(s) for reddit_smallbusiness (HTTP 429/403). Reddit public access is blocked for this pipeline; no app credential is available."
     },
     {
       "source_key": "reddit_farming_ranching",
@@ -179,7 +179,7 @@
       "source_key": "forum_horse_and_hound",
       "platform": "equestrian_forums",
       "status": "success_with_data",
-      "count": 9
+      "count": 8
     },
     {
       "source_key": "google_paa_manual_or_provider",
@@ -198,8 +198,8 @@
     {
       "source_key": "youtube_search_comments",
       "platform": "youtube",
-      "status": "success_empty",
-      "count": 0
+      "status": "success_with_data",
+      "count": 40
     },
     {
       "source_key": "instagram_public_social_framing",
