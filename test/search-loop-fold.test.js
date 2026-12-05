@@ -40,7 +40,7 @@ function fixture() {
   return { root, dist, host: path.join(host, 'index.html') };
 }
 
-test('fold serves ledger-live, legally clean question pages hidden but linked, and holds the rest', () => {
+test('fold serves ledger-live, legally clean question pages hidden and unlinked (her 25 Nov ruling), and holds the rest', () => {
   const { root, dist, host } = fixture();
   try {
     const r = foldQuestionPages(dist, { root, log: () => {} });
@@ -55,8 +55,8 @@ test('fold serves ledger-live, legally clean question pages hidden but linked, a
     assert.match(served, /<details open><summary>Does the lease decide\?<\/summary>/);
     assert.match(served, /<link rel="canonical" href=/);
     const hostHtml = fs.readFileSync(host, 'utf8');
-    assert.ok(hostHtml.includes('href="/questions/who-pays-vet-bills-for-a-leased-horse/"'), 'a relevant existing page links the new page');
-    assert.ok(hostHtml.indexOf('search-loop:related') < hostHtml.indexOf('routing-block'), 'the block sits above the routing block');
+    assert.ok(!hostHtml.includes('/questions/who-pays-vet-bills-for-a-leased-horse/'), 'hidden: no existing page links the new page');
+    assert.ok(!hostHtml.includes('search-loop:related'), 'no Related questions block is added');
     assert.ok(!hostHtml.includes('/questions/best-barn/'), 'a held page is never linked');
     assert.ok(!fs.readFileSync(path.join(dist, 'index.html'), 'utf8').includes('/questions/'), 'hidden: never added to the nav');
     const holds = JSON.parse(fs.readFileSync(path.join(root, 'data/search-loop/legal-holds.json'), 'utf8'));
