@@ -5,8 +5,8 @@
  *
  * Ruling (Sequoia, 1 Nov 2026, horse only): question pages are HIDDEN pages.
  * They are never added to the nav, a hub or a section index. They are reached
- * through a "Related questions" block on relevant existing pages, the sitemap
- * and IndexNow (write_sitemaps.js sweeps dist/ after this runs).
+ * through the sitemap and IndexNow only, never a link from an existing page
+ * (25 Nov 2026 SNAPSHOT); before 5 Dec a "Related questions" block was added (write_sitemaps.js sweeps dist/ after this runs).
  *
  * Called by scripts/build/build_site.js after every page family is written and
  * BEFORE writeSitemaps, so folded pages are in sitemap-pages.xml and the
@@ -202,25 +202,10 @@ function foldQuestionPages(distDir, { root = process.cwd(), log = console.log } 
     result.folded.push(p.route);
   }
 
-  // Never an orphan: each live question page is linked from up to two relevant
-  // existing pages (deterministic: best word overlap, then route order).
-  const hosts = hostCandidates(distDir);
-  const edits = new Map();
-  for (const p of live) {
-    const qw = words(p.h1);
-    const ranked = hosts.map((h) => ({ h, s: overlap(qw, h.words) })).filter((x) => x.s > 0).sort((a, b) => b.s - a.s || a.h.route.localeCompare(b.h.route));
-    let placed = 0;
-    for (const { h } of ranked) {
-      if (placed >= HOSTS_PER_PAGE) break;
-      const before = edits.get(h.file) ?? fs.readFileSync(h.file, 'utf8');
-      const after = withRelatedLink(before, p.route, p.h1);
-      if (!after || after === before) continue;
-      edits.set(h.file, after);
-      placed++;
-      result.related_links++;
-    }
-  }
-  for (const [file, html] of edits) fs.writeFileSync(file, html);
+  // HIDDEN MEANS UNLINKED (her 25 Nov 2026 SNAPSHOT in the friends brain, which wins over the 1 Nov line
+  // above: "hidden Search Loop pages never linked from menus or existing pages"). No existing page gets a
+  // Related questions block; the pages are found through the sitemap and IndexNow only. Found 5 Dec 2026:
+  // this script had been adding the block to 30 article pages.
 
   for (const p of held) {
     result.held.push({ route: p.route, problems: p.problems });
