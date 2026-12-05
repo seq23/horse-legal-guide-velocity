@@ -2,13 +2,13 @@
   "schema": "search-loop-week-v1",
   "week": "2026-W49",
   "site": "horselegalguide.com",
-  "generated_at": "2026-12-04T21:32:02.802Z",
+  "generated_at": "2026-12-05T21:21:11.673Z",
   "state": "running",
   "published": 0,
   "indexed": 1,
   "pace": 3,
   "ai_visitors": 0,
-  "ai_bot_hits": 894,
+  "ai_bot_hits": 911,
   "conversions": "not read: no conversion source configured for this site (form fills / checkouts)",
   "wins": 0,
   "undone": 0,
@@ -22,9 +22,9 @@
     "why": "up from 16 to 18: Google impressions 981 in the last 28 days beat 625 in the 28 before"
   },
   "notes": [
+    "not read: AI answer misses (Boss OS does not know horselegalguide.com (HTTP 404)); could not tell this run",
     "BUILD held by the cap: 46 live engine page(s), cap 18 (up from 16 to 18: Google impressions 981 in the last 28 days beat 625 in the 28 before); 3 more page(s) today would have gone over it, those searches stay queued",
-    "CHECK: published pages are frozen on this site; checkpoints are recorded, no page is strengthened, undone or merged",
-    "IndexNow: 8 new page(s) not live yet; submitted when they answer 200"
+    "CHECK: published pages are frozen on this site; checkpoints are recorded, no page is strengthened, undone or merged"
   ],
   "lanes": {
     "ratio": {
@@ -52,5 +52,17 @@
     "weight_changes": [],
     "competition": "not read: no BRAVE_SEARCH_API_KEY"
   },
-  "run_url": "https://github.com/seq23/horse-legal-guide-velocity/actions/runs/47429440011"
+  "ai_misses": {
+    "read": "not read: Boss OS does not know horselegalguide.com (HTTP 404)",
+    "week": null,
+    "misses": 0,
+    "strengthened": [],
+    "new_candidates": [],
+    "skipped": [],
+    "rejected": [],
+    "could_not_tell": 1
+  },
+  "comparison": "not read: FIND has not run since v1.16.0",
+  "seeds": "not read: this site has no seeds in its config",
+  "run_url": "https://github.com/seq23/horse-legal-guide-velocity/actions/runs/47570638114"
 }
