@@ -15,11 +15,12 @@ Read `~/Brains/friends.md` before any work (business facts, priorities, voice, s
 **Nothing paid.** No model call in this repository may cost money. Owner policy, 11 Oct 2026:
 *"nothing should be paid … cut the probes and make them free."*
 
-- Every model request goes through `scripts/llm/free_router.js` / `.py`, the only code allowed to
-  call a model. It sends `provider.max_price = 0`, reads `usage.cost` back, and throws
-  `FREE_ROUTER_COST_VIOLATION` on any non-zero cost.
-- `config/llm_routing.json` pins an ordered $0/$0 model list with a committed pricing snapshot,
-  `policy.max_cost_usd: 0` and `paid_fallback: false`.
+- Every model request goes through `scripts/llm/free_router.js`, the only code allowed to call a
+  model. It reads the model plan (boss-os `src/shared/models/chains.json`, kind 3) through the
+  shared reader `search-loop/free-reader`, $0 lanes only, and throws `PaidCostError` on any
+  non-zero cost or an answer from a model off the plan.
+- `config/llm_routing.json` keeps `policy.max_cost_usd: 0` and `paid_fallback: false`, and lists
+  no models of its own.
 - The one paid lane, `paid-citation-probe.yml`, has no schedule and refuses with
   `NAMED_STOP: PAID_PROBE_DISABLED_BY_OWNER_POLICY` unless `confirm_paid` is passed by hand.
 - A missing or dead key is a named stop that exits 0, never a paid fallback.
