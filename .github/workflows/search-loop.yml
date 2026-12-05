@@ -1,15 +1,12 @@
 name: Search Loop
 
-# The shared search growth engine (seq23/search-loop, pinned @v1.7.4). Owner ruling 1 Nov 2026:
+# The shared search growth engine (seq23/search-loop, pinned exactly @v1.18.0: the shared model plan picks the free model). Owner ruling 1 Nov 2026:
 # find easy searches weekly, publish gated question pages under /questions/ daily,
 # check every page at 2/4/8 weeks, strengthen / undo / merge, upload the weekly
 # report artifact "search-loop-week".
-# v1.5.1+ also supplies the free-zone Web Analytics fallback and retries failed daily reads;
-# the token mapping alone cannot measure referrals while pinned to v1.4.0.
-# Approval mode (owners' ruling, 3 Nov 2026): every new page waits in the owners' queue
-# (/admin/, data/search-loop/pending/) and goes live only once approved there;
-# search-loop.config.json "approval". Pinned, not @v1, so a moved tag can never
-# publish without approval. 3 new pages a day at most (cap.max_per_day).
+# Hidden question pages publish without the owners' approval (ruling 23 Nov 2026; the config
+# has no "approval" key); hand-made new posts still wait in the owners' queue. Pinned exactly,
+# never @v1, so a moved tag never changes this site unseen. 3 new pages a day at most (cap.max_per_day).
 # Horse ruling (1 Nov 2026): question pages are HIDDEN - never in the nav, a hub or
 # a section index; linked only through Related questions blocks, the sitemap and
 # IndexNow (scripts/search_loop/fold_question_pages.js). Menu pages need client
@@ -43,21 +40,22 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  # The config check runs at v1.12.0 (validate only: it never publishes, so the pin below
-  # that holds published pages steady does not apply to it). The config and routing are committed, so it needs no site setup.
+  # Both jobs run v1.18.0 (5 Dec 2026). Published pages stay untouched by the engine itself:
+  # horselegalguide.com is in its FROZEN_SITES list (keyed by host), not by an old pin.
+  # The config check needs no site setup (the config is committed).
   config-check:
     if: github.event_name == 'pull_request'
-    uses: seq23/search-loop/.github/workflows/search-loop.yml@v1.12.0
+    uses: seq23/search-loop/.github/workflows/search-loop.yml@v1.18.0
     with:
-      engine_ref: v1.12.0
+      engine_ref: v1.18.0
       stage: validate
 
   search-loop:
     if: github.event_name != 'pull_request'
-    uses: seq23/search-loop/.github/workflows/search-loop.yml@56a1b11eb0262dd00dd4c379db7ff45dfebde4b6
+    uses: seq23/search-loop/.github/workflows/search-loop.yml@v1.18.0
     with:
       open_loops_business: friends
-      engine_ref: v1.7.4
+      engine_ref: v1.18.0
       # v1.7.4: v1.5.1 had no open_loops_business input or BOSS_OPEN_LOOPS_TOKEN secret, so #80 made every run a startup_failure (8 Nov 2026).
       stage: ${{ inputs.stage || 'auto' }}
       setup_command: npm ci --ignore-scripts && npm run build >/dev/null && node scripts/search_loop/mirror_site.js
