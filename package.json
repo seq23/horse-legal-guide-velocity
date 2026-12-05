@@ -119,5 +119,8 @@
     "validate:approved-content-email": "node _ops/validators/validate_approved_content_email_workflow.js",
     "validate:jsonld-page-kinds": "node _ops/validators/validate_jsonld_page_kinds.js",
     "validate:about-page": "node _ops/validators/validate_about_page.js"
+  },
+  "dependencies": {
+    "search-loop": "github:seq23/search-loop#v1.18.0"
   }
 }

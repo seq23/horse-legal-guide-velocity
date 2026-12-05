@@ -15,16 +15,13 @@ Validators that expected observations: `validate_discovery_gap.js` was brittle (
 
 ## How free is enforced
 
-- `config/llm_routing.json`: ordered $0/$0 model list, pricing snapshot (fetched 2026-10-11 from the unauthenticated `https://openrouter.ai/api/v1/models`), `policy.max_cost_usd: 0`, `paid_fallback: false`.
-- `scripts/llm/free_router.*`: the only code allowed to call a model. Every request carries `provider.max_price = 0` (OpenRouter refuses paid endpoints), `usage.cost` is read back and a non-zero cost throws `FREE_ROUTER_COST_VIOLATION` (the run fails). Every call prints `FREE_LLM_RECEIPT {...}` with `outcome`, `model`, `cost_usd`, `key_label` and `key_info` (label, limit, usage, is_free_tier, limit_remaining from `GET /api/v1/auth/key`; never the key).
-- Named stops, exit 0: `FREE_ROUTER_NO_KEY`, `OPENROUTER_KEY_DISABLED_OR_INVALID` ("OpenRouter key disabled or invalid; free routing needs an enabled key with a $0 limit"), `NO_FREE_MODEL_ANSWERED`. There is no paid fallback.
+- **The model plan is the only model list.** boss-os `src/shared/models/chains.json` (her yes 4 Dec 2026) names the lanes and models for every repo. This repo reads it at run time through the shared reader `search-loop/free-reader` (dependency `github:seq23/search-loop#v1.18.0`), kind 3 (`reading`, short answers), and runs only its $0 lanes (Gemini free keys from the plan's key pool, Workers AI free allowance, OpenRouter `:free` models with `provider.max_price` 0). To change a model, change the plan; every site picks it up on its next run.
+- `config/llm_routing.json`: `policy.max_cost_usd: 0`, `paid_fallback: false`, and the register of probe lanes and free-router consumers. It lists **no models, no pricing snapshot and no endpoint**: one coming back is refused.
+- `scripts/llm/free_router.js`: the only code allowed to call a model, a thin call to the reader. It refuses to load on a non-$0 policy. A non-zero `usage.cost`, or an answer from a model that is not on the plan, throws `PaidCostError` (the run fails). Every call prints `FREE_LLM_RECEIPT {...}` with `outcome`, `lane`, `model` and `attempts` (never a key). `node scripts/llm/free_router.js --check` (keyless) proves the plan reads and kind 3's OpenRouter models are still listed at $0.
+- Named stops, exit 0: `NO_FREE_MODEL`, `FREE_MODEL_KEY_MISSING`, `MODEL_PLAN_UNREADABLE`. An unreadable plan generates nothing: there is no default model list and no paid fallback.
 - Paid probe lanes call `paidProbeGate()` and stop with `PAID_PROBE_DISABLED_BY_OWNER_POLICY` unless `CONFIRM_PAID=true`, which only `.github/workflows/paid-citation-probe.yml` sets, and only when dispatched with `confirm_paid: true` (default false). That workflow has no schedule.
-- Guard: `validate_zero_paid_llm.js` (registered in the repo validation chain). It fails on a non-$0 model or undated snapshot, any script calling a provider outside the router, a probe lane with a schedule or without `confirm_paid`, a scheduled workflow passing a non-router model key or naming a paid model, or `OPENROUTER_API_KEY` given to a step that runs no registered free-router consumer. Each check was proven to fail once against a mutated copy.
+- Guard: `validate_zero_paid_llm.js` (registered in the repo validation chain). It fails on a non-$0 policy, a model list, snapshot or endpoint in the config, a router that stops reading the plan through the shared reader or names a model of its own, any script calling a provider outside the router, a probe lane with a schedule or without `confirm_paid`, a scheduled workflow passing a non-router model key or naming a paid model, or `OPENROUTER_API_KEY` given to a step that runs no registered free-router consumer. It runs the real router on a stub plan and a stubbed provider: every model down must end in `NO_FREE_MODEL`, no key in `FREE_MODEL_KEY_MISSING` with no network call, an unreadable plan in `MODEL_PLAN_UNREADABLE`, and a reported cost or an off-plan model must throw `PaidCostError`.
 
-## Free models (ordered fallback)
+## Free models
 
-1. `nvidia/nemotron-3-ultra-550b-a55b:free` (1M ctx)
-2. `nvidia/nemotron-3-super-120b-a12b:free` (262k ctx)
-3. `google/gemma-4-31b-it:free` (262k ctx)
-4. `openrouter/free` ($0-only meta-router, last resort)
-
+The model plan's, not this repo's: change `models.openrouter_free` or `models.gemini_free` in boss-os `src/shared/models/chains.json`. If a plan model turns paid, `node scripts/llm/free_router.js --check` fails loudly.

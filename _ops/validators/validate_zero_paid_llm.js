@@ -3,8 +3,10 @@
 /**
  * Zero-paid-LLM guard. Owner policy, 11 Oct 2026: "nothing should be paid ...
  * cut the probes and make them free." Fails red when:
- *   A. config/llm_routing.json holds a model not priced $0/$0 in its committed
- *      pricing snapshot, lacks a snapshot date, or allows cost / paid fallback;
+ *   A. config/llm_routing.json allows cost / paid fallback, or lists models, a
+ *      pricing snapshot or an endpoint of its own (models come only from the
+ *      model plan, boss-os chains.json, read by search-loop/free-reader), or the
+ *      router stops reading the plan through that reader or names a model;
  *   B. any script talks to a model provider directly instead of through the
  *      free router - unless it is a registered paid probe lane that carries
  *      paidProbeGate / paid_probe_gate;
@@ -20,6 +22,10 @@
  *      $0-only - max_cost_usd 0, no paid fallback, a non-zero usage.cost fails
  *      loud - so its job may receive OPENROUTER_API_KEY in its secrets: block.
  *      No other model key may reach it.)
+ *   F. the real router, on a stub plan and a stubbed provider, does not end in
+ *      the named stops (NO_FREE_MODEL, FREE_MODEL_KEY_MISSING,
+ *      MODEL_PLAN_UNREADABLE), or does not throw PaidCostError on a reported
+ *      cost or an answer from a model off the plan.
  * Usage: node validate_zero_paid_llm.js [repo-root]
  */
 const fs = require('fs');
@@ -46,23 +52,17 @@ if (cfg) {
   const pol = cfg.policy || {};
   if (pol.max_cost_usd !== 0) fail('policy.max_cost_usd must be exactly 0');
   if (pol.paid_fallback !== false) fail('policy.paid_fallback must be false');
-  if (!/^https:\/\/openrouter\.ai\/api\/v1\/chat\/completions$/.test(cfg.endpoint || '')) fail('endpoint must be the OpenRouter chat completions URL');
-  const snap = cfg.pricing_snapshot || {};
-  if (!/^\d{4}-\d{2}-\d{2}/.test(String(snap.fetched_at || ''))) fail('pricing_snapshot.fetched_at must be a date');
-  const models = cfg.free_models || [];
-  if (models.length < 3 || models.length > 4) fail(`free_models must hold 3-4 ordered models, holds ${models.length}`);
-  for (const m of models) {
-    const p = (snap.models || {})[m];
-    if (!p) { fail(`free model ${m} has no pricing snapshot row`); continue; }
-    if (String(p.prompt) !== '0' || String(p.completion) !== '0' || (p.request !== undefined && String(p.request) !== '0')) fail(`model ${m} is not $0 in the snapshot (prompt ${p.prompt}, completion ${p.completion})`);
-    if (!(Number(p.context_length) >= 32768)) fail(`model ${m} has context under 32k`);
-  }
+  // Models come only from the model plan (boss-os src/shared/models/chains.json), read by
+  // search-loop/free-reader. A model list, pricing snapshot or endpoint here would be a
+  // second source of model truth: refused.
+  for (const k of ['models', 'free_models', 'pricing_snapshot', 'endpoint']) if (k in cfg) fail(`config/llm_routing.json lists "${k}": the model plan is the only model list; remove it`);
 }
 const lanes = (cfg && cfg.paid_probe_lanes) || [];
 const consumers = (cfg && cfg.free_router_consumers) || [];
 for (const r of ROUTERS.filter(exists)) {
   const src = read(r);
-  if (!/max_price/.test(src) || !/FREE_ROUTER_COST_VIOLATION/.test(src) || !/OPENROUTER_KEY_DISABLED_OR_INVALID/.test(src)) fail(`${r} lost its max_price / cost-violation / key-stop guard`);
+  if (!/import\('search-loop\/free-reader'\)|from 'search-loop\/free-reader'|search-loop\/bin\/free-read\.mjs/.test(src)) fail(`${r} does not read the model plan through search-loop/free-reader`);
+  if (PROVIDER_URL.test(src) || /['"][\w.-]+\/[\w.-]+:free['"]/.test(src)) fail(`${r} names a provider endpoint or model of its own; the model plan is the only model list`);
 }
 if (!exists(ROUTERS[0]) && !exists(ROUTERS[1])) fail('no free router found under scripts/llm/');
 
@@ -157,9 +157,82 @@ for (const wf of wfs) {
   });
 }
 
-if (problems.length) {
-  console.error(`zero-paid-llm: ${problems.length} problem(s)`);
-  for (const p of problems) console.error(`  - ${p}`);
-  process.exit(1);
+// ------------------------------------------------- F. router behaviour
+// The real router and the real shared reader, on a stub plan and a stubbed provider, so
+// these cases never depend on the network.
+async function routerCases() {
+  const { freeChat, checkPlan, policyErrors, reader } = require(path.join(ROOT, 'scripts/llm/free_router.js'));
+  const { resetFreeReader, PaidCostError } = await reader();
+  const FREE = 'test/free-model:free';
+  const plan = {
+    version: 1, cooldownMinutes: 1, geminiKeyPool: ['ZP_TEST_GEMINI_KEY'],
+    models: { gemini_free: ['gemini-test'], openrouter_free: [FREE], workers_ai: '@cf/test' },
+    lanes: { gemini_free: { pay: 'free' }, openrouter_free: { pay: 'free' }, claude_api: { pay: 'capped' } },
+    kinds: { 3: { name: 'reading', order: [{ lane: 'gemini_free' }, { lane: 'openrouter_free' }, { lane: 'claude_api' }] } },
+  };
+  const env = { OPENROUTER_API_KEY: 'k' };
+  const messages = [{ role: 'user', content: 'x' }];
+  const log = () => {};
+  const resp = (status, body) => async () => ({ ok: status < 300, status, headers: new Headers(), json: async () => body, text: async () => JSON.stringify(body) });
+  const quiet = async (fn) => { const orig = console.log; console.log = () => {}; try { return await fn(); } finally { console.log = orig; } };
+  const run = (o) => quiet(() => { resetFreeReader(); return freeChat({ messages, root: ROOT, plan, env, log, ...o }); });
+  const calls = [];
+  const down = async (url) => { calls.push(String(url)); return { ok: false, status: 503, headers: new Headers(), json: async () => ({ error: { message: 'down' } }), text: async () => '{}' }; };
+  const r1 = await run({ fetchImpl: down });
+  if (r1.ok !== false || r1.stop !== 'NO_FREE_MODEL') fail(`router: every free model down did not end in NAMED_STOP NO_FREE_MODEL (got ${r1.ok} ${r1.stop})`);
+  if (!calls.length || calls.some((u) => new URL(u).hostname !== 'openrouter.ai')) fail(`router: called something other than the plan's $0 OpenRouter lane: ${calls.join(', ') || 'nothing'}`);
+  let threw = false;
+  try { await run({ fetchImpl: resp(200, { model: FREE, choices: [{ message: { content: 'hi' } }], usage: { cost: 0.0003 } }) }); } catch (e) { threw = e instanceof PaidCostError; }
+  if (!threw) fail('router: a non-zero reported cost did not throw PaidCostError');
+  threw = false;
+  try { await run({ fetchImpl: resp(200, { model: 'openai/gpt-4o-mini', choices: [{ message: { content: 'hi' } }], usage: { cost: 0 } }) }); } catch (e) { threw = e instanceof PaidCostError; }
+  if (!threw) fail('router: an answer from a model off the plan did not throw PaidCostError');
+  const ok = await run({ fetchImpl: resp(200, { model: FREE, choices: [{ message: { content: 'hi' } }], usage: { cost: 0 } }) });
+  if (ok.ok !== true || ok.model !== FREE || ok.lane !== 'openrouter_free' || ok.content !== 'hi') fail('router: a $0 answer from the plan was not returned as ok');
+  let fetched = false;
+  const nokey = await run({ env: {}, fetchImpl: async () => { fetched = true; return {}; } });
+  if (nokey.ok !== false || nokey.stop !== 'FREE_MODEL_KEY_MISSING' || fetched) fail(`router: no key did not end in NAMED_STOP FREE_MODEL_KEY_MISSING without a network call (got ${nokey.stop}, fetched=${fetched})`);
+  const noplan = await quiet(() => { resetFreeReader({ plan: true }); return freeChat({ messages, root: ROOT, env, log, fetchImpl: async () => { throw new Error('offline'); } }); });
+  if (noplan.ok !== false || noplan.stop !== 'MODEL_PLAN_UNREADABLE') fail(`router: an unreadable model plan did not end in NAMED_STOP MODEL_PLAN_UNREADABLE (got ${noplan.ok} ${noplan.stop})`);
+  const priced = await checkPlan({ check: async () => { throw new Error('offline'); } });
+  if (priced.state !== 'FAIL') fail('router: an unreadable plan check counted as free');
+  for (const bad of [{ policy: { max_cost_usd: 0.01, paid_fallback: false } }, { policy: { max_cost_usd: 0, paid_fallback: true } }, { policy: { max_cost_usd: 0, paid_fallback: false }, free_models: ['openai/gpt-4o-mini'] }]) {
+    if (!policyErrors(bad).length) fail(`router: policy ${JSON.stringify(bad)} was accepted`);
+  }
+  // The real consumer: the PAA adapter must rethrow PaidCostError and read the reader's stop names.
+  const routerMod = require(path.join(ROOT, 'scripts/llm/free_router.js'));
+  const realChat = routerMod.freeChat;
+  let mode = {};
+  routerMod.freeChat = (o) => realChat({ ...o, root: ROOT, plan, log, ...mode });
+  const adapterPath = path.join(ROOT, 'scripts/community/adapters/google_paa_adapter.js');
+  delete require.cache[adapterPath];
+  const adapter = require(adapterPath);
+  const live = process.env.COLLECT_LIVE_SIGNALS;
+  process.env.COLLECT_LIVE_SIGNALS = '1';
+  const source = { source_key: 'zero_paid_test', base_url: 'https://example.com/', search_terms: ['horse lease questions'] };
+  try {
+    threw = false;
+    mode = { env, fetchImpl: resp(200, { model: FREE, choices: [{ message: { content: 'Who pays?' } }], usage: { cost: 0.01 } }) };
+    try { await quiet(() => { resetFreeReader(); return adapter.collect(source); }); } catch (e) { threw = e instanceof PaidCostError; }
+    if (!threw) fail('adapter: google_paa_adapter swallowed a PaidCostError instead of failing the run');
+    mode = { env: {}, fetchImpl: async () => { throw new Error('no network expected'); } };
+    const nk = await quiet(() => { resetFreeReader(); return adapter.collect(source); });
+    mode = { env, fetchImpl: resp(200, { model: FREE, choices: [{ message: { content: 'Who pays the vet bills on a leased horse?' } }], usage: { cost: 0 } }) };
+    const good = await quiet(() => { resetFreeReader(); return adapter.collect(source); });
+    if (good.status !== 'success_with_data' || !good.rows.length || good.rows[0].model !== FREE || good.rows[0].model_lane !== 'openrouter_free') fail(`adapter: a $0 plan answer did not become rows naming the plan model and lane (got ${good.status}, ${good.rows.length} rows, ${good.rows[0] && good.rows[0].model_lane})`);
+    if (nk.status !== 'skipped_not_configured' || nk.error !== 'FREE_MODEL_KEY_MISSING') fail(`adapter: no key did not end skipped_not_configured / FREE_MODEL_KEY_MISSING (got ${nk.status} ${nk.error})`);
+  } finally {
+    routerMod.freeChat = realChat;
+    if (live === undefined) delete process.env.COLLECT_LIVE_SIGNALS; else process.env.COLLECT_LIVE_SIGNALS = live;
+  }
+  return 11;
 }
-console.log(`zero-paid-llm OK: ${(cfg.free_models || []).length} free models (snapshot ${cfg.pricing_snapshot.fetched_at}), ${lanes.length} probe lane(s) dispatch-only behind confirm_paid, ${consumers.length} free-router consumer(s), ${files.length} scripts and ${wfs.length} workflows scanned.`);
+
+routerCases().catch((e) => { fail(`router behaviour cases crashed: ${e.message}`); return 0; }).then((cases) => {
+  if (problems.length) {
+    console.error(`zero-paid-llm: ${problems.length} problem(s)`);
+    for (const p of problems) console.error(`  - ${p}`);
+    process.exit(1);
+  }
+  console.log(`zero-paid-llm OK: models from the model plan (kind 3) via search-loop/free-reader, ${cases} router cases, ${lanes.length} probe lane(s) dispatch-only behind confirm_paid, ${consumers.length} free-router consumer(s), ${files.length} scripts and ${wfs.length} workflows scanned.`);
+});
