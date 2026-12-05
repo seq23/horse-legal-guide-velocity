@@ -1,0 +1,8 @@
+{
+  "allow": [
+    { "glob": "scripts/llm_citation_probe.mjs", "group": "C", "reason": "citation probe: the answer engine model is what is measured" },
+    { "glob": "scripts/search/live_query_observer.js", "group": "C", "reason": "live query observer: the answer engine asked is what is measured" },
+    { "glob": ".github/workflows/paid-citation-probe.yml", "group": "C", "reason": "the citation probe workflow names the engine it measures" },
+    { "glob": "_ops/validators/validate_zero_paid_llm.js", "group": "D", "reason": "the zero-paid guard: its patterns and fixtures name models" }
+  ]
+}
