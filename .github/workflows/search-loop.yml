@@ -1,6 +1,6 @@
 name: Search Loop
 
-# The shared search growth engine (seq23/search-loop, pinned exactly @v1.18.0: the shared model plan picks the free model). Owner ruling 1 Nov 2026:
+# The shared search growth engine (seq23/search-loop, pinned exactly @v1.22.0: the shared model plan picks the free model). Owner ruling 1 Nov 2026:
 # find easy searches weekly, publish gated question pages under /questions/ daily,
 # check every page at 2/4/8 weeks, strengthen / undo / merge, upload the weekly
 # report artifact "search-loop-week".
@@ -40,22 +40,22 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  # Both jobs run v1.18.0 (5 Dec 2026). Published pages stay untouched by the engine itself:
+  # Both jobs run v1.22.0 (5 Dec 2026). Published pages stay untouched by the engine itself:
   # horselegalguide.com is in its FROZEN_SITES list (keyed by host), not by an old pin.
   # The config check needs no site setup (the config is committed).
   config-check:
     if: github.event_name == 'pull_request'
-    uses: seq23/search-loop/.github/workflows/search-loop.yml@v1.18.0
+    uses: seq23/search-loop/.github/workflows/search-loop.yml@v1.22.0
     with:
-      engine_ref: v1.18.0
+      engine_ref: v1.22.0
       stage: validate
 
   search-loop:
     if: github.event_name != 'pull_request'
-    uses: seq23/search-loop/.github/workflows/search-loop.yml@v1.18.0
+    uses: seq23/search-loop/.github/workflows/search-loop.yml@v1.22.0
     with:
       open_loops_business: friends
-      engine_ref: v1.18.0
+      engine_ref: v1.22.0
       # v1.7.4: v1.5.1 had no open_loops_business input or BOSS_OPEN_LOOPS_TOKEN secret, so #80 made every run a startup_failure (8 Nov 2026).
       stage: ${{ inputs.stage || 'auto' }}
       setup_command: npm ci --ignore-scripts && npm run build >/dev/null && node scripts/search_loop/mirror_site.js
