@@ -1,18 +1,18 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-04T21:35:13.000Z",
+  "generated_at": "2026-12-05T14:31:40.000Z",
   "source": "fresh rendered dist HTML after the current build",
   "policy": "Measurements are advisory for existing live pages. No existing page is automatically rewritten, canonicalized, noindexed, redirected, or removed.",
-  "source_fingerprint": "455eb7b7d107a9495ac3e3b0c4e7dd532e0cf6c2548c9a28758bdaae399e6946",
+  "source_fingerprint": "9c180bf2eeef0c9002b5d01d2e84aa9e93312c7e20dd7e90631cd1732dd6af9b",
   "thresholds": {
     "body_similarity": 0.85,
     "title_intent_similarity": 0.72
   },
   "metrics": {
-    "indexable_pages_measured": 363,
-    "duplicate_title_groups": 1,
+    "indexable_pages_measured": 371,
+    "duplicate_title_groups": 2,
     "duplicate_description_groups": 1,
-    "high_similarity_pairs": 108,
+    "high_similarity_pairs": 104,
     "intent_overlap_pairs": 23
   },
   "family_metrics": {
@@ -43,7 +43,7 @@
     "business": {
       "pages": 13,
       "duplicate_title_memberships": 0,
-      "high_similarity_pair_memberships": 74,
+      "high_similarity_pair_memberships": 66,
       "intent_overlap_pair_memberships": 0
     },
     "compare": {
@@ -119,8 +119,8 @@
       "intent_overlap_pair_memberships": 0
     },
     "questions": {
-      "pages": 38,
-      "duplicate_title_memberships": 0,
+      "pages": 46,
+      "duplicate_title_memberships": 2,
       "high_similarity_pair_memberships": 0,
       "intent_overlap_pair_memberships": 0
     },
@@ -162,6 +162,14 @@
     }
   },
   "duplicate_title_groups": [
+    {
+      "value": "free horse sale contracts —",
+      "routes": [
+        "/questions/free-contracts-for-selling-a-horse/",
+        "/questions/horse-sale-contract-free/"
+      ],
+      "count": 2
+    },
     {
       "value": "mediation vs litigation in horse disputes |",
       "routes": [
@@ -735,18 +743,6 @@
       "title_b": "Mediation vs Litigation in Horse Disputes |"
     },
     {
-      "a": "/faq/who-is-responsible-after-a-horse-sale-is-completed/",
-      "b": "/faq/what-should-be-included-in-a-horse-sale-contract/",
-      "family_a": "faq",
-      "family_b": "faq",
-      "body_similarity": 0.8863,
-      "cosine_similarity": 0.9689,
-      "shingle_similarity": 0.7329,
-      "intent_similarity": 0.3333,
-      "title_a": "Who Is Responsible After a Horse Sale Is |",
-      "title_b": "What Should Be Included in a Horse Sale |"
-    },
-    {
       "a": "/business/how-to-start-an-equine-apparel-business/",
       "b": "/business/how-do-i-separate-my-horse-business-from-personal-assets/",
       "family_a": "business",
@@ -975,28 +971,16 @@
       "title_b": "Horse Syndicate Legal Structure |"
     },
     {
-      "a": "/business/what-legal-documents-do-i-need-for-a-horse-business/",
-      "b": "/business/partnership-agreement-for-horse-business/",
-      "family_a": "business",
-      "family_b": "business",
-      "body_similarity": 0.8734,
-      "cosine_similarity": 0.9853,
-      "shingle_similarity": 0.6656,
-      "intent_similarity": 0.2857,
-      "title_a": "What Legal Documents Do I Need for a Horse |",
-      "title_b": "Partnership Agreement for a Horse Business |"
-    },
-    {
-      "a": "/boarding/who-pays-vet-bills-while-a-horse-is-boarded/",
-      "b": "/boarding/what-liability-does-a-trainer-have/",
-      "family_a": "boarding",
-      "family_b": "boarding",
-      "body_similarity": 0.8722,
-      "cosine_similarity": 0.9497,
-      "shingle_similarity": 0.7282,
-      "intent_similarity": 0,
-      "title_a": "Who Pays Vet Bills While a Horse Is Boarded? |",
-      "title_b": "What Liability Does a Trainer Have? |"
+      "a": "/faq/who-is-responsible-after-a-horse-sale-is-completed/",
+      "b": "/faq/what-should-be-included-in-a-horse-sale-contract/",
+      "family_a": "faq",
+      "family_b": "faq",
+      "body_similarity": 0.8713,
+      "cosine_similarity": 0.9582,
+      "shingle_similarity": 0.7098,
+      "intent_similarity": 0.3333,
+      "title_a": "Who Is Responsible After a Horse Sale Is |",
+      "title_b": "What Should Be Included in a Horse Sale |"
     },
     {
       "a": "/disputes/do-i-need-a-lawyer-to-respond-to-a-demand-letter/",
@@ -1057,18 +1041,6 @@
       "intent_similarity": 0.125,
       "title_a": "How to Start an Equine-Assisted Therapy |",
       "title_b": "How to Start a Boarding Barn Legally |"
-    },
-    {
-      "a": "/business/partnership-agreement-for-horse-business/",
-      "b": "/business/horse-syndicate-legal-structure/",
-      "family_a": "business",
-      "family_b": "business",
-      "body_similarity": 0.8681,
-      "cosine_similarity": 0.9733,
-      "shingle_similarity": 0.6729,
-      "intent_similarity": 0.1429,
-      "title_a": "Partnership Agreement for a Horse Business |",
-      "title_b": "Horse Syndicate Legal Structure |"
     },
     {
       "a": "/business/joint-venture-agreement-equine-business/",
@@ -1167,6 +1139,18 @@
       "title_b": "How Do I Legally Start a Horse Business? |"
     },
     {
+      "a": "/boarding/who-pays-vet-bills-while-a-horse-is-boarded/",
+      "b": "/boarding/what-liability-does-a-trainer-have/",
+      "family_a": "boarding",
+      "family_b": "boarding",
+      "body_similarity": 0.8636,
+      "cosine_similarity": 0.9443,
+      "shingle_similarity": 0.7138,
+      "intent_similarity": 0,
+      "title_a": "Who Pays Vet Bills While a Horse Is Boarded? |",
+      "title_b": "What Liability Does a Trainer Have? |"
+    },
+    {
       "a": "/business/how-to-start-a-boarding-barn-legally/",
       "b": "/business/how-do-i-separate-my-horse-business-from-personal-assets/",
       "family_a": "business",
@@ -1201,30 +1185,6 @@
       "intent_similarity": 0.6,
       "title_a": "How to Start a Training Barn Legally |",
       "title_b": "How to Start a Boarding Barn Legally |"
-    },
-    {
-      "a": "/boarding/who-pays-vet-bills-while-a-horse-is-boarded/",
-      "b": "/boarding/who-is-liable-if-a-horse-is-injured-while-boarded/",
-      "family_a": "boarding",
-      "family_b": "boarding",
-      "body_similarity": 0.8613,
-      "cosine_similarity": 0.952,
-      "shingle_similarity": 0.6928,
-      "intent_similarity": 0.2857,
-      "title_a": "Who Pays Vet Bills While a Horse Is Boarded? |",
-      "title_b": "Who Is Liable If a Horse Is Injured While |"
-    },
-    {
-      "a": "/business/partnership-agreement-for-horse-business/",
-      "b": "/business/how-do-i-legally-start-a-horse-business/",
-      "family_a": "business",
-      "family_b": "business",
-      "body_similarity": 0.861,
-      "cosine_similarity": 0.9815,
-      "shingle_similarity": 0.6372,
-      "intent_similarity": 0.3333,
-      "title_a": "Partnership Agreement for a Horse Business |",
-      "title_b": "How Do I Legally Start a Horse Business? |"
     },
     {
       "a": "/disputes/how-serious-is-a-legal-demand-letter/",
@@ -1273,18 +1233,6 @@
       "intent_similarity": 0.2857,
       "title_a": "How to Start an Equine-Assisted Therapy |",
       "title_b": "How Do I Legally Start a Horse Business? |"
-    },
-    {
-      "a": "/business/partnership-agreement-for-horse-business/",
-      "b": "/business/how-to-start-an-equine-assisted-therapy-business/",
-      "family_a": "business",
-      "family_b": "business",
-      "body_similarity": 0.8584,
-      "cosine_similarity": 0.9687,
-      "shingle_similarity": 0.6534,
-      "intent_similarity": 0.125,
-      "title_a": "Partnership Agreement for a Horse Business |",
-      "title_b": "How to Start an Equine-Assisted Therapy |"
     },
     {
       "a": "/ip/what-should-be-in-an-equestrian-sponsorship-agreement/",
@@ -1347,6 +1295,18 @@
       "title_b": "Do I Need an LLC to Start a Horse Business? |"
     },
     {
+      "a": "/business/what-legal-documents-do-i-need-for-a-horse-business/",
+      "b": "/business/partnership-agreement-for-horse-business/",
+      "family_a": "business",
+      "family_b": "business",
+      "body_similarity": 0.856,
+      "cosine_similarity": 0.9724,
+      "shingle_similarity": 0.6399,
+      "intent_similarity": 0.2857,
+      "title_a": "What Legal Documents Do I Need for a Horse |",
+      "title_b": "Partnership Agreement for a Horse Business |"
+    },
+    {
       "a": "/ip/what-should-be-in-an-equestrian-sponsorship-agreement/",
       "b": "/ip/can-a-sponsor-use-my-image-without-permission/",
       "family_a": "ip",
@@ -1360,15 +1320,15 @@
     },
     {
       "a": "/business/partnership-agreement-for-horse-business/",
-      "b": "/business/how-do-i-separate-my-horse-business-from-personal-assets/",
+      "b": "/business/horse-syndicate-legal-structure/",
       "family_a": "business",
       "family_b": "business",
-      "body_similarity": 0.8542,
-      "cosine_similarity": 0.9694,
-      "shingle_similarity": 0.6402,
-      "intent_similarity": 0.2857,
+      "body_similarity": 0.8539,
+      "cosine_similarity": 0.9655,
+      "shingle_similarity": 0.6467,
+      "intent_similarity": 0.1429,
       "title_a": "Partnership Agreement for a Horse Business |",
-      "title_b": "How Do I Separate My Horse Business from |"
+      "title_b": "Horse Syndicate Legal Structure |"
     },
     {
       "a": "/ip/how-do-i-protect-my-horse-business-brand/",
@@ -1431,6 +1391,18 @@
       "title_b": "What Liability Does a Trainer Have? |"
     },
     {
+      "a": "/boarding/who-pays-vet-bills-while-a-horse-is-boarded/",
+      "b": "/boarding/who-is-liable-if-a-horse-is-injured-while-boarded/",
+      "family_a": "boarding",
+      "family_b": "boarding",
+      "body_similarity": 0.8524,
+      "cosine_similarity": 0.9455,
+      "shingle_similarity": 0.6795,
+      "intent_similarity": 0.2857,
+      "title_a": "Who Pays Vet Bills While a Horse Is Boarded? |",
+      "title_b": "Who Is Liable If a Horse Is Injured While |"
+    },
+    {
       "a": "/business/how-to-start-a-boarding-barn-legally/",
       "b": "/business/how-do-i-legally-start-a-horse-business/",
       "family_a": "business",
@@ -1453,18 +1425,6 @@
       "intent_similarity": 0.25,
       "title_a": "Where Who Is Responsible After a Horse Sale |",
       "title_b": "How to Think About When Does Ownership |"
-    },
-    {
-      "a": "/business/partnership-agreement-for-horse-business/",
-      "b": "/business/how-to-start-a-boarding-barn-legally/",
-      "family_a": "business",
-      "family_b": "business",
-      "body_similarity": 0.8521,
-      "cosine_similarity": 0.9674,
-      "shingle_similarity": 0.638,
-      "intent_similarity": 0,
-      "title_a": "Partnership Agreement for a Horse Business |",
-      "title_b": "How to Start a Boarding Barn Legally |"
     },
     {
       "a": "/insights/2026-05-10/how-to-think-about-horse-sale-contract-vs-bill-of-sale-before-you-act/",
@@ -1515,7 +1475,7 @@
       "b": "/compare/horse-lease-vs-horse-purchase/",
       "family_a": "compare",
       "family_b": "compare",
-      "body_similarity": 0.557,
+      "body_similarity": 0.5409,
       "intent_similarity": 1,
       "title_a": "Lease vs Purchase Horse |",
       "title_b": "Horse lease vs horse purchase |"
@@ -1545,7 +1505,7 @@
       "b": "/faq/what-should-be-included-in-a-horse-bill-of-sale/",
       "family_a": "insights",
       "family_b": "faq",
-      "body_similarity": 0.2861,
+      "body_similarity": 0.2854,
       "intent_similarity": 1,
       "title_a": "Why What Should Be Included in a Horse Bill |",
       "title_b": "What Should Be Included in a Horse Bill of |"
@@ -1565,7 +1525,7 @@
       "b": "/faq/what-happens-if-a-horse-is-misrepresented-in-a-sale/",
       "family_a": "insights",
       "family_b": "faq",
-      "body_similarity": 0.2475,
+      "body_similarity": 0.2473,
       "intent_similarity": 1,
       "title_a": "Why What Happens If a Horse Is Misrepresented |",
       "title_b": "What Happens If a Horse Is Misrepresented in |"
@@ -1675,7 +1635,7 @@
       "b": "/compare/horse-lease-vs-horse-trial-agreement/",
       "family_a": "leases",
       "family_b": "compare",
-      "body_similarity": 0.6522,
+      "body_similarity": 0.6513,
       "intent_similarity": 0.75,
       "title_a": "What Is a Horse Trial Agreement? |",
       "title_b": "Horse lease vs horse trial agreement |"
