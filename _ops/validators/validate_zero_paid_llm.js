@@ -199,7 +199,33 @@ async function routerCases() {
   for (const bad of [{ policy: { max_cost_usd: 0.01, paid_fallback: false } }, { policy: { max_cost_usd: 0, paid_fallback: true } }, { policy: { max_cost_usd: 0, paid_fallback: false }, free_models: ['openai/gpt-4o-mini'] }]) {
     if (!policyErrors(bad).length) fail(`router: policy ${JSON.stringify(bad)} was accepted`);
   }
-  return 8;
+  // The real consumer: the PAA adapter must rethrow PaidCostError and read the reader's stop names.
+  const routerMod = require(path.join(ROOT, 'scripts/llm/free_router.js'));
+  const realChat = routerMod.freeChat;
+  let mode = {};
+  routerMod.freeChat = (o) => realChat({ ...o, root: ROOT, plan, log, ...mode });
+  const adapterPath = path.join(ROOT, 'scripts/community/adapters/google_paa_adapter.js');
+  delete require.cache[adapterPath];
+  const adapter = require(adapterPath);
+  const live = process.env.COLLECT_LIVE_SIGNALS;
+  process.env.COLLECT_LIVE_SIGNALS = '1';
+  const source = { source_key: 'zero_paid_test', base_url: 'https://example.com/', search_terms: ['horse lease questions'] };
+  try {
+    threw = false;
+    mode = { env, fetchImpl: resp(200, { model: FREE, choices: [{ message: { content: 'Who pays?' } }], usage: { cost: 0.01 } }) };
+    try { await quiet(() => { resetFreeReader(); return adapter.collect(source); }); } catch (e) { threw = e instanceof PaidCostError; }
+    if (!threw) fail('adapter: google_paa_adapter swallowed a PaidCostError instead of failing the run');
+    mode = { env: {}, fetchImpl: async () => { throw new Error('no network expected'); } };
+    const nk = await quiet(() => { resetFreeReader(); return adapter.collect(source); });
+    mode = { env, fetchImpl: resp(200, { model: FREE, choices: [{ message: { content: 'Who pays the vet bills on a leased horse?' } }], usage: { cost: 0 } }) };
+    const good = await quiet(() => { resetFreeReader(); return adapter.collect(source); });
+    if (good.status !== 'success_with_data' || !good.rows.length || good.rows[0].model !== FREE || good.rows[0].model_lane !== 'openrouter_free') fail(`adapter: a $0 plan answer did not become rows naming the plan model and lane (got ${good.status}, ${good.rows.length} rows, ${good.rows[0] && good.rows[0].model_lane})`);
+    if (nk.status !== 'skipped_not_configured' || nk.error !== 'FREE_MODEL_KEY_MISSING') fail(`adapter: no key did not end skipped_not_configured / FREE_MODEL_KEY_MISSING (got ${nk.status} ${nk.error})`);
+  } finally {
+    routerMod.freeChat = realChat;
+    if (live === undefined) delete process.env.COLLECT_LIVE_SIGNALS; else process.env.COLLECT_LIVE_SIGNALS = live;
+  }
+  return 11;
 }
 
 routerCases().catch((e) => { fail(`router behaviour cases crashed: ${e.message}`); return 0; }).then((cases) => {

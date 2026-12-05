@@ -18,7 +18,7 @@ async function collect(source){
     catch(err){if(err instanceof PaidCostError)throw err;console.warn(`[google_paa_adapter] ${source.source_key} query failed: ${term} (${err.message})`);continue;}
     if(!r.ok){stop=r.stop;if(r.stop!=='NO_FREE_MODEL')break;continue;}
     const candidates=r.content.split(/\n+/).map(x=>x.replace(/^[-*\d.()\s]+/,'').trim()).filter(x=>x.endsWith('?')&&x.length>=15&&x.length<=220);
-    for(const q of candidates.slice(0,8)){const signal=buildRawSignal(source,{title:q,source_url:source.base_url,short_excerpt:q},rows.length);if(signal){signal.evidence_class='free_model_suggested_query_demand';signal.legal_authority=false;signal.model=r.model;rows.push(signal);}}
+    for(const q of candidates.slice(0,8)){const signal=buildRawSignal(source,{title:q,source_url:source.base_url,short_excerpt:q},rows.length);if(signal){signal.evidence_class='free_model_suggested_query_demand';signal.legal_authority=false;signal.model=r.model;signal.model_lane=r.lane;rows.push(signal);}}
   }
   if(!rows.length&&stop)return {status:stop==='FREE_MODEL_KEY_MISSING'?'skipped_not_configured':'skipped_named_stop',rows:[],error:stop};
   return {status:rows.length?'success_with_data':'success_empty',rows};
