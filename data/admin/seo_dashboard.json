@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T21:35:13.000Z",
-  "measurement_fingerprint": "455eb7b7d107a9495ac3e3b0c4e7dd532e0cf6c2548c9a28758bdaae399e6946",
+  "generated_at": "2026-12-05T21:24:18.000Z",
+  "measurement_fingerprint": "0e7b87011264eb26d7bc31e91069c876a81d4e72f2caf6231d8e7e4087798537",
   "title": "LLM Citation Velocity Dashboard",
   "purpose": "Real generated-health dashboard for SEO, AEO, GEO, LLM citation readiness, Wise Covington routing, signal ingestion, rendered-page health, page uniqueness, and workflow trace next steps.",
   "truth_boundary": "Scores are regenerated from the current repo files and freshly rendered dist HTML on every release build. Existing-page similarity findings are advisory and require owner approval before any live change. Draft similarity is automatically repaired before approval eligibility. These local measurements do not prove live GitHub Actions, live GSC, Bing, or IndexNow until those provider workflows run after apply.",
@@ -22,7 +22,7 @@
   ],
   "health": {
     "citation_velocity": 99,
-    "seo": 80,
+    "seo": 81,
     "aeo": 100,
     "geo": 100,
     "routing_contact": 100,
@@ -35,23 +35,23 @@
     "metadata_completeness": 100
   },
   "metrics": {
-    "rendered_public_pages": 625,
-    "total_html_pages": 625,
-    "sitemap_url_count": 364,
-    "title_present": 625,
-    "description_present": 625,
-    "canonical_present": 625,
-    "duplicate_title_groups": 262,
+    "rendered_public_pages": 633,
+    "total_html_pages": 633,
+    "sitemap_url_count": 372,
+    "title_present": 633,
+    "description_present": 633,
+    "canonical_present": 633,
+    "duplicate_title_groups": 263,
     "duplicate_description_groups": 94,
-    "high_similarity_pairs": 108,
+    "high_similarity_pairs": 112,
     "intent_overlap_pairs": 23,
-    "uniqueness_review_clusters": 17,
+    "uniqueness_review_clusters": 19,
     "drafts_automatically_differentiated": 265,
     "draft_uniqueness_failures": 0,
-    "jsonld_present": 625,
-    "article_schema_pages": 625,
-    "breadcrumb_schema_pages": 625,
-    "internal_link_healthy_pages": 625,
+    "jsonld_present": 633,
+    "article_schema_pages": 633,
+    "breadcrumb_schema_pages": 633,
+    "internal_link_healthy_pages": 633,
     "zero_internal_link_pages": 0,
     "weak_internal_link_pages": 0,
     "draft_items": 25,
@@ -107,7 +107,7 @@
   },
   "panels": {
     "seo": {
-      "score": 80,
+      "score": 81,
       "instructions": "Improve rendered title/meta/canonical coverage, sitemap parity, duplicate metadata warnings, body similarity, intent overlap, and crawl/index readiness. Existing-page findings remain owner-reviewed."
     },
     "aeo": {
@@ -175,7 +175,7 @@
         "https://github.com/seq23/horse-legal-guide-velocity/edit/main/scripts/build/write_pages.js",
         "https://github.com/seq23/horse-legal-guide-velocity/edit/main/scripts/build/write_reference_pages.js"
       ],
-      "source_metric": "262 duplicate title groups",
+      "source_metric": "263 duplicate title groups",
       "measurement": ""
     },
     {
@@ -280,7 +280,7 @@
       "github_edit_urls": [
         "https://github.com/seq23/horse-legal-guide-velocity/blob/main/data/admin/consolidation_review_ledger.json"
       ],
-      "source_metric": "108 pairs at or above 0.85 body similarity",
+      "source_metric": "112 pairs at or above 0.85 body similarity",
       "measurement": ""
     },
     {

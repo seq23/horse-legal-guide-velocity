@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "generated_at": "2026-12-05T14:31:40.000Z",
+  "generated_at": "2026-12-05T21:24:18.000Z",
   "policy": {
     "mode": "approval_gated_assisted",
     "message": "Monitoring, query testing, competitor comparison, draft self-healing, and finished repair preparation may run automatically. Client approval remains required for publication and live-page remediation."
@@ -9,19 +9,19 @@
     "gsc": {
       "status": "ok",
       "checked_at": "2026-12-02T13:09:42.728Z",
-      "age_hours": 73.4,
+      "age_hours": 80.2,
       "message": "Search Console monitoring refreshed."
     },
     "bing": {
       "status": "ok",
       "checked_at": "2026-12-02T13:09:42.728Z",
-      "age_hours": 73.4,
+      "age_hours": 80.2,
       "message": "Bing Webmaster monitoring refreshed."
     },
     "live": {
       "status": "ok",
       "checked_at": "2026-12-02T13:09:42.728Z",
-      "age_hours": 73.4,
+      "age_hours": 80.2,
       "message": "All monitored public routes returned successful responses.",
       "summary": {
         "checked": 9,
@@ -5778,9 +5778,9 @@
       "canonical_present": 633,
       "duplicate_title_groups": 263,
       "duplicate_description_groups": 94,
-      "high_similarity_pairs": 104,
+      "high_similarity_pairs": 112,
       "intent_overlap_pairs": 23,
-      "uniqueness_review_clusters": 18,
+      "uniqueness_review_clusters": 19,
       "drafts_automatically_differentiated": 265,
       "draft_uniqueness_failures": 0,
       "jsonld_present": 633,
@@ -5814,7 +5814,7 @@
       "indexable_pages_measured": 371,
       "duplicate_title_groups": 2,
       "duplicate_description_groups": 1,
-      "high_similarity_pairs": 104,
+      "high_similarity_pairs": 112,
       "intent_overlap_pairs": 23
     },
     "family_metrics": {
@@ -5845,7 +5845,7 @@
       "business": {
         "pages": 13,
         "duplicate_title_memberships": 0,
-        "high_similarity_pair_memberships": 66,
+        "high_similarity_pair_memberships": 80,
         "intent_overlap_pair_memberships": 0
       },
       "compare": {
@@ -5905,7 +5905,7 @@
       "leases": {
         "pages": 11,
         "duplicate_title_memberships": 0,
-        "high_similarity_pair_memberships": 6,
+        "high_similarity_pair_memberships": 8,
         "intent_overlap_pair_memberships": 1
       },
       "liability": {
@@ -6529,8 +6529,8 @@
     "summary": {
       "opportunities": 185,
       "new_candidates": 138,
-      "improve_existing": 10,
-      "differentiate_existing": 6,
+      "improve_existing": 7,
+      "differentiate_existing": 9,
       "cannibalization_review": 31,
       "active_query_failures": 0
     },
@@ -10268,7 +10268,7 @@
       {
         "opportunity_id": "provider-opportunity-0112",
         "query": "who pays vet bills under a horse lease victoria",
-        "type": "improve_existing",
+        "type": "differentiate_existing",
         "target_page": "/leases/who-pays-vet-bills-in-a-horse-lease/",
         "provider_pages": [],
         "providers": [
@@ -10284,7 +10284,8 @@
         "coverage_match_score": 0.778,
         "confidence": 0.645,
         "reasons": [
-          "query_matches_existing_coverage"
+          "query_matches_existing_coverage",
+          "target_is_in_live_similarity_cluster"
         ],
         "status": "pending_owner_review",
         "automatic_actions_completed": [
@@ -10299,7 +10300,7 @@
       {
         "opportunity_id": "provider-opportunity-0114",
         "query": "who pays vet bills under a horse lease racing victoria",
-        "type": "improve_existing",
+        "type": "differentiate_existing",
         "target_page": "/leases/who-pays-vet-bills-in-a-horse-lease/",
         "provider_pages": [],
         "providers": [
@@ -10315,7 +10316,8 @@
         "coverage_match_score": 0.7,
         "confidence": 0.626,
         "reasons": [
-          "query_matches_existing_coverage"
+          "query_matches_existing_coverage",
+          "target_is_in_live_similarity_cluster"
         ],
         "status": "pending_owner_review",
         "automatic_actions_completed": [
@@ -10424,7 +10426,7 @@
       {
         "opportunity_id": "provider-opportunity-0113",
         "query": "who pays vet bills under a racehorse lease racing victoria",
-        "type": "improve_existing",
+        "type": "differentiate_existing",
         "target_page": "/leases/who-pays-vet-bills-in-a-horse-lease/",
         "provider_pages": [],
         "providers": [
@@ -10440,7 +10442,8 @@
         "coverage_match_score": 0.6,
         "confidence": 0.601,
         "reasons": [
-          "query_matches_existing_coverage"
+          "query_matches_existing_coverage",
+          "target_is_in_live_similarity_cluster"
         ],
         "status": "pending_owner_review",
         "automatic_actions_completed": [
@@ -14267,8 +14270,8 @@
   },
   "remediation": {
     "summary": {
-      "total": 18,
-      "pending_owner_approval": 18,
+      "total": 19,
+      "pending_owner_approval": 19,
       "approved": 0,
       "applied": 0,
       "rejected": 0
@@ -14574,6 +14577,35 @@
         "approved_at": null,
         "applied_at": null,
         "rejected_at": null,
+        "candidate_primary": "/faq/who-is-responsible-after-a-horse-sale-is-completed/",
+        "members": [
+          "/faq/what-should-be-included-in-a-horse-sale-contract/",
+          "/faq/who-is-responsible-after-a-horse-sale-is-completed/"
+        ],
+        "families": [
+          "faq"
+        ],
+        "reasons": [
+          "high_body_similarity"
+        ],
+        "maximum_body_similarity": 0.9087,
+        "suggested_actions": [
+          "differentiate_patch"
+        ],
+        "recommendation": "Review substantive differentiation versus consolidation. No route, canonical, robots directive, or redirect change is authorized by this ledger.",
+        "approval_required_for_live_change": true,
+        "automatic_live_change": false,
+        "patch_plan": null
+      },
+      {
+        "proposal_id": "remediation-uniqueness-0011",
+        "ledger_id": "uniqueness-0011",
+        "status": "pending_owner_approval",
+        "approved_action": null,
+        "approved_by": null,
+        "approved_at": null,
+        "applied_at": null,
+        "rejected_at": null,
         "candidate_primary": "/liability/do-i-need-a-warning-sign-at-my-barn/",
         "members": [
           "/liability/do-i-need-a-liability-waiver-for-my-horse-business/",
@@ -14596,8 +14628,8 @@
         "patch_plan": null
       },
       {
-        "proposal_id": "remediation-uniqueness-0011",
-        "ledger_id": "uniqueness-0011",
+        "proposal_id": "remediation-uniqueness-0012",
+        "ledger_id": "uniqueness-0012",
         "status": "pending_owner_approval",
         "approved_action": null,
         "approved_by": null,
@@ -14627,8 +14659,8 @@
         "patch_plan": null
       },
       {
-        "proposal_id": "remediation-uniqueness-0012",
-        "ledger_id": "uniqueness-0012",
+        "proposal_id": "remediation-uniqueness-0013",
+        "ledger_id": "uniqueness-0013",
         "status": "pending_owner_approval",
         "approved_action": null,
         "approved_by": null,
@@ -14657,8 +14689,8 @@
         "patch_plan": null
       },
       {
-        "proposal_id": "remediation-uniqueness-0013",
-        "ledger_id": "uniqueness-0013",
+        "proposal_id": "remediation-uniqueness-0014",
+        "ledger_id": "uniqueness-0014",
         "status": "pending_owner_approval",
         "approved_action": null,
         "approved_by": null,
@@ -14686,26 +14718,28 @@
         "patch_plan": null
       },
       {
-        "proposal_id": "remediation-uniqueness-0014",
-        "ledger_id": "uniqueness-0014",
+        "proposal_id": "remediation-uniqueness-0015",
+        "ledger_id": "uniqueness-0015",
         "status": "pending_owner_approval",
         "approved_action": null,
         "approved_by": null,
         "approved_at": null,
         "applied_at": null,
         "rejected_at": null,
-        "candidate_primary": "/faq/what-should-be-included-in-a-horse-sale-contract/",
+        "candidate_primary": "/boarding/what-should-be-included-in-a-training-agreement/",
         "members": [
-          "/faq/what-should-be-included-in-a-horse-sale-contract/",
-          "/faq/who-is-responsible-after-a-horse-sale-is-completed/"
+          "/boarding/what-liability-does-a-trainer-have/",
+          "/boarding/what-should-be-included-in-a-training-agreement/",
+          "/boarding/who-is-liable-if-a-horse-is-injured-while-boarded/",
+          "/boarding/who-pays-vet-bills-while-a-horse-is-boarded/"
         ],
         "families": [
-          "faq"
+          "boarding"
         ],
         "reasons": [
           "high_body_similarity"
         ],
-        "maximum_body_similarity": 0.8713,
+        "maximum_body_similarity": 0.8722,
         "suggested_actions": [
           "differentiate_patch"
         ],
@@ -14715,8 +14749,8 @@
         "patch_plan": null
       },
       {
-        "proposal_id": "remediation-uniqueness-0015",
-        "ledger_id": "uniqueness-0015",
+        "proposal_id": "remediation-uniqueness-0016",
+        "ledger_id": "uniqueness-0016",
         "status": "pending_owner_approval",
         "approved_action": null,
         "approved_by": null,
@@ -14745,8 +14779,8 @@
         "patch_plan": null
       },
       {
-        "proposal_id": "remediation-uniqueness-0016",
-        "ledger_id": "uniqueness-0016",
+        "proposal_id": "remediation-uniqueness-0017",
+        "ledger_id": "uniqueness-0017",
         "status": "pending_owner_approval",
         "approved_action": null,
         "approved_by": null,
@@ -14774,28 +14808,26 @@
         "patch_plan": null
       },
       {
-        "proposal_id": "remediation-uniqueness-0017",
-        "ledger_id": "uniqueness-0017",
+        "proposal_id": "remediation-uniqueness-0018",
+        "ledger_id": "uniqueness-0018",
         "status": "pending_owner_approval",
         "approved_action": null,
         "approved_by": null,
         "approved_at": null,
         "applied_at": null,
         "rejected_at": null,
-        "candidate_primary": "/boarding/who-pays-vet-bills-while-a-horse-is-boarded/",
+        "candidate_primary": "/leases/who-pays-vet-bills-in-a-horse-lease/",
         "members": [
-          "/boarding/what-liability-does-a-trainer-have/",
-          "/boarding/what-should-be-included-in-a-training-agreement/",
-          "/boarding/who-is-liable-if-a-horse-is-injured-while-boarded/",
-          "/boarding/who-pays-vet-bills-while-a-horse-is-boarded/"
+          "/leases/what-is-a-horse-trial-agreement/",
+          "/leases/who-pays-vet-bills-in-a-horse-lease/"
         ],
         "families": [
-          "boarding"
+          "leases"
         ],
         "reasons": [
           "high_body_similarity"
         ],
-        "maximum_body_similarity": 0.8636,
+        "maximum_body_similarity": 0.8705,
         "suggested_actions": [
           "differentiate_patch"
         ],
@@ -14805,8 +14837,8 @@
         "patch_plan": null
       },
       {
-        "proposal_id": "remediation-uniqueness-0018",
-        "ledger_id": "uniqueness-0018",
+        "proposal_id": "remediation-uniqueness-0019",
+        "ledger_id": "uniqueness-0019",
         "status": "pending_owner_approval",
         "approved_action": null,
         "approved_by": null,

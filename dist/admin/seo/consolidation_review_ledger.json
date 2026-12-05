@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-05T14:31:40.000Z",
-  "source_fingerprint": "9c180bf2eeef0c9002b5d01d2e84aa9e93312c7e20dd7e90631cd1732dd6af9b",
+  "generated_at": "2026-12-05T21:24:18.000Z",
+  "source_fingerprint": "0e7b87011264eb26d7bc31e91069c876a81d4e72f2caf6231d8e7e4087798537",
   "policy": "Owner review only. This ledger never mutates live pages, routes, canonicals, robots directives, or redirects.",
   "automatic_live_changes_allowed": false,
-  "entry_count": 18,
+  "entry_count": 19,
   "entries": [
     {
       "ledger_id": "uniqueness-0001",
@@ -209,6 +209,25 @@
       "ledger_id": "uniqueness-0010",
       "status": "owner_review_required",
       "action_applied": "none",
+      "candidate_primary": "/faq/who-is-responsible-after-a-horse-sale-is-completed/",
+      "members": [
+        "/faq/what-should-be-included-in-a-horse-sale-contract/",
+        "/faq/who-is-responsible-after-a-horse-sale-is-completed/"
+      ],
+      "families": [
+        "faq"
+      ],
+      "reasons": [
+        "high_body_similarity"
+      ],
+      "maximum_body_similarity": 0.9087,
+      "recommendation": "Review substantive differentiation versus consolidation. No route, canonical, robots directive, or redirect change is authorized by this ledger.",
+      "approval_required_for_live_change": true
+    },
+    {
+      "ledger_id": "uniqueness-0011",
+      "status": "owner_review_required",
+      "action_applied": "none",
       "candidate_primary": "/liability/do-i-need-a-warning-sign-at-my-barn/",
       "members": [
         "/liability/do-i-need-a-liability-waiver-for-my-horse-business/",
@@ -226,7 +245,7 @@
       "approval_required_for_live_change": true
     },
     {
-      "ledger_id": "uniqueness-0011",
+      "ledger_id": "uniqueness-0012",
       "status": "owner_review_required",
       "action_applied": "none",
       "candidate_primary": "/scenario/is-it-too-late-to-fix-a-bad-horse-sale/",
@@ -247,7 +266,7 @@
       "approval_required_for_live_change": true
     },
     {
-      "ledger_id": "uniqueness-0012",
+      "ledger_id": "uniqueness-0013",
       "status": "owner_review_required",
       "action_applied": "none",
       "candidate_primary": "/compare/mediation-vs-litigation-horse-disputes/",
@@ -267,7 +286,7 @@
       "approval_required_for_live_change": true
     },
     {
-      "ledger_id": "uniqueness-0013",
+      "ledger_id": "uniqueness-0014",
       "status": "owner_review_required",
       "action_applied": "none",
       "candidate_primary": "/liability/what-is-the-equine-activity-liability-act/",
@@ -286,26 +305,28 @@
       "approval_required_for_live_change": true
     },
     {
-      "ledger_id": "uniqueness-0014",
+      "ledger_id": "uniqueness-0015",
       "status": "owner_review_required",
       "action_applied": "none",
-      "candidate_primary": "/faq/what-should-be-included-in-a-horse-sale-contract/",
+      "candidate_primary": "/boarding/what-should-be-included-in-a-training-agreement/",
       "members": [
-        "/faq/what-should-be-included-in-a-horse-sale-contract/",
-        "/faq/who-is-responsible-after-a-horse-sale-is-completed/"
+        "/boarding/what-liability-does-a-trainer-have/",
+        "/boarding/what-should-be-included-in-a-training-agreement/",
+        "/boarding/who-is-liable-if-a-horse-is-injured-while-boarded/",
+        "/boarding/who-pays-vet-bills-while-a-horse-is-boarded/"
       ],
       "families": [
-        "faq"
+        "boarding"
       ],
       "reasons": [
         "high_body_similarity"
       ],
-      "maximum_body_similarity": 0.8713,
+      "maximum_body_similarity": 0.8722,
       "recommendation": "Review substantive differentiation versus consolidation. No route, canonical, robots directive, or redirect change is authorized by this ledger.",
       "approval_required_for_live_change": true
     },
     {
-      "ledger_id": "uniqueness-0015",
+      "ledger_id": "uniqueness-0016",
       "status": "owner_review_required",
       "action_applied": "none",
       "candidate_primary": "/disputes/how-serious-is-a-legal-demand-letter/",
@@ -325,7 +346,7 @@
       "approval_required_for_live_change": true
     },
     {
-      "ledger_id": "uniqueness-0016",
+      "ledger_id": "uniqueness-0017",
       "status": "owner_review_required",
       "action_applied": "none",
       "candidate_primary": "/compare/horse-syndicate-agreement-vs-partnership-agreement/",
@@ -344,28 +365,26 @@
       "approval_required_for_live_change": true
     },
     {
-      "ledger_id": "uniqueness-0017",
+      "ledger_id": "uniqueness-0018",
       "status": "owner_review_required",
       "action_applied": "none",
-      "candidate_primary": "/boarding/who-pays-vet-bills-while-a-horse-is-boarded/",
+      "candidate_primary": "/leases/who-pays-vet-bills-in-a-horse-lease/",
       "members": [
-        "/boarding/what-liability-does-a-trainer-have/",
-        "/boarding/what-should-be-included-in-a-training-agreement/",
-        "/boarding/who-is-liable-if-a-horse-is-injured-while-boarded/",
-        "/boarding/who-pays-vet-bills-while-a-horse-is-boarded/"
+        "/leases/what-is-a-horse-trial-agreement/",
+        "/leases/who-pays-vet-bills-in-a-horse-lease/"
       ],
       "families": [
-        "boarding"
+        "leases"
       ],
       "reasons": [
         "high_body_similarity"
       ],
-      "maximum_body_similarity": 0.8636,
+      "maximum_body_similarity": 0.8705,
       "recommendation": "Review substantive differentiation versus consolidation. No route, canonical, robots directive, or redirect change is authorized by this ledger.",
       "approval_required_for_live_change": true
     },
     {
-      "ledger_id": "uniqueness-0018",
+      "ledger_id": "uniqueness-0019",
       "status": "owner_review_required",
       "action_applied": "none",
       "candidate_primary": "/questions/horse-sale-contract-free/",
