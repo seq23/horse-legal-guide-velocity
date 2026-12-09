@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "gsc_window": "2026-11-02..2026-11-29",
-  "gsc_collected_at": "2026-12-02T13:07:38.961Z",
+  "gsc_window": "2026-11-09..2026-12-06",
+  "gsc_collected_at": "2026-12-09T01:19:35.625Z",
   "measurement_rule": "Every target carries a source and a positive measured number with its unit. Unmeasured candidates are dropped with the reason. Units are never summed or compared across sources.",
   "precedence": [
     "gsc_export",
@@ -10,11 +10,11 @@
     "semrush_volume",
     "bing_keyword_research"
   ],
-  "target_count": 151,
+  "target_count": 171,
   "targets_by_source": {
-    "gsc_export": 89,
+    "gsc_export": 111,
     "gsc_history": 16,
-    "gsc_90d_evidence": 44,
+    "gsc_90d_evidence": 42,
     "semrush_volume": 2
   },
   "dropped_count": 1002,
@@ -24,22 +24,78 @@
   },
   "targets": [
     {
-      "query": "horse purchase agreement",
-      "query_norm": "horse purchase agreement",
+      "query": "how to start an equestrian business",
+      "query_norm": "how to start an equestrian business",
       "source": "gsc_export",
-      "number": 44,
+      "number": 72,
       "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
+      "window": "2026-11-09..2026-12-06",
+      "landing_page": "/hubs/equine-business-formation/",
+      "measurements": [
+        {
+          "source": "gsc_export",
+          "file": "data/search_intelligence/gsc_search_analytics_export.json",
+          "number": 72,
+          "unit": "google_impressions_28d",
+          "window": "2026-11-09..2026-12-06",
+          "clicks": 0,
+          "position": 57.6
+        },
+        {
+          "source": "gsc_90d_evidence",
+          "file": "data/queries/evidence/evidence_queries.json",
+          "number": 2,
+          "unit": "google_impressions_90d",
+          "window": "2026-05-25..2026-08-23",
+          "position": 77.5
+        }
+      ]
+    },
+    {
+      "query": "horse sale contract lawyer",
+      "query_norm": "horse sale contract lawyer",
+      "source": "gsc_export",
+      "number": 68,
+      "unit": "google_impressions_28d",
+      "window": "2026-11-09..2026-12-06",
       "landing_page": "/hubs/horse-sale-and-purchase/",
       "measurements": [
         {
           "source": "gsc_export",
           "file": "data/search_intelligence/gsc_search_analytics_export.json",
-          "number": 44,
+          "number": 68,
           "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
+          "window": "2026-11-09..2026-12-06",
           "clicks": 0,
-          "position": 60.1
+          "position": 67.3
+        },
+        {
+          "source": "gsc_90d_evidence",
+          "file": "data/queries/evidence/evidence_queries.json",
+          "number": 1,
+          "unit": "google_impressions_90d",
+          "window": "null..null",
+          "position": null
+        }
+      ]
+    },
+    {
+      "query": "horse purchase agreement",
+      "query_norm": "horse purchase agreement",
+      "source": "gsc_export",
+      "number": 50,
+      "unit": "google_impressions_28d",
+      "window": "2026-11-09..2026-12-06",
+      "landing_page": "/hubs/horse-sale-and-purchase/",
+      "measurements": [
+        {
+          "source": "gsc_export",
+          "file": "data/search_intelligence/gsc_search_analytics_export.json",
+          "number": 50,
+          "unit": "google_impressions_28d",
+          "window": "2026-11-09..2026-12-06",
+          "clicks": 0,
+          "position": 58.9
         },
         {
           "source": "gsc_90d_evidence",
@@ -59,78 +115,22 @@
       ]
     },
     {
-      "query": "horse sale contract lawyer",
-      "query_norm": "horse sale contract lawyer",
-      "source": "gsc_export",
-      "number": 40,
-      "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
-      "landing_page": "/hubs/horse-sale-and-purchase/",
-      "measurements": [
-        {
-          "source": "gsc_export",
-          "file": "data/search_intelligence/gsc_search_analytics_export.json",
-          "number": 40,
-          "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
-          "clicks": 0,
-          "position": 66.4
-        },
-        {
-          "source": "gsc_90d_evidence",
-          "file": "data/queries/evidence/evidence_queries.json",
-          "number": 1,
-          "unit": "google_impressions_90d",
-          "window": "null..null",
-          "position": null
-        }
-      ]
-    },
-    {
-      "query": "how to start an equestrian business",
-      "query_norm": "how to start an equestrian business",
-      "source": "gsc_export",
-      "number": 39,
-      "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
-      "landing_page": "/hubs/equine-business-formation/",
-      "measurements": [
-        {
-          "source": "gsc_export",
-          "file": "data/search_intelligence/gsc_search_analytics_export.json",
-          "number": 39,
-          "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
-          "clicks": 0,
-          "position": 57.3
-        },
-        {
-          "source": "gsc_90d_evidence",
-          "file": "data/queries/evidence/evidence_queries.json",
-          "number": 2,
-          "unit": "google_impressions_90d",
-          "window": "2026-05-25..2026-08-23",
-          "position": 77.5
-        }
-      ]
-    },
-    {
       "query": "black horse contract purchase",
       "query_norm": "black horse contract purchase",
       "source": "gsc_export",
-      "number": 32,
+      "number": 44,
       "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
+      "window": "2026-11-09..2026-12-06",
       "landing_page": "/hubs/horse-sale-and-purchase/",
       "measurements": [
         {
           "source": "gsc_export",
           "file": "data/search_intelligence/gsc_search_analytics_export.json",
-          "number": 32,
+          "number": 44,
           "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
+          "window": "2026-11-09..2026-12-06",
           "clicks": 0,
-          "position": 66.3
+          "position": 69.1
         }
       ]
     },
@@ -138,19 +138,19 @@
       "query": "horse bill of sale",
       "query_norm": "horse bill of sale",
       "source": "gsc_export",
-      "number": 30,
+      "number": 40,
       "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
+      "window": "2026-11-09..2026-12-06",
       "landing_page": "/questions/horse-bill-of-sale-template/",
       "measurements": [
         {
           "source": "gsc_export",
           "file": "data/search_intelligence/gsc_search_analytics_export.json",
-          "number": 30,
+          "number": 40,
           "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
+          "window": "2026-11-09..2026-12-06",
           "clicks": 0,
-          "position": 48.5
+          "position": 43.3
         },
         {
           "source": "gsc_90d_evidence",
@@ -178,115 +178,27 @@
       ]
     },
     {
-      "query": "equine law",
-      "query_norm": "equine law",
+      "query": "buy an equestrian franchise",
+      "query_norm": "buy an equestrian franchise",
       "source": "gsc_export",
-      "number": 23,
+      "number": 34,
       "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
-      "landing_page": "/questions/what-is-horse-law/",
-      "measurements": [
-        {
-          "source": "gsc_export",
-          "file": "data/search_intelligence/gsc_search_analytics_export.json",
-          "number": 23,
-          "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
-          "clicks": 0,
-          "position": 44.7
-        },
-        {
-          "source": "gsc_90d_evidence",
-          "file": "data/queries/evidence/evidence_queries.json",
-          "number": 5,
-          "unit": "google_impressions_90d",
-          "window": "2026-05-25..2026-08-23",
-          "position": 92
-        }
-      ]
-    },
-    {
-      "query": "horse not as described",
-      "query_norm": "horse not as described",
-      "source": "gsc_export",
-      "number": 20,
-      "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
-      "landing_page": "/faq/what-happens-if-a-horse-is-misrepresented-in-a-sale/",
-      "measurements": [
-        {
-          "source": "gsc_export",
-          "file": "data/search_intelligence/gsc_search_analytics_export.json",
-          "number": 20,
-          "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
-          "clicks": 0,
-          "position": 70.1
-        }
-      ]
-    },
-    {
-      "query": "equine liability waiver qld",
-      "query_norm": "equine liability waiver qld",
-      "source": "gsc_export",
-      "number": 19,
-      "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
-      "landing_page": "/hubs/liability-waivers-insurance/",
-      "measurements": [
-        {
-          "source": "gsc_export",
-          "file": "data/search_intelligence/gsc_search_analytics_export.json",
-          "number": 19,
-          "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
-          "clicks": 0,
-          "position": 53.1
-        }
-      ]
-    },
-    {
-      "query": "equestrian franchise",
-      "query_norm": "equestrian franchise",
-      "source": "gsc_export",
-      "number": 17,
-      "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
+      "window": "2026-11-09..2026-12-06",
       "landing_page": "/business/how-to-start-a-horse-retail-business/",
       "measurements": [
         {
           "source": "gsc_export",
           "file": "data/search_intelligence/gsc_search_analytics_export.json",
-          "number": 17,
+          "number": 34,
           "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
+          "window": "2026-11-09..2026-12-06",
           "clicks": 0,
-          "position": 17
-        }
-      ]
-    },
-    {
-      "query": "horse sale contract",
-      "query_norm": "horse sale contract",
-      "source": "gsc_export",
-      "number": 12,
-      "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
-      "landing_page": "/hubs/horse-sale-and-purchase/",
-      "measurements": [
-        {
-          "source": "gsc_export",
-          "file": "data/search_intelligence/gsc_search_analytics_export.json",
-          "number": 12,
-          "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
-          "clicks": 0,
-          "position": 45.1
+          "position": 17.9
         },
         {
           "source": "gsc_90d_evidence",
           "file": "data/queries/evidence/evidence_queries.json",
-          "number": 1,
+          "number": 4,
           "unit": "google_impressions_90d",
           "window": "null..null",
           "position": null
@@ -294,77 +206,22 @@
       ]
     },
     {
-      "query": "image copyright ownership",
-      "query_norm": "image copyright ownership",
+      "query": "equine liability waiver qld",
+      "query_norm": "equine liability waiver qld",
       "source": "gsc_export",
-      "number": 11,
+      "number": 34,
       "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
-      "landing_page": "/compare/use-of-image-rights-vs-copyright-ownership/",
+      "window": "2026-11-09..2026-12-06",
+      "landing_page": "/hubs/liability-waivers-insurance/",
       "measurements": [
         {
           "source": "gsc_export",
           "file": "data/search_intelligence/gsc_search_analytics_export.json",
-          "number": 11,
+          "number": 34,
           "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
+          "window": "2026-11-09..2026-12-06",
           "clicks": 0,
-          "position": 28.5
-        }
-      ]
-    },
-    {
-      "query": "equestrian business franchise",
-      "query_norm": "equestrian business franchise",
-      "source": "gsc_export",
-      "number": 9,
-      "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
-      "landing_page": "/business/how-to-start-a-horse-retail-business/",
-      "measurements": [
-        {
-          "source": "gsc_export",
-          "file": "data/search_intelligence/gsc_search_analytics_export.json",
-          "number": 9,
-          "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
-          "clicks": 0,
-          "position": 44
-        }
-      ]
-    },
-    {
-      "query": "horse lease agreement",
-      "query_norm": "horse lease agreement",
-      "source": "gsc_export",
-      "number": 9,
-      "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
-      "landing_page": "/hubs/horse-lease-and-trial/",
-      "measurements": [
-        {
-          "source": "gsc_export",
-          "file": "data/search_intelligence/gsc_search_analytics_export.json",
-          "number": 9,
-          "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
-          "clicks": 0,
-          "position": 85.2
-        },
-        {
-          "source": "gsc_90d_evidence",
-          "file": "data/queries/evidence/evidence_queries.json",
-          "number": 2,
-          "unit": "google_impressions_90d",
-          "window": "2026-05-25..2026-08-23",
-          "position": 80.5
-        },
-        {
-          "source": "semrush_volume",
-          "file": "data/queries/evidence/evidence_queries.json",
-          "number": 720,
-          "unit": "modelled_monthly_searches",
-          "window": "semrush_keyword_magic (Portfolio Search Packet v2, pulled 2026-08-24)"
+          "position": 52.4
         }
       ]
     },
@@ -372,19 +229,19 @@
       "query": "start an equestrian business",
       "query_norm": "start an equestrian business",
       "source": "gsc_export",
-      "number": 9,
+      "number": 33,
       "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
+      "window": "2026-11-09..2026-12-06",
       "landing_page": "/business/how-to-start-a-horse-retail-business/",
       "measurements": [
         {
           "source": "gsc_export",
           "file": "data/search_intelligence/gsc_search_analytics_export.json",
-          "number": 9,
+          "number": 33,
           "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
+          "window": "2026-11-09..2026-12-06",
           "clicks": 0,
-          "position": 60.1
+          "position": 61.4
         },
         {
           "source": "gsc_90d_evidence",
@@ -397,22 +254,138 @@
       ]
     },
     {
-      "query": "equine bill of sale",
-      "query_norm": "equine bill of sale",
+      "query": "equestrian franchise",
+      "query_norm": "equestrian franchise",
       "source": "gsc_export",
-      "number": 8,
+      "number": 31,
       "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
-      "landing_page": "/hubs/horse-sale-and-purchase/",
+      "window": "2026-11-09..2026-12-06",
+      "landing_page": "/business/how-to-start-a-horse-retail-business/",
       "measurements": [
         {
           "source": "gsc_export",
           "file": "data/search_intelligence/gsc_search_analytics_export.json",
-          "number": 8,
+          "number": 31,
           "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
+          "window": "2026-11-09..2026-12-06",
           "clicks": 0,
-          "position": 47.6
+          "position": 18.1
+        }
+      ]
+    },
+    {
+      "query": "equine law",
+      "query_norm": "equine law",
+      "source": "gsc_export",
+      "number": 29,
+      "unit": "google_impressions_28d",
+      "window": "2026-11-09..2026-12-06",
+      "landing_page": "/insights/",
+      "measurements": [
+        {
+          "source": "gsc_export",
+          "file": "data/search_intelligence/gsc_search_analytics_export.json",
+          "number": 29,
+          "unit": "google_impressions_28d",
+          "window": "2026-11-09..2026-12-06",
+          "clicks": 0,
+          "position": 46.7
+        },
+        {
+          "source": "gsc_90d_evidence",
+          "file": "data/queries/evidence/evidence_queries.json",
+          "number": 5,
+          "unit": "google_impressions_90d",
+          "window": "2026-05-25..2026-08-23",
+          "position": 92
+        }
+      ]
+    },
+    {
+      "query": "equestrian business franchise",
+      "query_norm": "equestrian business franchise",
+      "source": "gsc_export",
+      "number": 22,
+      "unit": "google_impressions_28d",
+      "window": "2026-11-09..2026-12-06",
+      "landing_page": "/hubs/equine-business-formation/",
+      "measurements": [
+        {
+          "source": "gsc_export",
+          "file": "data/search_intelligence/gsc_search_analytics_export.json",
+          "number": 22,
+          "unit": "google_impressions_28d",
+          "window": "2026-11-09..2026-12-06",
+          "clicks": 0,
+          "position": 45.5
+        }
+      ]
+    },
+    {
+      "query": "equestrian franchise opportunity",
+      "query_norm": "equestrian franchise opportunity",
+      "source": "gsc_export",
+      "number": 22,
+      "unit": "google_impressions_28d",
+      "window": "2026-11-09..2026-12-06",
+      "landing_page": "/business/how-to-start-a-horse-retail-business/",
+      "measurements": [
+        {
+          "source": "gsc_export",
+          "file": "data/search_intelligence/gsc_search_analytics_export.json",
+          "number": 22,
+          "unit": "google_impressions_28d",
+          "window": "2026-11-09..2026-12-06",
+          "clicks": 0,
+          "position": 27.5
+        },
+        {
+          "source": "gsc_90d_evidence",
+          "file": "data/queries/evidence/evidence_queries.json",
+          "number": 1,
+          "unit": "google_impressions_90d",
+          "window": "null..null",
+          "position": null
+        }
+      ]
+    },
+    {
+      "query": "horse not as described",
+      "query_norm": "horse not as described",
+      "source": "gsc_export",
+      "number": 20,
+      "unit": "google_impressions_28d",
+      "window": "2026-11-09..2026-12-06",
+      "landing_page": "/faq/what-happens-if-a-horse-is-misrepresented-in-a-sale/",
+      "measurements": [
+        {
+          "source": "gsc_export",
+          "file": "data/search_intelligence/gsc_search_analytics_export.json",
+          "number": 20,
+          "unit": "google_impressions_28d",
+          "window": "2026-11-09..2026-12-06",
+          "clicks": 0,
+          "position": 70.1
+        }
+      ]
+    },
+    {
+      "query": "equine bill of sale",
+      "query_norm": "equine bill of sale",
+      "source": "gsc_export",
+      "number": 19,
+      "unit": "google_impressions_28d",
+      "window": "2026-11-09..2026-12-06",
+      "landing_page": "/questions/horse-bill-of-sale-template/",
+      "measurements": [
+        {
+          "source": "gsc_export",
+          "file": "data/search_intelligence/gsc_search_analytics_export.json",
+          "number": 19,
+          "unit": "google_impressions_28d",
+          "window": "2026-11-09..2026-12-06",
+          "clicks": 0,
+          "position": 30.7
         },
         {
           "source": "gsc_90d_evidence",
@@ -432,42 +405,22 @@
       ]
     },
     {
-      "query": "equine liability waiver",
-      "query_norm": "equine liability waiver",
-      "source": "gsc_export",
-      "number": 7,
-      "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
-      "landing_page": "/hubs/liability-waivers-insurance/",
-      "measurements": [
-        {
-          "source": "gsc_export",
-          "file": "data/search_intelligence/gsc_search_analytics_export.json",
-          "number": 7,
-          "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
-          "clicks": 0,
-          "position": 54.1
-        }
-      ]
-    },
-    {
       "query": "horse sales contract",
       "query_norm": "horse sales contract",
       "source": "gsc_export",
-      "number": 7,
+      "number": 19,
       "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
+      "window": "2026-11-09..2026-12-06",
       "landing_page": "/hubs/horse-sale-and-purchase/",
       "measurements": [
         {
           "source": "gsc_export",
           "file": "data/search_intelligence/gsc_search_analytics_export.json",
-          "number": 7,
+          "number": 19,
           "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
+          "window": "2026-11-09..2026-12-06",
           "clicks": 0,
-          "position": 65.1
+          "position": 63.3
         },
         {
           "source": "gsc_90d_evidence",
@@ -480,50 +433,42 @@
       ]
     },
     {
-      "query": "buy an equestrian franchise",
-      "query_norm": "buy an equestrian franchise",
+      "query": "bill of sale for horse",
+      "query_norm": "bill of sale for horse",
       "source": "gsc_export",
-      "number": 6,
+      "number": 17,
       "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
-      "landing_page": "/business/how-to-start-a-horse-retail-business/",
+      "window": "2026-11-09..2026-12-06",
+      "landing_page": "/questions/horse-bill-of-sale-template/",
       "measurements": [
         {
           "source": "gsc_export",
           "file": "data/search_intelligence/gsc_search_analytics_export.json",
-          "number": 6,
+          "number": 17,
           "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
+          "window": "2026-11-09..2026-12-06",
           "clicks": 0,
-          "position": 16.5
-        },
-        {
-          "source": "gsc_90d_evidence",
-          "file": "data/queries/evidence/evidence_queries.json",
-          "number": 4,
-          "unit": "google_impressions_90d",
-          "window": "null..null",
-          "position": null
+          "position": 27.3
         }
       ]
     },
     {
-      "query": "equine sale agreements",
-      "query_norm": "equine sale agreements",
+      "query": "horse sale contract",
+      "query_norm": "horse sale contract",
       "source": "gsc_export",
-      "number": 6,
+      "number": 16,
       "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
+      "window": "2026-11-09..2026-12-06",
       "landing_page": "/hubs/horse-sale-and-purchase/",
       "measurements": [
         {
           "source": "gsc_export",
           "file": "data/search_intelligence/gsc_search_analytics_export.json",
-          "number": 6,
+          "number": 16,
           "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
+          "window": "2026-11-09..2026-12-06",
           "clicks": 0,
-          "position": 72.5
+          "position": 42
         },
         {
           "source": "gsc_90d_evidence",
@@ -536,22 +481,42 @@
       ]
     },
     {
+      "query": "image copyright ownership",
+      "query_norm": "image copyright ownership",
+      "source": "gsc_export",
+      "number": 16,
+      "unit": "google_impressions_28d",
+      "window": "2026-11-09..2026-12-06",
+      "landing_page": "/compare/use-of-image-rights-vs-copyright-ownership/",
+      "measurements": [
+        {
+          "source": "gsc_export",
+          "file": "data/search_intelligence/gsc_search_analytics_export.json",
+          "number": 16,
+          "unit": "google_impressions_28d",
+          "window": "2026-11-09..2026-12-06",
+          "clicks": 0,
+          "position": 29.2
+        }
+      ]
+    },
+    {
       "query": "horse law",
       "query_norm": "horse law",
       "source": "gsc_export",
-      "number": 6,
+      "number": 13,
       "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
+      "window": "2026-11-09..2026-12-06",
       "landing_page": "/questions/what-is-horse-law/",
       "measurements": [
         {
           "source": "gsc_export",
           "file": "data/search_intelligence/gsc_search_analytics_export.json",
-          "number": 6,
+          "number": 13,
           "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
+          "window": "2026-11-09..2026-12-06",
           "clicks": 0,
-          "position": 72
+          "position": 62.7
         },
         {
           "source": "gsc_90d_evidence",
@@ -564,22 +529,205 @@
       ]
     },
     {
-      "query": "horse sale agreement contract",
-      "query_norm": "horse sale agreement contract",
+      "query": "equine business insurance",
+      "query_norm": "equine business insurance",
       "source": "gsc_export",
-      "number": 6,
+      "number": 12,
       "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
-      "landing_page": "/questions/sales-contract-horse-agreement/",
+      "window": "2026-11-09..2026-12-06",
+      "landing_page": "/liability/do-i-need-insurance-for-my-horse-business/",
       "measurements": [
         {
           "source": "gsc_export",
           "file": "data/search_intelligence/gsc_search_analytics_export.json",
-          "number": 6,
+          "number": 12,
           "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
+          "window": "2026-11-09..2026-12-06",
           "clicks": 0,
-          "position": 67.3
+          "position": 12.2
+        }
+      ]
+    },
+    {
+      "query": "horse lease agreement",
+      "query_norm": "horse lease agreement",
+      "source": "gsc_export",
+      "number": 12,
+      "unit": "google_impressions_28d",
+      "window": "2026-11-09..2026-12-06",
+      "landing_page": "/hubs/horse-lease-and-trial/",
+      "measurements": [
+        {
+          "source": "gsc_export",
+          "file": "data/search_intelligence/gsc_search_analytics_export.json",
+          "number": 12,
+          "unit": "google_impressions_28d",
+          "window": "2026-11-09..2026-12-06",
+          "clicks": 0,
+          "position": 82.4
+        },
+        {
+          "source": "gsc_90d_evidence",
+          "file": "data/queries/evidence/evidence_queries.json",
+          "number": 2,
+          "unit": "google_impressions_90d",
+          "window": "2026-05-25..2026-08-23",
+          "position": 80.5
+        },
+        {
+          "source": "semrush_volume",
+          "file": "data/queries/evidence/evidence_queries.json",
+          "number": 720,
+          "unit": "modelled_monthly_searches",
+          "window": "semrush_keyword_magic (Portfolio Search Packet v2, pulled 2026-08-24)"
+        }
+      ]
+    },
+    {
+      "query": "how to franchise a riding school",
+      "query_norm": "how to franchise a riding school",
+      "source": "gsc_export",
+      "number": 12,
+      "unit": "google_impressions_28d",
+      "window": "2026-11-09..2026-12-06",
+      "landing_page": "/business/how-to-start-a-horse-retail-business/",
+      "measurements": [
+        {
+          "source": "gsc_export",
+          "file": "data/search_intelligence/gsc_search_analytics_export.json",
+          "number": 12,
+          "unit": "google_impressions_28d",
+          "window": "2026-11-09..2026-12-06",
+          "clicks": 0,
+          "position": 87.4
+        }
+      ]
+    },
+    {
+      "query": "equestrian franchise for barn owners",
+      "query_norm": "equestrian franchise for barn owners",
+      "source": "gsc_export",
+      "number": 11,
+      "unit": "google_impressions_28d",
+      "window": "2026-11-09..2026-12-06",
+      "landing_page": "/business/how-to-start-a-boarding-barn-legally/",
+      "measurements": [
+        {
+          "source": "gsc_export",
+          "file": "data/search_intelligence/gsc_search_analytics_export.json",
+          "number": 11,
+          "unit": "google_impressions_28d",
+          "window": "2026-11-09..2026-12-06",
+          "clicks": 0,
+          "position": 62.8
+        }
+      ]
+    },
+    {
+      "query": "spark equestrian franchise",
+      "query_norm": "spark equestrian franchise",
+      "source": "gsc_export",
+      "number": 11,
+      "unit": "google_impressions_28d",
+      "window": "2026-11-09..2026-12-06",
+      "landing_page": "/business/how-to-start-a-horse-retail-business/",
+      "measurements": [
+        {
+          "source": "gsc_export",
+          "file": "data/search_intelligence/gsc_search_analytics_export.json",
+          "number": 11,
+          "unit": "google_impressions_28d",
+          "window": "2026-11-09..2026-12-06",
+          "clicks": 0,
+          "position": 38.4
+        }
+      ]
+    },
+    {
+      "query": "equestrian franchise cost",
+      "query_norm": "equestrian franchise cost",
+      "source": "gsc_export",
+      "number": 9,
+      "unit": "google_impressions_28d",
+      "window": "2026-11-09..2026-12-06",
+      "landing_page": "/business/how-to-start-a-horse-retail-business/",
+      "measurements": [
+        {
+          "source": "gsc_export",
+          "file": "data/search_intelligence/gsc_search_analytics_export.json",
+          "number": 9,
+          "unit": "google_impressions_28d",
+          "window": "2026-11-09..2026-12-06",
+          "clicks": 0,
+          "position": 47
+        }
+      ]
+    },
+    {
+      "query": "horse business liability insurance",
+      "query_norm": "horse business liability insurance",
+      "source": "gsc_export",
+      "number": 9,
+      "unit": "google_impressions_28d",
+      "window": "2026-11-09..2026-12-06",
+      "landing_page": "/liability/do-i-need-insurance-for-my-horse-business/",
+      "measurements": [
+        {
+          "source": "gsc_export",
+          "file": "data/search_intelligence/gsc_search_analytics_export.json",
+          "number": 9,
+          "unit": "google_impressions_28d",
+          "window": "2026-11-09..2026-12-06",
+          "clicks": 0,
+          "position": 9.9
+        }
+      ]
+    },
+    {
+      "query": "equine sale agreements",
+      "query_norm": "equine sale agreements",
+      "source": "gsc_export",
+      "number": 8,
+      "unit": "google_impressions_28d",
+      "window": "2026-11-09..2026-12-06",
+      "landing_page": "/hubs/horse-sale-and-purchase/",
+      "measurements": [
+        {
+          "source": "gsc_export",
+          "file": "data/search_intelligence/gsc_search_analytics_export.json",
+          "number": 8,
+          "unit": "google_impressions_28d",
+          "window": "2026-11-09..2026-12-06",
+          "clicks": 0,
+          "position": 72.1
+        },
+        {
+          "source": "gsc_90d_evidence",
+          "file": "data/queries/evidence/evidence_queries.json",
+          "number": 1,
+          "unit": "google_impressions_90d",
+          "window": "null..null",
+          "position": null
+        }
+      ]
+    },
+    {
+      "query": "horse franchise opportunities",
+      "query_norm": "horse franchise opportunities",
+      "source": "gsc_export",
+      "number": 8,
+      "unit": "google_impressions_28d",
+      "window": "2026-11-09..2026-12-06",
+      "landing_page": "/business/how-to-start-a-horse-retail-business/",
+      "measurements": [
+        {
+          "source": "gsc_export",
+          "file": "data/search_intelligence/gsc_search_analytics_export.json",
+          "number": 8,
+          "unit": "google_impressions_28d",
+          "window": "2026-11-09..2026-12-06",
+          "clicks": 0,
+          "position": 60.1
         }
       ]
     },
@@ -587,19 +735,19 @@
       "query": "horse sales agreement",
       "query_norm": "horse sales agreement",
       "source": "gsc_export",
-      "number": 6,
+      "number": 8,
       "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
+      "window": "2026-11-09..2026-12-06",
       "landing_page": "/hubs/horse-sale-and-purchase/",
       "measurements": [
         {
           "source": "gsc_export",
           "file": "data/search_intelligence/gsc_search_analytics_export.json",
-          "number": 6,
+          "number": 8,
           "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
+          "window": "2026-11-09..2026-12-06",
           "clicks": 0,
-          "position": 54
+          "position": 65.5
         },
         {
           "source": "gsc_90d_evidence",
@@ -612,178 +760,22 @@
       ]
     },
     {
-      "query": "bill of sale for horse",
-      "query_norm": "bill of sale for horse",
+      "query": "equine liability waiver",
+      "query_norm": "equine liability waiver",
       "source": "gsc_export",
-      "number": 5,
+      "number": 7,
       "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
-      "landing_page": "/questions/horse-bill-of-sale-template/",
-      "measurements": [
-        {
-          "source": "gsc_export",
-          "file": "data/search_intelligence/gsc_search_analytics_export.json",
-          "number": 5,
-          "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
-          "clicks": 0,
-          "position": 25.4
-        }
-      ]
-    },
-    {
-      "query": "equine purchase",
-      "query_norm": "equine purchase",
-      "source": "gsc_export",
-      "number": 5,
-      "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
-      "landing_page": "/hubs/horse-sale-and-purchase/",
-      "measurements": [
-        {
-          "source": "gsc_export",
-          "file": "data/search_intelligence/gsc_search_analytics_export.json",
-          "number": 5,
-          "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
-          "clicks": 0,
-          "position": 66
-        }
-      ]
-    },
-    {
-      "query": "horse riding liability insurance",
-      "query_norm": "horse riding liability insurance",
-      "source": "gsc_export",
-      "number": 5,
-      "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
+      "window": "2026-11-09..2026-12-06",
       "landing_page": "/hubs/liability-waivers-insurance/",
       "measurements": [
         {
           "source": "gsc_export",
           "file": "data/search_intelligence/gsc_search_analytics_export.json",
-          "number": 5,
+          "number": 7,
           "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
+          "window": "2026-11-09..2026-12-06",
           "clicks": 0,
-          "position": 6.8
-        }
-      ]
-    },
-    {
-      "query": "how to franchise a riding school",
-      "query_norm": "how to franchise a riding school",
-      "source": "gsc_export",
-      "number": 5,
-      "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
-      "landing_page": "/business/how-to-start-a-horse-retail-business/",
-      "measurements": [
-        {
-          "source": "gsc_export",
-          "file": "data/search_intelligence/gsc_search_analytics_export.json",
-          "number": 5,
-          "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
-          "clicks": 0,
-          "position": 87.8
-        }
-      ]
-    },
-    {
-      "query": "bill of sale for a horse",
-      "query_norm": "bill of sale for a horse",
-      "source": "gsc_export",
-      "number": 4,
-      "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
-      "landing_page": "/questions/horse-bill-of-sale-template/",
-      "measurements": [
-        {
-          "source": "gsc_export",
-          "file": "data/search_intelligence/gsc_search_analytics_export.json",
-          "number": 4,
-          "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
-          "clicks": 0,
-          "position": 61
-        }
-      ]
-    },
-    {
-      "query": "equestrian franchise cost",
-      "query_norm": "equestrian franchise cost",
-      "source": "gsc_export",
-      "number": 4,
-      "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
-      "landing_page": "/business/how-to-start-a-horse-retail-business/",
-      "measurements": [
-        {
-          "source": "gsc_export",
-          "file": "data/search_intelligence/gsc_search_analytics_export.json",
-          "number": 4,
-          "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
-          "clicks": 0,
-          "position": 40
-        }
-      ]
-    },
-    {
-      "query": "equestrian franchise opportunity",
-      "query_norm": "equestrian franchise opportunity",
-      "source": "gsc_export",
-      "number": 4,
-      "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
-      "landing_page": "/business/how-to-start-a-horse-retail-business/",
-      "measurements": [
-        {
-          "source": "gsc_export",
-          "file": "data/search_intelligence/gsc_search_analytics_export.json",
-          "number": 4,
-          "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
-          "clicks": 0,
-          "position": 25.8
-        },
-        {
-          "source": "gsc_90d_evidence",
-          "file": "data/queries/evidence/evidence_queries.json",
-          "number": 1,
-          "unit": "google_impressions_90d",
-          "window": "null..null",
-          "position": null
-        }
-      ]
-    },
-    {
-      "query": "equestrian law",
-      "query_norm": "equestrian law",
-      "source": "gsc_export",
-      "number": 4,
-      "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
-      "landing_page": "/questions/what-is-horse-law/",
-      "measurements": [
-        {
-          "source": "gsc_export",
-          "file": "data/search_intelligence/gsc_search_analytics_export.json",
-          "number": 4,
-          "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
-          "clicks": 0,
-          "position": 94
-        },
-        {
-          "source": "gsc_90d_evidence",
-          "file": "data/queries/evidence/evidence_queries.json",
-          "number": 1,
-          "unit": "google_impressions_90d",
-          "window": "null..null",
-          "position": null
+          "position": 51.4
         }
       ]
     },
@@ -791,19 +783,19 @@
       "query": "equine lease agreement law firm wellington",
       "query_norm": "equine lease agreement law firm wellington",
       "source": "gsc_export",
-      "number": 4,
+      "number": 6,
       "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
+      "window": "2026-11-09..2026-12-06",
       "landing_page": "/compare/",
       "measurements": [
         {
           "source": "gsc_export",
           "file": "data/search_intelligence/gsc_search_analytics_export.json",
-          "number": 4,
+          "number": 6,
           "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
+          "window": "2026-11-09..2026-12-06",
           "clicks": 0,
-          "position": 57.3
+          "position": 62.2
         },
         {
           "source": "gsc_90d_evidence",
@@ -816,150 +808,22 @@
       ]
     },
     {
-      "query": "equine purchase process",
-      "query_norm": "equine purchase process",
-      "source": "gsc_export",
-      "number": 4,
-      "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
-      "landing_page": "/questions/buying-a-horse-contract-advice/",
-      "measurements": [
-        {
-          "source": "gsc_export",
-          "file": "data/search_intelligence/gsc_search_analytics_export.json",
-          "number": 4,
-          "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
-          "clicks": 0,
-          "position": 71.8
-        }
-      ]
-    },
-    {
-      "query": "horse insurance for leasing",
-      "query_norm": "horse insurance for leasing",
-      "source": "gsc_export",
-      "number": 4,
-      "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
-      "landing_page": "/faq/",
-      "measurements": [
-        {
-          "source": "gsc_export",
-          "file": "data/search_intelligence/gsc_search_analytics_export.json",
-          "number": 4,
-          "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
-          "clicks": 0,
-          "position": 5.8
-        }
-      ]
-    },
-    {
-      "query": "horse sale contract with first right of refusal",
-      "query_norm": "horse sale contract with first right of refusal",
-      "source": "gsc_export",
-      "number": 4,
-      "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
-      "landing_page": "/questions/horse-sale-agreement-first-right-of-refusal/",
-      "measurements": [
-        {
-          "source": "gsc_export",
-          "file": "data/search_intelligence/gsc_search_analytics_export.json",
-          "number": 4,
-          "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
-          "clicks": 0,
-          "position": 32
-        }
-      ]
-    },
-    {
-      "query": "bill of sale horses",
-      "query_norm": "bill of sale horses",
-      "source": "gsc_export",
-      "number": 3,
-      "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
-      "landing_page": "/questions/horse-bill-of-sale-free-printable/",
-      "measurements": [
-        {
-          "source": "gsc_export",
-          "file": "data/search_intelligence/gsc_search_analytics_export.json",
-          "number": 3,
-          "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
-          "clicks": 0,
-          "position": 65.7
-        }
-      ]
-    },
-    {
-      "query": "equine law advice",
-      "query_norm": "equine law advice",
-      "source": "gsc_export",
-      "number": 3,
-      "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
-      "landing_page": "/articles/",
-      "measurements": [
-        {
-          "source": "gsc_export",
-          "file": "data/search_intelligence/gsc_search_analytics_export.json",
-          "number": 3,
-          "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
-          "clicks": 0,
-          "position": 93.3
-        },
-        {
-          "source": "gsc_90d_evidence",
-          "file": "data/queries/evidence/evidence_queries.json",
-          "number": 2,
-          "unit": "google_impressions_90d",
-          "window": "2026-05-25..2026-08-23",
-          "position": 78.5
-        }
-      ]
-    },
-    {
-      "query": "horse equine bill of sale",
-      "query_norm": "horse equine bill of sale",
-      "source": "gsc_export",
-      "number": 3,
-      "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
-      "landing_page": "/questions/horse-bill-of-sale-template/",
-      "measurements": [
-        {
-          "source": "gsc_export",
-          "file": "data/search_intelligence/gsc_search_analytics_export.json",
-          "number": 3,
-          "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
-          "clicks": 0,
-          "position": 40
-        }
-      ]
-    },
-    {
       "query": "horse purchase dispute",
       "query_norm": "horse purchase dispute",
       "source": "gsc_export",
-      "number": 3,
+      "number": 6,
       "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
-      "landing_page": "/faq/what-happens-if-a-horse-is-misrepresented-in-a-sale/",
+      "window": "2026-11-09..2026-12-06",
+      "landing_page": "/faq/what-happens-if-a-horse-sale-goes-wrong/",
       "measurements": [
         {
           "source": "gsc_export",
           "file": "data/search_intelligence/gsc_search_analytics_export.json",
-          "number": 3,
+          "number": 6,
           "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
+          "window": "2026-11-09..2026-12-06",
           "clicks": 0,
-          "position": 15.3
+          "position": 30.3
         },
         {
           "source": "gsc_90d_evidence",
@@ -972,42 +836,250 @@
       ]
     },
     {
-      "query": "horse riding liability waiver",
-      "query_norm": "horse riding liability waiver",
+      "query": "horse sale agreement contract",
+      "query_norm": "horse sale agreement contract",
       "source": "gsc_export",
-      "number": 3,
+      "number": 6,
       "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
-      "landing_page": "/hubs/liability-waivers-insurance/",
+      "window": "2026-11-09..2026-12-06",
+      "landing_page": "/questions/sales-contract-horse-agreement/",
       "measurements": [
         {
           "source": "gsc_export",
           "file": "data/search_intelligence/gsc_search_analytics_export.json",
-          "number": 3,
+          "number": 6,
           "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
+          "window": "2026-11-09..2026-12-06",
           "clicks": 0,
-          "position": 2
+          "position": 67.3
         }
       ]
     },
     {
-      "query": "horse sale agreement",
-      "query_norm": "horse sale agreement",
+      "query": "bill of sale for a horse",
+      "query_norm": "bill of sale for a horse",
       "source": "gsc_export",
-      "number": 3,
+      "number": 5,
       "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
+      "window": "2026-11-09..2026-12-06",
+      "landing_page": "/questions/horse-bill-of-sale-template/",
+      "measurements": [
+        {
+          "source": "gsc_export",
+          "file": "data/search_intelligence/gsc_search_analytics_export.json",
+          "number": 5,
+          "unit": "google_impressions_28d",
+          "window": "2026-11-09..2026-12-06",
+          "clicks": 0,
+          "position": 61.8
+        }
+      ]
+    },
+    {
+      "query": "equestrian law",
+      "query_norm": "equestrian law",
+      "source": "gsc_export",
+      "number": 5,
+      "unit": "google_impressions_28d",
+      "window": "2026-11-09..2026-12-06",
+      "landing_page": "/questions/what-is-horse-law/",
+      "measurements": [
+        {
+          "source": "gsc_export",
+          "file": "data/search_intelligence/gsc_search_analytics_export.json",
+          "number": 5,
+          "unit": "google_impressions_28d",
+          "window": "2026-11-09..2026-12-06",
+          "clicks": 0,
+          "position": 95
+        },
+        {
+          "source": "gsc_90d_evidence",
+          "file": "data/queries/evidence/evidence_queries.json",
+          "number": 1,
+          "unit": "google_impressions_90d",
+          "window": "null..null",
+          "position": null
+        }
+      ]
+    },
+    {
+      "query": "equine professional liability",
+      "query_norm": "equine professional liability",
+      "source": "gsc_export",
+      "number": 5,
+      "unit": "google_impressions_28d",
+      "window": "2026-11-09..2026-12-06",
+      "landing_page": "/compare/llc-vs-insurance-for-horse-business-liability/",
+      "measurements": [
+        {
+          "source": "gsc_export",
+          "file": "data/search_intelligence/gsc_search_analytics_export.json",
+          "number": 5,
+          "unit": "google_impressions_28d",
+          "window": "2026-11-09..2026-12-06",
+          "clicks": 0,
+          "position": 26.4
+        }
+      ]
+    },
+    {
+      "query": "equine purchase",
+      "query_norm": "equine purchase",
+      "source": "gsc_export",
+      "number": 5,
+      "unit": "google_impressions_28d",
+      "window": "2026-11-09..2026-12-06",
       "landing_page": "/hubs/horse-sale-and-purchase/",
       "measurements": [
         {
           "source": "gsc_export",
           "file": "data/search_intelligence/gsc_search_analytics_export.json",
-          "number": 3,
+          "number": 5,
           "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
+          "window": "2026-11-09..2026-12-06",
           "clicks": 0,
-          "position": 52.7
+          "position": 66
+        }
+      ]
+    },
+    {
+      "query": "horse barn franchise opportunity",
+      "query_norm": "horse barn franchise opportunity",
+      "source": "gsc_export",
+      "number": 5,
+      "unit": "google_impressions_28d",
+      "window": "2026-11-09..2026-12-06",
+      "landing_page": "/business/how-to-start-a-boarding-barn-legally/",
+      "measurements": [
+        {
+          "source": "gsc_export",
+          "file": "data/search_intelligence/gsc_search_analytics_export.json",
+          "number": 5,
+          "unit": "google_impressions_28d",
+          "window": "2026-11-09..2026-12-06",
+          "clicks": 0,
+          "position": 60.6
+        }
+      ]
+    },
+    {
+      "query": "horse riding liability insurance",
+      "query_norm": "horse riding liability insurance",
+      "source": "gsc_export",
+      "number": 5,
+      "unit": "google_impressions_28d",
+      "window": "2026-11-09..2026-12-06",
+      "landing_page": "/hubs/liability-waivers-insurance/",
+      "measurements": [
+        {
+          "source": "gsc_export",
+          "file": "data/search_intelligence/gsc_search_analytics_export.json",
+          "number": 5,
+          "unit": "google_impressions_28d",
+          "window": "2026-11-09..2026-12-06",
+          "clicks": 0,
+          "position": 6.8
+        }
+      ]
+    },
+    {
+      "query": "horse trial contract",
+      "query_norm": "horse trial contract",
+      "source": "gsc_export",
+      "number": 5,
+      "unit": "google_impressions_28d",
+      "window": "2026-11-09..2026-12-06",
+      "landing_page": "/hubs/horse-lease-and-trial/",
+      "measurements": [
+        {
+          "source": "gsc_export",
+          "file": "data/search_intelligence/gsc_search_analytics_export.json",
+          "number": 5,
+          "unit": "google_impressions_28d",
+          "window": "2026-11-09..2026-12-06",
+          "clicks": 0,
+          "position": 20
+        }
+      ]
+    },
+    {
+      "query": "equestrian academy franchise",
+      "query_norm": "equestrian academy franchise",
+      "source": "gsc_export",
+      "number": 4,
+      "unit": "google_impressions_28d",
+      "window": "2026-11-09..2026-12-06",
+      "landing_page": "/business/how-to-start-a-horse-retail-business/",
+      "measurements": [
+        {
+          "source": "gsc_export",
+          "file": "data/search_intelligence/gsc_search_analytics_export.json",
+          "number": 4,
+          "unit": "google_impressions_28d",
+          "window": "2026-11-09..2026-12-06",
+          "clicks": 0,
+          "position": 57
+        }
+      ]
+    },
+    {
+      "query": "equine purchase process",
+      "query_norm": "equine purchase process",
+      "source": "gsc_export",
+      "number": 4,
+      "unit": "google_impressions_28d",
+      "window": "2026-11-09..2026-12-06",
+      "landing_page": "/questions/buying-a-horse-contract-advice/",
+      "measurements": [
+        {
+          "source": "gsc_export",
+          "file": "data/search_intelligence/gsc_search_analytics_export.json",
+          "number": 4,
+          "unit": "google_impressions_28d",
+          "window": "2026-11-09..2026-12-06",
+          "clicks": 0,
+          "position": 71.8
+        }
+      ]
+    },
+    {
+      "query": "horse insurance for leasing",
+      "query_norm": "horse insurance for leasing",
+      "source": "gsc_export",
+      "number": 4,
+      "unit": "google_impressions_28d",
+      "window": "2026-11-09..2026-12-06",
+      "landing_page": "/faq/",
+      "measurements": [
+        {
+          "source": "gsc_export",
+          "file": "data/search_intelligence/gsc_search_analytics_export.json",
+          "number": 4,
+          "unit": "google_impressions_28d",
+          "window": "2026-11-09..2026-12-06",
+          "clicks": 0,
+          "position": 5.8
+        }
+      ]
+    },
+    {
+      "query": "horse sale contract with first right of refusal",
+      "query_norm": "horse sale contract with first right of refusal",
+      "source": "gsc_export",
+      "number": 4,
+      "unit": "google_impressions_28d",
+      "window": "2026-11-09..2026-12-06",
+      "landing_page": "/questions/horse-sale-agreement-first-right-of-refusal/",
+      "measurements": [
+        {
+          "source": "gsc_export",
+          "file": "data/search_intelligence/gsc_search_analytics_export.json",
+          "number": 4,
+          "unit": "google_impressions_28d",
+          "window": "2026-11-09..2026-12-06",
+          "clicks": 0,
+          "position": 32
         }
       ]
     },
@@ -1015,19 +1087,19 @@
       "query": "horse trial agreement",
       "query_norm": "horse trial agreement",
       "source": "gsc_export",
-      "number": 3,
+      "number": 4,
       "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
+      "window": "2026-11-09..2026-12-06",
       "landing_page": "/hubs/horse-lease-and-trial/",
       "measurements": [
         {
           "source": "gsc_export",
           "file": "data/search_intelligence/gsc_search_analytics_export.json",
-          "number": 3,
+          "number": 4,
           "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
+          "window": "2026-11-09..2026-12-06",
           "clicks": 0,
-          "position": 29.7
+          "position": 32.8
         },
         {
           "source": "gsc_90d_evidence",
@@ -1040,22 +1112,22 @@
       ]
     },
     {
-      "query": "horse trial contract",
-      "query_norm": "horse trial contract",
+      "query": "horseback riding franchise",
+      "query_norm": "horseback riding franchise",
       "source": "gsc_export",
-      "number": 3,
+      "number": 4,
       "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
-      "landing_page": "/scenario/a-trial-horse-got-hurt-before-purchase-what-should-be-reviewed/",
+      "window": "2026-11-09..2026-12-06",
+      "landing_page": "/business/how-to-start-a-horse-retail-business/",
       "measurements": [
         {
           "source": "gsc_export",
           "file": "data/search_intelligence/gsc_search_analytics_export.json",
-          "number": 3,
+          "number": 4,
           "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
+          "window": "2026-11-09..2026-12-06",
           "clicks": 0,
-          "position": 21
+          "position": 49.5
         }
       ]
     },
@@ -1063,19 +1135,19 @@
       "query": "how do i create a legal contract for horse sale or purchase",
       "query_norm": "how do i create a legal contract for horse sale or purchase",
       "source": "gsc_export",
-      "number": 3,
+      "number": 4,
       "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
+      "window": "2026-11-09..2026-12-06",
       "landing_page": "/hubs/horse-sale-and-purchase/",
       "measurements": [
         {
           "source": "gsc_export",
           "file": "data/search_intelligence/gsc_search_analytics_export.json",
-          "number": 3,
+          "number": 4,
           "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
+          "window": "2026-11-09..2026-12-06",
           "clicks": 0,
-          "position": 44
+          "position": 49
         }
       ]
     },
@@ -1083,19 +1155,139 @@
       "query": "how to vet a boarding barn",
       "query_norm": "how to vet a boarding barn",
       "source": "gsc_export",
+      "number": 4,
+      "unit": "google_impressions_28d",
+      "window": "2026-11-09..2026-12-06",
+      "landing_page": "/hubs/boarding-training-and-barn-operations/",
+      "measurements": [
+        {
+          "source": "gsc_export",
+          "file": "data/search_intelligence/gsc_search_analytics_export.json",
+          "number": 4,
+          "unit": "google_impressions_28d",
+          "window": "2026-11-09..2026-12-06",
+          "clicks": 0,
+          "position": 55
+        }
+      ]
+    },
+    {
+      "query": "bill of sale horses",
+      "query_norm": "bill of sale horses",
+      "source": "gsc_export",
       "number": 3,
       "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
-      "landing_page": "/hubs/boarding-training-and-barn-operations/",
+      "window": "2026-11-09..2026-12-06",
+      "landing_page": "/questions/horse-bill-of-sale-free-printable/",
       "measurements": [
         {
           "source": "gsc_export",
           "file": "data/search_intelligence/gsc_search_analytics_export.json",
           "number": 3,
           "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
+          "window": "2026-11-09..2026-12-06",
           "clicks": 0,
-          "position": 57.7
+          "position": 65.7
+        }
+      ]
+    },
+    {
+      "query": "horse bill of sale template",
+      "query_norm": "horse bill of sale template",
+      "source": "gsc_export",
+      "number": 3,
+      "unit": "google_impressions_28d",
+      "window": "2026-11-09..2026-12-06",
+      "landing_page": "/questions/horse-bill-of-sale-template/",
+      "measurements": [
+        {
+          "source": "gsc_export",
+          "file": "data/search_intelligence/gsc_search_analytics_export.json",
+          "number": 3,
+          "unit": "google_impressions_28d",
+          "window": "2026-11-09..2026-12-06",
+          "clicks": 0,
+          "position": 16.3
+        }
+      ]
+    },
+    {
+      "query": "horse equine bill of sale",
+      "query_norm": "horse equine bill of sale",
+      "source": "gsc_export",
+      "number": 3,
+      "unit": "google_impressions_28d",
+      "window": "2026-11-09..2026-12-06",
+      "landing_page": "/questions/horse-bill-of-sale-template/",
+      "measurements": [
+        {
+          "source": "gsc_export",
+          "file": "data/search_intelligence/gsc_search_analytics_export.json",
+          "number": 3,
+          "unit": "google_impressions_28d",
+          "window": "2026-11-09..2026-12-06",
+          "clicks": 0,
+          "position": 40
+        }
+      ]
+    },
+    {
+      "query": "horse property lawsuit",
+      "query_norm": "horse property lawsuit",
+      "source": "gsc_export",
+      "number": 3,
+      "unit": "google_impressions_28d",
+      "window": "2026-11-09..2026-12-06",
+      "landing_page": "/insights/",
+      "measurements": [
+        {
+          "source": "gsc_export",
+          "file": "data/search_intelligence/gsc_search_analytics_export.json",
+          "number": 3,
+          "unit": "google_impressions_28d",
+          "window": "2026-11-09..2026-12-06",
+          "clicks": 0,
+          "position": 72.3
+        }
+      ]
+    },
+    {
+      "query": "horse riding liability waiver",
+      "query_norm": "horse riding liability waiver",
+      "source": "gsc_export",
+      "number": 3,
+      "unit": "google_impressions_28d",
+      "window": "2026-11-09..2026-12-06",
+      "landing_page": "/hubs/liability-waivers-insurance/",
+      "measurements": [
+        {
+          "source": "gsc_export",
+          "file": "data/search_intelligence/gsc_search_analytics_export.json",
+          "number": 3,
+          "unit": "google_impressions_28d",
+          "window": "2026-11-09..2026-12-06",
+          "clicks": 0,
+          "position": 2
+        }
+      ]
+    },
+    {
+      "query": "image right solicitors",
+      "query_norm": "image right solicitors",
+      "source": "gsc_export",
+      "number": 3,
+      "unit": "google_impressions_28d",
+      "window": "2026-11-09..2026-12-06",
+      "landing_page": "/compare/use-of-image-rights-vs-copyright-ownership/",
+      "measurements": [
+        {
+          "source": "gsc_export",
+          "file": "data/search_intelligence/gsc_search_analytics_export.json",
+          "number": 3,
+          "unit": "google_impressions_28d",
+          "window": "2026-11-09..2026-12-06",
+          "clicks": 0,
+          "position": 54
         }
       ]
     },
@@ -1105,7 +1297,7 @@
       "source": "gsc_export",
       "number": 3,
       "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
+      "window": "2026-11-09..2026-12-06",
       "landing_page": "/questions/lease-to-own-horse-contract-agreement/",
       "measurements": [
         {
@@ -1113,7 +1305,7 @@
           "file": "data/search_intelligence/gsc_search_analytics_export.json",
           "number": 3,
           "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
+          "window": "2026-11-09..2026-12-06",
           "clicks": 0,
           "position": 10.3
         }
@@ -1125,7 +1317,7 @@
       "source": "gsc_export",
       "number": 2,
       "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
+      "window": "2026-11-09..2026-12-06",
       "landing_page": "/compare/use-of-image-rights-vs-copyright-ownership/",
       "measurements": [
         {
@@ -1133,7 +1325,7 @@
           "file": "data/search_intelligence/gsc_search_analytics_export.json",
           "number": 2,
           "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
+          "window": "2026-11-09..2026-12-06",
           "clicks": 0,
           "position": 40
         }
@@ -1145,7 +1337,7 @@
       "source": "gsc_export",
       "number": 2,
       "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
+      "window": "2026-11-09..2026-12-06",
       "landing_page": "/questions/legalities-of-returning-a-horse/",
       "measurements": [
         {
@@ -1153,47 +1345,19 @@
           "file": "data/search_intelligence/gsc_search_analytics_export.json",
           "number": 2,
           "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
+          "window": "2026-11-09..2026-12-06",
           "clicks": 0,
           "position": 1
         }
       ]
     },
     {
-      "query": "equine legal advice",
-      "query_norm": "equine legal advice",
+      "query": "commercial equine liability insurance",
+      "query_norm": "commercial equine liability insurance",
       "source": "gsc_export",
       "number": 2,
       "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
-      "landing_page": "/",
-      "measurements": [
-        {
-          "source": "gsc_export",
-          "file": "data/search_intelligence/gsc_search_analytics_export.json",
-          "number": 2,
-          "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
-          "clicks": 0,
-          "position": 69
-        },
-        {
-          "source": "gsc_90d_evidence",
-          "file": "data/queries/evidence/evidence_queries.json",
-          "number": 3,
-          "unit": "google_impressions_90d",
-          "window": "2026-05-25..2026-08-23",
-          "position": 67.33
-        }
-      ]
-    },
-    {
-      "query": "equine professional liability",
-      "query_norm": "equine professional liability",
-      "source": "gsc_export",
-      "number": 2,
-      "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
+      "window": "2026-11-09..2026-12-06",
       "landing_page": "/compare/llc-vs-insurance-for-horse-business-liability/",
       "measurements": [
         {
@@ -1201,49 +1365,157 @@
           "file": "data/search_intelligence/gsc_search_analytics_export.json",
           "number": 2,
           "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
+          "window": "2026-11-09..2026-12-06",
           "clicks": 0,
-          "position": 4
+          "position": 28
         }
       ]
     },
     {
-      "query": "horse bill of sale template",
-      "query_norm": "horse bill of sale template",
+      "query": "do i need insurance for my horse",
+      "query_norm": "do i need insurance for my horse",
       "source": "gsc_export",
       "number": 2,
       "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
-      "landing_page": "/questions/horse-bill-of-sale-template/",
+      "window": "2026-11-09..2026-12-06",
+      "landing_page": "/liability/do-i-need-insurance-for-my-horse-business/",
       "measurements": [
         {
           "source": "gsc_export",
           "file": "data/search_intelligence/gsc_search_analytics_export.json",
           "number": 2,
           "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
+          "window": "2026-11-09..2026-12-06",
           "clicks": 0,
-          "position": 17
+          "position": 49
         }
       ]
     },
     {
-      "query": "horse property lawsuit",
-      "query_norm": "horse property lawsuit",
+      "query": "equine law advice",
+      "query_norm": "equine law advice",
       "source": "gsc_export",
       "number": 2,
       "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
-      "landing_page": "/insights/",
+      "window": "2026-11-09..2026-12-06",
+      "landing_page": "/articles/",
       "measurements": [
         {
           "source": "gsc_export",
           "file": "data/search_intelligence/gsc_search_analytics_export.json",
           "number": 2,
           "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
+          "window": "2026-11-09..2026-12-06",
           "clicks": 0,
-          "position": 61
+          "position": 90.5
+        },
+        {
+          "source": "gsc_90d_evidence",
+          "file": "data/queries/evidence/evidence_queries.json",
+          "number": 2,
+          "unit": "google_impressions_90d",
+          "window": "2026-05-25..2026-08-23",
+          "position": 78.5
+        }
+      ]
+    },
+    {
+      "query": "equine liability releases lawyer wellington",
+      "query_norm": "equine liability releases lawyer wellington",
+      "source": "gsc_export",
+      "number": 2,
+      "unit": "google_impressions_28d",
+      "window": "2026-11-09..2026-12-06",
+      "landing_page": "/hubs/liability-waivers-insurance/",
+      "measurements": [
+        {
+          "source": "gsc_export",
+          "file": "data/search_intelligence/gsc_search_analytics_export.json",
+          "number": 2,
+          "unit": "google_impressions_28d",
+          "window": "2026-11-09..2026-12-06",
+          "clicks": 0,
+          "position": 81
+        }
+      ]
+    },
+    {
+      "query": "equine small business insurance",
+      "query_norm": "equine small business insurance",
+      "source": "gsc_export",
+      "number": 2,
+      "unit": "google_impressions_28d",
+      "window": "2026-11-09..2026-12-06",
+      "landing_page": "/liability/do-i-need-insurance-for-my-horse-business/",
+      "measurements": [
+        {
+          "source": "gsc_export",
+          "file": "data/search_intelligence/gsc_search_analytics_export.json",
+          "number": 2,
+          "unit": "google_impressions_28d",
+          "window": "2026-11-09..2026-12-06",
+          "clicks": 0,
+          "position": 10.5
+        }
+      ]
+    },
+    {
+      "query": "equine sponsorships",
+      "query_norm": "equine sponsorships",
+      "source": "gsc_export",
+      "number": 2,
+      "unit": "google_impressions_28d",
+      "window": "2026-11-09..2026-12-06",
+      "landing_page": "/ip/how-do-i-get-a-sponsorship-for-horse-riding/",
+      "measurements": [
+        {
+          "source": "gsc_export",
+          "file": "data/search_intelligence/gsc_search_analytics_export.json",
+          "number": 2,
+          "unit": "google_impressions_28d",
+          "window": "2026-11-09..2026-12-06",
+          "clicks": 0,
+          "position": 53
+        }
+      ]
+    },
+    {
+      "query": "hipaa therapy horses",
+      "query_norm": "hipaa therapy horses",
+      "source": "gsc_export",
+      "number": 2,
+      "unit": "google_impressions_28d",
+      "window": "2026-11-09..2026-12-06",
+      "landing_page": "/hubs/therapeutic-riding-and-hipaa/",
+      "measurements": [
+        {
+          "source": "gsc_export",
+          "file": "data/search_intelligence/gsc_search_analytics_export.json",
+          "number": 2,
+          "unit": "google_impressions_28d",
+          "window": "2026-11-09..2026-12-06",
+          "clicks": 0,
+          "position": 1
+        }
+      ]
+    },
+    {
+      "query": "horse liability waiver",
+      "query_norm": "horse liability waiver",
+      "source": "gsc_export",
+      "number": 2,
+      "unit": "google_impressions_28d",
+      "window": "2026-11-09..2026-12-06",
+      "landing_page": "/hubs/liability-waivers-insurance/",
+      "measurements": [
+        {
+          "source": "gsc_export",
+          "file": "data/search_intelligence/gsc_search_analytics_export.json",
+          "number": 2,
+          "unit": "google_impressions_28d",
+          "window": "2026-11-09..2026-12-06",
+          "clicks": 0,
+          "position": 31.5
         }
       ]
     },
@@ -1253,7 +1525,7 @@
       "source": "gsc_export",
       "number": 2,
       "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
+      "window": "2026-11-09..2026-12-06",
       "landing_page": "/hubs/horse-sale-and-purchase/",
       "measurements": [
         {
@@ -1261,9 +1533,9 @@
           "file": "data/search_intelligence/gsc_search_analytics_export.json",
           "number": 2,
           "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
+          "window": "2026-11-09..2026-12-06",
           "clicks": 0,
-          "position": 53
+          "position": 52
         },
         {
           "source": "gsc_90d_evidence",
@@ -1276,12 +1548,52 @@
       ]
     },
     {
+      "query": "horse sale agreement",
+      "query_norm": "horse sale agreement",
+      "source": "gsc_export",
+      "number": 2,
+      "unit": "google_impressions_28d",
+      "window": "2026-11-09..2026-12-06",
+      "landing_page": "/hubs/horse-sale-and-purchase/",
+      "measurements": [
+        {
+          "source": "gsc_export",
+          "file": "data/search_intelligence/gsc_search_analytics_export.json",
+          "number": 2,
+          "unit": "google_impressions_28d",
+          "window": "2026-11-09..2026-12-06",
+          "clicks": 0,
+          "position": 51
+        }
+      ]
+    },
+    {
+      "query": "horse sale contracts law firm wellington",
+      "query_norm": "horse sale contracts law firm wellington",
+      "source": "gsc_export",
+      "number": 2,
+      "unit": "google_impressions_28d",
+      "window": "2026-11-09..2026-12-06",
+      "landing_page": "/insights/",
+      "measurements": [
+        {
+          "source": "gsc_export",
+          "file": "data/search_intelligence/gsc_search_analytics_export.json",
+          "number": 2,
+          "unit": "google_impressions_28d",
+          "window": "2026-11-09..2026-12-06",
+          "clicks": 0,
+          "position": 36
+        }
+      ]
+    },
+    {
       "query": "horse sale contracts lawyer wellington",
       "query_norm": "horse sale contracts lawyer wellington",
       "source": "gsc_export",
       "number": 2,
       "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
+      "window": "2026-11-09..2026-12-06",
       "landing_page": "/questions/horse-sales-agreement/",
       "measurements": [
         {
@@ -1289,7 +1601,7 @@
           "file": "data/search_intelligence/gsc_search_analytics_export.json",
           "number": 2,
           "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
+          "window": "2026-11-09..2026-12-06",
           "clicks": 0,
           "position": 9.5
         }
@@ -1301,7 +1613,7 @@
       "source": "gsc_export",
       "number": 2,
       "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
+      "window": "2026-11-09..2026-12-06",
       "landing_page": "/hubs/liability-waivers-insurance/",
       "measurements": [
         {
@@ -1309,7 +1621,7 @@
           "file": "data/search_intelligence/gsc_search_analytics_export.json",
           "number": 2,
           "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
+          "window": "2026-11-09..2026-12-06",
           "clicks": 0,
           "position": 18.5
         }
@@ -1321,7 +1633,7 @@
       "source": "gsc_export",
       "number": 2,
       "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
+      "window": "2026-11-09..2026-12-06",
       "landing_page": "/business/partnership-agreement-for-horse-business/",
       "measurements": [
         {
@@ -1329,9 +1641,29 @@
           "file": "data/search_intelligence/gsc_search_analytics_export.json",
           "number": 2,
           "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
+          "window": "2026-11-09..2026-12-06",
           "clicks": 0,
-          "position": 74.5
+          "position": 68.5
+        }
+      ]
+    },
+    {
+      "query": "image rights",
+      "query_norm": "image rights",
+      "source": "gsc_export",
+      "number": 2,
+      "unit": "google_impressions_28d",
+      "window": "2026-11-09..2026-12-06",
+      "landing_page": "/compare/use-of-image-rights-vs-copyright-ownership/",
+      "measurements": [
+        {
+          "source": "gsc_export",
+          "file": "data/search_intelligence/gsc_search_analytics_export.json",
+          "number": 2,
+          "unit": "google_impressions_28d",
+          "window": "2026-11-09..2026-12-06",
+          "clicks": 0,
+          "position": 43
         }
       ]
     },
@@ -1341,7 +1673,7 @@
       "source": "gsc_export",
       "number": 2,
       "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
+      "window": "2026-11-09..2026-12-06",
       "landing_page": "/compare/use-of-image-rights-vs-copyright-ownership/",
       "measurements": [
         {
@@ -1349,7 +1681,7 @@
           "file": "data/search_intelligence/gsc_search_analytics_export.json",
           "number": 2,
           "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
+          "window": "2026-11-09..2026-12-06",
           "clicks": 0,
           "position": 14.5
         }
@@ -1361,7 +1693,7 @@
       "source": "gsc_export",
       "number": 2,
       "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
+      "window": "2026-11-09..2026-12-06",
       "landing_page": "/questions/horse-purchase-contract/",
       "measurements": [
         {
@@ -1369,7 +1701,7 @@
           "file": "data/search_intelligence/gsc_search_analytics_export.json",
           "number": 2,
           "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
+          "window": "2026-11-09..2026-12-06",
           "clicks": 0,
           "position": 49
         }
@@ -1381,7 +1713,7 @@
       "source": "gsc_export",
       "number": 2,
       "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
+      "window": "2026-11-09..2026-12-06",
       "landing_page": "/compare/use-of-image-rights-vs-copyright-ownership/",
       "measurements": [
         {
@@ -1389,7 +1721,7 @@
           "file": "data/search_intelligence/gsc_search_analytics_export.json",
           "number": 2,
           "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
+          "window": "2026-11-09..2026-12-06",
           "clicks": 0,
           "position": 40.5
         }
@@ -1401,7 +1733,7 @@
       "source": "gsc_export",
       "number": 2,
       "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
+      "window": "2026-11-09..2026-12-06",
       "landing_page": "/compare/release-of-claims-vs-settlement-agreement/",
       "measurements": [
         {
@@ -1409,7 +1741,7 @@
           "file": "data/search_intelligence/gsc_search_analytics_export.json",
           "number": 2,
           "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
+          "window": "2026-11-09..2026-12-06",
           "clicks": 0,
           "position": 11
         }
@@ -1421,7 +1753,7 @@
       "source": "gsc_export",
       "number": 2,
       "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
+      "window": "2026-11-09..2026-12-06",
       "landing_page": "/hubs/horse-sale-and-purchase/",
       "measurements": [
         {
@@ -1429,9 +1761,9 @@
           "file": "data/search_intelligence/gsc_search_analytics_export.json",
           "number": 2,
           "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
+          "window": "2026-11-09..2026-12-06",
           "clicks": 0,
-          "position": 84
+          "position": 85.5
         },
         {
           "source": "gsc_90d_evidence",
@@ -1444,12 +1776,72 @@
       ]
     },
     {
+      "query": "bill of sale for horses",
+      "query_norm": "bill of sale for horses",
+      "source": "gsc_export",
+      "number": 1,
+      "unit": "google_impressions_28d",
+      "window": "2026-11-09..2026-12-06",
+      "landing_page": "/questions/horse-bill-of-sale-template/",
+      "measurements": [
+        {
+          "source": "gsc_export",
+          "file": "data/search_intelligence/gsc_search_analytics_export.json",
+          "number": 1,
+          "unit": "google_impressions_28d",
+          "window": "2026-11-09..2026-12-06",
+          "clicks": 0,
+          "position": 48
+        }
+      ]
+    },
+    {
+      "query": "boarding barn rules",
+      "query_norm": "boarding barn rules",
+      "source": "gsc_export",
+      "number": 1,
+      "unit": "google_impressions_28d",
+      "window": "2026-11-09..2026-12-06",
+      "landing_page": "/business/how-to-start-a-boarding-barn-legally/",
+      "measurements": [
+        {
+          "source": "gsc_export",
+          "file": "data/search_intelligence/gsc_search_analytics_export.json",
+          "number": 1,
+          "unit": "google_impressions_28d",
+          "window": "2026-11-09..2026-12-06",
+          "clicks": 0,
+          "position": 4
+        }
+      ]
+    },
+    {
+      "query": "equestrian business insurance",
+      "query_norm": "equestrian business insurance",
+      "source": "gsc_export",
+      "number": 1,
+      "unit": "google_impressions_28d",
+      "window": "2026-11-09..2026-12-06",
+      "landing_page": "/liability/do-i-need-insurance-for-my-horse-business/",
+      "measurements": [
+        {
+          "source": "gsc_export",
+          "file": "data/search_intelligence/gsc_search_analytics_export.json",
+          "number": 1,
+          "unit": "google_impressions_28d",
+          "window": "2026-11-09..2026-12-06",
+          "clicks": 0,
+          "position": 27
+        }
+      ]
+    },
+    {
       "query": "equestrian liability insurance",
       "query_norm": "equestrian liability insurance",
       "source": "gsc_export",
       "number": 1,
       "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
+      "window": "2026-11-09..2026-12-06",
       "landing_page": "/hubs/liability-waivers-insurance/",
       "measurements": [
         {
@@ -1457,9 +1849,57 @@
           "file": "data/search_intelligence/gsc_search_analytics_export.json",
           "number": 1,
           "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
+          "window": "2026-11-09..2026-12-06",
           "clicks": 0,
           "position": 7
+        }
+      ]
+    },
+    {
+      "query": "equestrian sponsorships",
+      "query_norm": "equestrian sponsorships",
+      "source": "gsc_export",
+      "number": 1,
+      "unit": "google_impressions_28d",
+      "window": "2026-11-09..2026-12-06",
+      "landing_page": "/ip/how-do-i-get-a-sponsorship-for-horse-riding/",
+      "measurements": [
+        {
+          "source": "gsc_export",
+          "file": "data/search_intelligence/gsc_search_analytics_export.json",
+          "number": 1,
+          "unit": "google_impressions_28d",
+          "window": "2026-11-09..2026-12-06",
+          "clicks": 0,
+          "position": 78
+        }
+      ]
+    },
+    {
+      "query": "equine business",
+      "query_norm": "equine business",
+      "source": "gsc_export",
+      "number": 1,
+      "unit": "google_impressions_28d",
+      "window": "2026-11-09..2026-12-06",
+      "landing_page": "/hubs/equine-business-formation/",
+      "measurements": [
+        {
+          "source": "gsc_export",
+          "file": "data/search_intelligence/gsc_search_analytics_export.json",
+          "number": 1,
+          "unit": "google_impressions_28d",
+          "window": "2026-11-09..2026-12-06",
+          "clicks": 0,
+          "position": 52
+        },
+        {
+          "source": "gsc_90d_evidence",
+          "file": "data/queries/evidence/evidence_queries.json",
+          "number": 1,
+          "unit": "google_impressions_90d",
+          "window": "2026-05-25..2026-08-23",
+          "position": 56
         }
       ]
     },
@@ -1469,7 +1909,7 @@
       "source": "gsc_export",
       "number": 1,
       "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
+      "window": "2026-11-09..2026-12-06",
       "landing_page": "/",
       "measurements": [
         {
@@ -1477,9 +1917,37 @@
           "file": "data/search_intelligence/gsc_search_analytics_export.json",
           "number": 1,
           "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
+          "window": "2026-11-09..2026-12-06",
           "clicks": 0,
           "position": 67
+        }
+      ]
+    },
+    {
+      "query": "equine legal advice",
+      "query_norm": "equine legal advice",
+      "source": "gsc_export",
+      "number": 1,
+      "unit": "google_impressions_28d",
+      "window": "2026-11-09..2026-12-06",
+      "landing_page": "/",
+      "measurements": [
+        {
+          "source": "gsc_export",
+          "file": "data/search_intelligence/gsc_search_analytics_export.json",
+          "number": 1,
+          "unit": "google_impressions_28d",
+          "window": "2026-11-09..2026-12-06",
+          "clicks": 0,
+          "position": 41
+        },
+        {
+          "source": "gsc_90d_evidence",
+          "file": "data/queries/evidence/evidence_queries.json",
+          "number": 3,
+          "unit": "google_impressions_90d",
+          "window": "2026-05-25..2026-08-23",
+          "position": 67.33
         }
       ]
     },
@@ -1489,7 +1957,7 @@
       "source": "gsc_export",
       "number": 1,
       "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
+      "window": "2026-11-09..2026-12-06",
       "landing_page": "/hubs/liability-waivers-insurance/",
       "measurements": [
         {
@@ -1497,7 +1965,7 @@
           "file": "data/search_intelligence/gsc_search_analytics_export.json",
           "number": 1,
           "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
+          "window": "2026-11-09..2026-12-06",
           "clicks": 0,
           "position": 98
         }
@@ -1509,7 +1977,7 @@
       "source": "gsc_export",
       "number": 1,
       "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
+      "window": "2026-11-09..2026-12-06",
       "landing_page": "/hubs/liability-waivers-insurance/",
       "measurements": [
         {
@@ -1517,29 +1985,9 @@
           "file": "data/search_intelligence/gsc_search_analytics_export.json",
           "number": 1,
           "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
+          "window": "2026-11-09..2026-12-06",
           "clicks": 0,
           "position": 77
-        }
-      ]
-    },
-    {
-      "query": "equine liability releases lawyer wellington",
-      "query_norm": "equine liability releases lawyer wellington",
-      "source": "gsc_export",
-      "number": 1,
-      "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
-      "landing_page": "/hubs/liability-waivers-insurance/",
-      "measurements": [
-        {
-          "source": "gsc_export",
-          "file": "data/search_intelligence/gsc_search_analytics_export.json",
-          "number": 1,
-          "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
-          "clicks": 0,
-          "position": 81
         }
       ]
     },
@@ -1549,7 +1997,7 @@
       "source": "gsc_export",
       "number": 1,
       "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
+      "window": "2026-11-09..2026-12-06",
       "landing_page": "/hubs/horse-sale-and-purchase/",
       "measurements": [
         {
@@ -1557,49 +2005,9 @@
           "file": "data/search_intelligence/gsc_search_analytics_export.json",
           "number": 1,
           "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
+          "window": "2026-11-09..2026-12-06",
           "clicks": 0,
           "position": 59
-        }
-      ]
-    },
-    {
-      "query": "equine sponsorships",
-      "query_norm": "equine sponsorships",
-      "source": "gsc_export",
-      "number": 1,
-      "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
-      "landing_page": "/ip/how-do-i-get-a-sponsorship-for-horse-riding/",
-      "measurements": [
-        {
-          "source": "gsc_export",
-          "file": "data/search_intelligence/gsc_search_analytics_export.json",
-          "number": 1,
-          "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
-          "clicks": 0,
-          "position": 13
-        }
-      ]
-    },
-    {
-      "query": "hipaa therapy horses",
-      "query_norm": "hipaa therapy horses",
-      "source": "gsc_export",
-      "number": 1,
-      "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
-      "landing_page": "/hubs/therapeutic-riding-and-hipaa/",
-      "measurements": [
-        {
-          "source": "gsc_export",
-          "file": "data/search_intelligence/gsc_search_analytics_export.json",
-          "number": 1,
-          "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
-          "clicks": 0,
-          "position": 1
         }
       ]
     },
@@ -1609,7 +2017,7 @@
       "source": "gsc_export",
       "number": 1,
       "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
+      "window": "2026-11-09..2026-12-06",
       "landing_page": "/questions/horse-bill-of-sale-template/",
       "measurements": [
         {
@@ -1617,7 +2025,7 @@
           "file": "data/search_intelligence/gsc_search_analytics_export.json",
           "number": 1,
           "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
+          "window": "2026-11-09..2026-12-06",
           "clicks": 0,
           "position": 42
         }
@@ -1629,7 +2037,7 @@
       "source": "gsc_export",
       "number": 1,
       "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
+      "window": "2026-11-09..2026-12-06",
       "landing_page": "/questions/horse-bill-of-sale-template/",
       "measurements": [
         {
@@ -1637,29 +2045,49 @@
           "file": "data/search_intelligence/gsc_search_analytics_export.json",
           "number": 1,
           "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
+          "window": "2026-11-09..2026-12-06",
           "clicks": 0,
           "position": 35
         }
       ]
     },
     {
-      "query": "horse business liability insurance",
-      "query_norm": "horse business liability insurance",
+      "query": "horse care business insurance",
+      "query_norm": "horse care business insurance",
       "source": "gsc_export",
       "number": 1,
       "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
-      "landing_page": "/liability/do-i-need-insurance-for-my-horse-business/",
+      "window": "2026-11-09..2026-12-06",
+      "landing_page": "/compare/llc-vs-insurance-for-horse-business-liability/",
       "measurements": [
         {
           "source": "gsc_export",
           "file": "data/search_intelligence/gsc_search_analytics_export.json",
           "number": 1,
           "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
+          "window": "2026-11-09..2026-12-06",
           "clicks": 0,
-          "position": 10
+          "position": 11
+        }
+      ]
+    },
+    {
+      "query": "horse half lease agreement",
+      "query_norm": "horse half lease agreement",
+      "source": "gsc_export",
+      "number": 1,
+      "unit": "google_impressions_28d",
+      "window": "2026-11-09..2026-12-06",
+      "landing_page": "/hubs/horse-lease-and-trial/",
+      "measurements": [
+        {
+          "source": "gsc_export",
+          "file": "data/search_intelligence/gsc_search_analytics_export.json",
+          "number": 1,
+          "unit": "google_impressions_28d",
+          "window": "2026-11-09..2026-12-06",
+          "clicks": 0,
+          "position": 79
         }
       ]
     },
@@ -1669,7 +2097,7 @@
       "source": "gsc_export",
       "number": 1,
       "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
+      "window": "2026-11-09..2026-12-06",
       "landing_page": "/questions/what-is-horse-law/",
       "measurements": [
         {
@@ -1677,7 +2105,7 @@
           "file": "data/search_intelligence/gsc_search_analytics_export.json",
           "number": 1,
           "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
+          "window": "2026-11-09..2026-12-06",
           "clicks": 0,
           "position": 50
         },
@@ -1697,7 +2125,7 @@
       "source": "gsc_export",
       "number": 1,
       "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
+      "window": "2026-11-09..2026-12-06",
       "landing_page": "/insights/",
       "measurements": [
         {
@@ -1705,7 +2133,7 @@
           "file": "data/search_intelligence/gsc_search_analytics_export.json",
           "number": 1,
           "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
+          "window": "2026-11-09..2026-12-06",
           "clicks": 0,
           "position": 77
         },
@@ -1720,32 +2148,12 @@
       ]
     },
     {
-      "query": "horse liability waiver",
-      "query_norm": "horse liability waiver",
-      "source": "gsc_export",
-      "number": 1,
-      "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
-      "landing_page": "/hubs/liability-waivers-insurance/",
-      "measurements": [
-        {
-          "source": "gsc_export",
-          "file": "data/search_intelligence/gsc_search_analytics_export.json",
-          "number": 1,
-          "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
-          "clicks": 0,
-          "position": 12
-        }
-      ]
-    },
-    {
       "query": "horse ownership laws",
       "query_norm": "horse ownership laws",
       "source": "gsc_export",
       "number": 1,
       "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
+      "window": "2026-11-09..2026-12-06",
       "landing_page": "/questions/what-is-horse-law/",
       "measurements": [
         {
@@ -1753,29 +2161,9 @@
           "file": "data/search_intelligence/gsc_search_analytics_export.json",
           "number": 1,
           "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
+          "window": "2026-11-09..2026-12-06",
           "clicks": 0,
           "position": 68
-        }
-      ]
-    },
-    {
-      "query": "horse partnership contract",
-      "query_norm": "horse partnership contract",
-      "source": "gsc_export",
-      "number": 1,
-      "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
-      "landing_page": "/business/partnership-agreement-for-horse-business/",
-      "measurements": [
-        {
-          "source": "gsc_export",
-          "file": "data/search_intelligence/gsc_search_analytics_export.json",
-          "number": 1,
-          "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
-          "clicks": 0,
-          "position": 56
         }
       ]
     },
@@ -1785,7 +2173,7 @@
       "source": "gsc_export",
       "number": 1,
       "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
+      "window": "2026-11-09..2026-12-06",
       "landing_page": "/questions/horse-purchase-agreement-payment-plan/",
       "measurements": [
         {
@@ -1793,7 +2181,7 @@
           "file": "data/search_intelligence/gsc_search_analytics_export.json",
           "number": 1,
           "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
+          "window": "2026-11-09..2026-12-06",
           "clicks": 0,
           "position": 9
         }
@@ -1805,7 +2193,7 @@
       "source": "gsc_export",
       "number": 1,
       "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
+      "window": "2026-11-09..2026-12-06",
       "landing_page": "/questions/horse-sale-contract-template/",
       "measurements": [
         {
@@ -1813,9 +2201,49 @@
           "file": "data/search_intelligence/gsc_search_analytics_export.json",
           "number": 1,
           "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
+          "window": "2026-11-09..2026-12-06",
           "clicks": 0,
           "position": 36
+        }
+      ]
+    },
+    {
+      "query": "horse sale contract with payments",
+      "query_norm": "horse sale contract with payments",
+      "source": "gsc_export",
+      "number": 1,
+      "unit": "google_impressions_28d",
+      "window": "2026-11-09..2026-12-06",
+      "landing_page": "/questions/horse-purchase-contract-with-payments/",
+      "measurements": [
+        {
+          "source": "gsc_export",
+          "file": "data/search_intelligence/gsc_search_analytics_export.json",
+          "number": 1,
+          "unit": "google_impressions_28d",
+          "window": "2026-11-09..2026-12-06",
+          "clicks": 0,
+          "position": 8
+        }
+      ]
+    },
+    {
+      "query": "horse service business insurance",
+      "query_norm": "horse service business insurance",
+      "source": "gsc_export",
+      "number": 1,
+      "unit": "google_impressions_28d",
+      "window": "2026-11-09..2026-12-06",
+      "landing_page": "/compare/llc-vs-insurance-for-horse-business-liability/",
+      "measurements": [
+        {
+          "source": "gsc_export",
+          "file": "data/search_intelligence/gsc_search_analytics_export.json",
+          "number": 1,
+          "unit": "google_impressions_28d",
+          "window": "2026-11-09..2026-12-06",
+          "clicks": 0,
+          "position": 10
         }
       ]
     },
@@ -1825,7 +2253,7 @@
       "source": "gsc_export",
       "number": 1,
       "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
+      "window": "2026-11-09..2026-12-06",
       "landing_page": "/hubs/liability-waivers-insurance/",
       "measurements": [
         {
@@ -1833,7 +2261,7 @@
           "file": "data/search_intelligence/gsc_search_analytics_export.json",
           "number": 1,
           "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
+          "window": "2026-11-09..2026-12-06",
           "clicks": 0,
           "position": 23
         }
@@ -1845,7 +2273,7 @@
       "source": "gsc_export",
       "number": 1,
       "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
+      "window": "2026-11-09..2026-12-06",
       "landing_page": "/compare/",
       "measurements": [
         {
@@ -1853,7 +2281,7 @@
           "file": "data/search_intelligence/gsc_search_analytics_export.json",
           "number": 1,
           "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
+          "window": "2026-11-09..2026-12-06",
           "clicks": 0,
           "position": 67
         },
@@ -1868,32 +2296,12 @@
       ]
     },
     {
-      "query": "horseback riding franchise",
-      "query_norm": "horseback riding franchise",
-      "source": "gsc_export",
-      "number": 1,
-      "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
-      "landing_page": "/business/how-to-start-a-horse-retail-business/",
-      "measurements": [
-        {
-          "source": "gsc_export",
-          "file": "data/search_intelligence/gsc_search_analytics_export.json",
-          "number": 1,
-          "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
-          "clicks": 0,
-          "position": 53
-        }
-      ]
-    },
-    {
       "query": "horseback riding lawsuit",
       "query_norm": "horseback riding lawsuit",
       "source": "gsc_export",
       "number": 1,
       "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
+      "window": "2026-11-09..2026-12-06",
       "landing_page": "/scenario/",
       "measurements": [
         {
@@ -1901,9 +2309,29 @@
           "file": "data/search_intelligence/gsc_search_analytics_export.json",
           "number": 1,
           "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
+          "window": "2026-11-09..2026-12-06",
           "clicks": 0,
           "position": 46
+        }
+      ]
+    },
+    {
+      "query": "how to become an equine therapist",
+      "query_norm": "how to become an equine therapist",
+      "source": "gsc_export",
+      "number": 1,
+      "unit": "google_impressions_28d",
+      "window": "2026-11-09..2026-12-06",
+      "landing_page": "/therapeutic/how-do-i-start-an-equine-assisted-therapy-program-legally/",
+      "measurements": [
+        {
+          "source": "gsc_export",
+          "file": "data/search_intelligence/gsc_search_analytics_export.json",
+          "number": 1,
+          "unit": "google_impressions_28d",
+          "window": "2026-11-09..2026-12-06",
+          "clicks": 0,
+          "position": 6
         }
       ]
     },
@@ -1913,7 +2341,7 @@
       "source": "gsc_export",
       "number": 1,
       "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
+      "window": "2026-11-09..2026-12-06",
       "landing_page": "/hubs/equine-business-formation/",
       "measurements": [
         {
@@ -1921,7 +2349,7 @@
           "file": "data/search_intelligence/gsc_search_analytics_export.json",
           "number": 1,
           "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
+          "window": "2026-11-09..2026-12-06",
           "clicks": 0,
           "position": 39
         },
@@ -1941,7 +2369,7 @@
       "source": "gsc_export",
       "number": 1,
       "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
+      "window": "2026-11-09..2026-12-06",
       "landing_page": "/questions/how-to-write-a-horse-bill-of-sale/",
       "measurements": [
         {
@@ -1949,49 +2377,9 @@
           "file": "data/search_intelligence/gsc_search_analytics_export.json",
           "number": 1,
           "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
+          "window": "2026-11-09..2026-12-06",
           "clicks": 0,
           "position": 14
-        }
-      ]
-    },
-    {
-      "query": "image right solicitors",
-      "query_norm": "image right solicitors",
-      "source": "gsc_export",
-      "number": 1,
-      "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
-      "landing_page": "/compare/use-of-image-rights-vs-copyright-ownership/",
-      "measurements": [
-        {
-          "source": "gsc_export",
-          "file": "data/search_intelligence/gsc_search_analytics_export.json",
-          "number": 1,
-          "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
-          "clicks": 0,
-          "position": 12
-        }
-      ]
-    },
-    {
-      "query": "image rights",
-      "query_norm": "image rights",
-      "source": "gsc_export",
-      "number": 1,
-      "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
-      "landing_page": "/compare/use-of-image-rights-vs-copyright-ownership/",
-      "measurements": [
-        {
-          "source": "gsc_export",
-          "file": "data/search_intelligence/gsc_search_analytics_export.json",
-          "number": 1,
-          "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
-          "clicks": 0,
-          "position": 21
         }
       ]
     },
@@ -2001,7 +2389,7 @@
       "source": "gsc_export",
       "number": 1,
       "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
+      "window": "2026-11-09..2026-12-06",
       "landing_page": "/questions/legalities-of-returning-a-horse/",
       "measurements": [
         {
@@ -2009,9 +2397,57 @@
           "file": "data/search_intelligence/gsc_search_analytics_export.json",
           "number": 1,
           "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
+          "window": "2026-11-09..2026-12-06",
           "clicks": 0,
           "position": 1
+        }
+      ]
+    },
+    {
+      "query": "leasing a horse contract",
+      "query_norm": "leasing a horse contract",
+      "source": "gsc_export",
+      "number": 1,
+      "unit": "google_impressions_28d",
+      "window": "2026-11-09..2026-12-06",
+      "landing_page": "/questions/lease-to-own-horse-contract-agreement/",
+      "measurements": [
+        {
+          "source": "gsc_export",
+          "file": "data/search_intelligence/gsc_search_analytics_export.json",
+          "number": 1,
+          "unit": "google_impressions_28d",
+          "window": "2026-11-09..2026-12-06",
+          "clicks": 0,
+          "position": 97
+        },
+        {
+          "source": "gsc_90d_evidence",
+          "file": "data/queries/evidence/evidence_queries.json",
+          "number": 1,
+          "unit": "google_impressions_90d",
+          "window": "2026-05-25..2026-08-23",
+          "position": 74
+        }
+      ]
+    },
+    {
+      "query": "quels droits à l'image obtient un sponsor dans le sport équestre ?",
+      "query_norm": "quels droits l image obtient un sponsor dans le sport questre",
+      "source": "gsc_export",
+      "number": 1,
+      "unit": "google_impressions_28d",
+      "window": "2026-11-09..2026-12-06",
+      "landing_page": "/ip/can-a-sponsor-use-my-image-without-permission/",
+      "measurements": [
+        {
+          "source": "gsc_export",
+          "file": "data/search_intelligence/gsc_search_analytics_export.json",
+          "number": 1,
+          "unit": "google_impressions_28d",
+          "window": "2026-11-09..2026-12-06",
+          "clicks": 0,
+          "position": 3
         }
       ]
     },
@@ -2021,7 +2457,7 @@
       "source": "gsc_export",
       "number": 1,
       "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
+      "window": "2026-11-09..2026-12-06",
       "landing_page": "/questions/horse-bill-of-sale-free-printable/",
       "measurements": [
         {
@@ -2029,7 +2465,7 @@
           "file": "data/search_intelligence/gsc_search_analytics_export.json",
           "number": 1,
           "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
+          "window": "2026-11-09..2026-12-06",
           "clicks": 0,
           "position": 34
         }
@@ -2041,7 +2477,7 @@
       "source": "gsc_export",
       "number": 1,
       "unit": "google_impressions_28d",
-      "window": "2026-11-02..2026-11-29",
+      "window": "2026-11-09..2026-12-06",
       "landing_page": "/insights/",
       "measurements": [
         {
@@ -2049,9 +2485,29 @@
           "file": "data/search_intelligence/gsc_search_analytics_export.json",
           "number": 1,
           "unit": "google_impressions_28d",
-          "window": "2026-11-02..2026-11-29",
+          "window": "2026-11-09..2026-12-06",
           "clicks": 0,
           "position": 85
+        }
+      ]
+    },
+    {
+      "query": "what happens if demand letter is ignored",
+      "query_norm": "what happens if demand letter is ignored",
+      "source": "gsc_export",
+      "number": 1,
+      "unit": "google_impressions_28d",
+      "window": "2026-11-09..2026-12-06",
+      "landing_page": "/disputes/what-happens-if-i-do-not-respond-to-a-legal-letter/",
+      "measurements": [
+        {
+          "source": "gsc_export",
+          "file": "data/search_intelligence/gsc_search_analytics_export.json",
+          "number": 1,
+          "unit": "google_impressions_28d",
+          "window": "2026-11-09..2026-12-06",
+          "clicks": 0,
+          "position": 16
         }
       ]
     },
@@ -2221,12 +2677,12 @@
       ]
     },
     {
-      "query": "horse sale contract with payments",
-      "query_norm": "horse sale contract with payments",
+      "query": "horse partnership contract",
+      "query_norm": "horse partnership contract",
       "source": "gsc_history",
       "number": 1,
       "unit": "google_impressions_28d",
-      "window": "2026-10-23..2026-11-19",
+      "window": "2026-11-02..2026-11-29",
       "landing_page": null,
       "measurements": [
         {
@@ -2234,8 +2690,8 @@
           "file": "data/search_intelligence/gsc_query_history.json",
           "number": 1,
           "unit": "google_impressions_28d",
-          "window": "2026-10-23..2026-11-19",
-          "position": 13
+          "window": "2026-11-02..2026-11-29",
+          "position": 56
         }
       ]
     },
@@ -2790,25 +3246,6 @@
       ]
     },
     {
-      "query": "equine business",
-      "query_norm": "equine business",
-      "source": "gsc_90d_evidence",
-      "number": 1,
-      "unit": "google_impressions_90d",
-      "window": "2026-05-25..2026-08-23",
-      "landing_page": null,
-      "measurements": [
-        {
-          "source": "gsc_90d_evidence",
-          "file": "data/queries/evidence/evidence_queries.json",
-          "number": 1,
-          "unit": "google_impressions_90d",
-          "window": "2026-05-25..2026-08-23",
-          "position": 56
-        }
-      ]
-    },
-    {
       "query": "equine lease agreement",
       "query_norm": "equine lease agreement",
       "source": "gsc_90d_evidence",
@@ -3014,25 +3451,6 @@
           "unit": "google_impressions_90d",
           "window": "2026-05-25..2026-08-23",
           "position": 88
-        }
-      ]
-    },
-    {
-      "query": "leasing a horse contract",
-      "query_norm": "leasing a horse contract",
-      "source": "gsc_90d_evidence",
-      "number": 1,
-      "unit": "google_impressions_90d",
-      "window": "2026-05-25..2026-08-23",
-      "landing_page": null,
-      "measurements": [
-        {
-          "source": "gsc_90d_evidence",
-          "file": "data/queries/evidence/evidence_queries.json",
-          "number": 1,
-          "unit": "google_impressions_90d",
-          "window": "2026-05-25..2026-08-23",
-          "position": 74
         }
       ]
     },
