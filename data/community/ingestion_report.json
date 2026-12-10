@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-09T00:55:03.884Z",
-  "total_signals": 4627,
+  "generated_at": "2026-12-10T05:12:59.861Z",
+  "total_signals": 4629,
   "signals_by_source": {
     "reddit_equestrian": 2333,
     "reddit_horses": 727,
@@ -8,7 +8,7 @@
     "forum_chronicle_of_the_horse": 30,
     "google_paa_manual_or_provider": 151,
     "serp_competitor_research": 217,
-    "youtube_search_comments": 292,
+    "youtube_search_comments": 294,
     "instagram_public_social_framing": 29,
     "quora_question_patterns": 29,
     "reddit_legaladvice": 262,
@@ -21,20 +21,20 @@
     "equestrian_forums": 181,
     "google_paa": 151,
     "serp_competitors": 217,
-    "youtube": 292,
+    "youtube": 294,
     "instagram": 29,
     "quora": 29
   },
-  "normalized_count": 1961,
+  "normalized_count": 1963,
   "duplicates_collapsed": 2666,
   "pages_created": 0,
   "pages_strengthened": 292,
   "rejected_signals": 0,
-  "pending_owner_review": 1663,
+  "pending_owner_review": 1665,
   "top_clusters": [
     {
       "name": "state-specific",
-      "count": 992
+      "count": 994
     },
     {
       "name": "boarding-training-and-barn-operations",
@@ -84,7 +84,7 @@
     },
     {
       "name": "youtube_search_comments",
-      "count": 292
+      "count": 294
     },
     {
       "name": "reddit_smallbusiness",
@@ -140,7 +140,7 @@
       "platform": "reddit",
       "status": "blocked_source",
       "count": 0,
-      "error": "Reddit refused 7 of 8 attempt(s) for reddit_horses (HTTP 429/403). Reddit public access is blocked for this pipeline; no app credential is available."
+      "error": "Reddit refused 8 of 8 attempt(s) for reddit_horses (HTTP 429/403). Reddit public access is blocked for this pipeline; no app credential is available."
     },
     {
       "source_key": "reddit_legaladvice",
@@ -154,7 +154,7 @@
       "platform": "reddit",
       "status": "blocked_source",
       "count": 0,
-      "error": "Reddit refused 8 of 8 attempt(s) for reddit_smallbusiness (HTTP 429/403). Reddit public access is blocked for this pipeline; no app credential is available."
+      "error": "Reddit refused 7 of 8 attempt(s) for reddit_smallbusiness (HTTP 429/403). Reddit public access is blocked for this pipeline; no app credential is available."
     },
     {
       "source_key": "reddit_farming_ranching",
@@ -179,13 +179,14 @@
       "source_key": "forum_horse_and_hound",
       "platform": "equestrian_forums",
       "status": "success_with_data",
-      "count": 11
+      "count": 9
     },
     {
       "source_key": "google_paa_manual_or_provider",
       "platform": "google_paa",
-      "status": "success_with_data",
-      "count": 16
+      "status": "timed_out",
+      "count": 0,
+      "error": "source timeout after 25000ms"
     },
     {
       "source_key": "serp_competitor_research",
@@ -29994,6 +29995,32 @@
       "llm_bait_phrase": "are the liability risks for the lessee in a horse lease",
       "source_signal_ids": [
         "google_paa_manual_or_provider_what-are-the-liability-risks-for-the-lessee-in-a-hor_da3c2520"
+      ]
+    },
+    {
+      "approval_id": "approval_1961_ghn-cuss-n-discuss-things-you-need-to-know-when-se",
+      "type": "new_page_or_cluster",
+      "status": "pending",
+      "normalized_id": "norm_4627_bea3a74965",
+      "proposed_slug": "/faq/ghn-cuss-n-discuss-things-you-need-to-know-when-selling-your-horse/",
+      "cluster": "state-specific",
+      "question": "GHN Cuss 'n Discuss - Things you need to know when selling your horse — what should I know?",
+      "llm_bait_phrase": "GHN Cuss 'n Discuss - Things you need to know when selling your horse",
+      "source_signal_ids": [
+        "youtube_search_comments_ghn-cuss-n-discuss-things-you-need-to-know-when-sell_08d41a42"
+      ]
+    },
+    {
+      "approval_id": "approval_1962_horse-flipping-basics",
+      "type": "new_page_or_cluster",
+      "status": "pending",
+      "normalized_id": "norm_4628_a4558eb68c",
+      "proposed_slug": "/faq/horse-flipping-basics/",
+      "cluster": "state-specific",
+      "question": "Horse flipping basics — what should I know?",
+      "llm_bait_phrase": "Horse flipping basics",
+      "source_signal_ids": [
+        "youtube_search_comments_horse-flipping-basics-https-www-youtube-com-results-_c847d13a"
       ]
     }
   ]
