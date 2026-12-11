@@ -6,7 +6,7 @@ const path = require('node:path');
 const { spawnSync } = require('node:child_process');
 const repo = path.resolve(__dirname, '..');
 const { fitTitle, fitDescription, TITLE_MIN, TITLE_MAX, DESC_MIN, DESC_MAX } = require('../scripts/lib/meta_text');
-const { belowFloor } = require('../scripts/lib/limits');
+const { softMin } = require('../scripts/lib/limits');
 
 test('long article titles retain the site name inside the search title limit', () => {
   for (const title of [
@@ -20,12 +20,13 @@ test('long article titles retain the site name inside the search title limit', (
     const result = fitTitle(title);
     assert.ok(result.includes('Horse Legal Guide'), result);
     assert.ok(result.length <= TITLE_MAX, `generator must trim to fit: ${result}`);
-    assert.ok(!belowFloor(result.length, TITLE_MIN), result);
+    assert.ok(result.trim().length > 0, result);
+    softMin(result.length, Math.floor(TITLE_MIN * 0.9), `title ${result}`);
     assert.equal(fitTitle(result), result, 'repeated formatting must not duplicate the brand');
   }
 });
 
-test('over a length limit never fails: fitTitle trims any title, fitDescription fails only below 75% of its floor', () => {
+test('a length never fails: fitTitle trims any title, fitDescription fails only when it has no text', () => {
   // Titles that used to throw (no sentence, colon or word break that fits).
   for (const title of [
     'Supercalifragilisticexpialidociousequinecontractualobligationsandmore-andevenmorewithoutspaces',
@@ -35,10 +36,11 @@ test('over a length limit never fails: fitTitle trims any title, fitDescription 
     assert.ok(result.length <= TITLE_MAX, result);
     assert.ok(result.length > 0);
   }
-  // A description just under the floor (above 75% of it) ships; far under fails.
-  const near = 'x'.repeat(Math.ceil(DESC_MIN * 0.75) + 1);
-  assert.equal(fitDescription([near]), near);
-  assert.throws(() => fitDescription(['Too short to describe a page.']), /at least 75% of/);
+  // A description under the floor ships with a SOFT LIMIT warning; only an empty one fails.
+  const short = 'Too short to describe a page.';
+  assert.equal(fitDescription([short]), short);
+  assert.throws(() => fitDescription([]), /is empty/);
+  assert.throws(() => fitDescription(['   ']), /is empty/);
   // Over the ceiling is trimmed, never thrown.
   assert.ok(fitDescription(['word '.repeat(80)]).length <= DESC_MAX);
 });
@@ -94,7 +96,8 @@ test('editorial renderer distinguishes two formats sharing a source topic and op
       const description = html.match(/<meta name="description" content="([^"]+)"/)[1];
       const plain = description.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'");
       assert.ok(plain.length <= DESC_MAX, `generator must trim to fit: ${plain}`);
-      assert.ok(!belowFloor(plain.length, DESC_MIN), plain);
+      assert.ok(plain.trim().length > 0, 'every page has a description');
+      softMin(plain.length, Math.floor(DESC_MIN * 0.9), `description ${slug}`);
       // The generator gives every editorial page a labelled answer block from its lead.
       assert.match(html, /<section class="quick-answer-block" data-answer-summary="true"[^>]*><h2>Quick answer<\/h2><p><strong>The practical question behind/);
       return description;

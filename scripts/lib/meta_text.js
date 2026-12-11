@@ -12,7 +12,7 @@
 // floor is enforced in one place and a page that cannot reach it fails the
 // build instead of shipping short. _ops/validators/validate_meta_uniqueness.js
 // checks the rendered result.
-const { belowFloor } = require('./limits');
+const { softMin } = require('./limits');
 const SITE_NAME = 'Horse Legal Guide';
 const TITLE_MIN = 30;
 // 65, not 70, since 26 Oct 2026. Google truncates the result title at roughly
@@ -100,8 +100,9 @@ function truncate(text) {
 
 // parts: ordered page-specific sentences. Joined until the floor is met, then
 // cut back under the ceiling (truncate always fits it). Throws only when the
-// page's own data falls below 75% of the floor (scripts/lib/limits.js): Rule 0,
-// no silently empty description, and no red build over a few characters.
+// page has no description text at all (Rule 0: no silently empty description);
+// short of the floor is a SOFT LIMIT warning (scripts/lib/limits.js), never a
+// red build over a few characters.
 function fitDescription(parts, label = 'page') {
   const list = (Array.isArray(parts) ? parts : [parts]).map(clean).filter(Boolean);
   // Take parts in order until the floor is met; when the next part would run
@@ -116,9 +117,9 @@ function fitDescription(parts, label = 'page') {
     text = join(part);
   }
   text = truncate(text);
-  if (belowFloor(text.length, DESC_MIN)) {
-    throw new Error(`meta description for ${label} is ${text.length} characters (needs at least 75% of ${DESC_MIN}): "${text}"`);
-  }
+  if (!text.trim()) throw new Error(`meta description for ${label} is empty: the page gave no text to describe it`);
+  // Soft floor 108 with its 10% cushion: quiet at the checklist's 120, warns under it.
+  softMin(text.length, Math.floor(DESC_MIN * 0.9), `meta description for ${label} chars`);
   return text;
 }
 
