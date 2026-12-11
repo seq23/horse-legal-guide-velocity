@@ -140,6 +140,10 @@ if (!steps.length) {
 console.log(`self-heal: detecting with ${steps.length} read-only step(s); ${allSteps.length - steps.length} generator(s) held back for the repair phase.`);
 
 const args = new Set(process.argv.slice(2));
+if (args.has('--list-checks')) {
+  console.log(steps.join('\n'));
+  process.exit(0);
+}
 const DRY = args.has('--dry-run');
 const ALLOW_CONTENT = args.has('--allow-content');
 const MAX = Number((process.argv.find((a) => a.startsWith('--max=')) || '--max=3').split('=')[1]);
