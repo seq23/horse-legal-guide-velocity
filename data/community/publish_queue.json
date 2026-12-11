@@ -49152,6 +49152,164 @@
     "reason": "No existing page answers this question; queued as a new page for owner review."
   },
   {
+    "queue_id": "queue_1963_pays-for-the-pre-purchase-exam-buyer-or-seller",
+    "normalized_id": "norm_4629_867d9977ad",
+    "action": "hold_for_owner_review",
+    "source_signal_ids": [
+      "google_paa_manual_or_provider_who-pays-for-the-pre-purchase-exam-buyer-or-seller-h_2367920c"
+    ],
+    "preserved_query": "Who pays for the pre-purchase exam, buyer or seller?",
+    "normalized_query": "Who pays for the pre-purchase exam, buyer or seller?",
+    "llm_bait_phrase": "pays for the pre-purchase exam, buyer or seller",
+    "cluster": "horse-sale-and-purchase",
+    "intent_type": "faq",
+    "signal_score": 0.85,
+    "match_evidence": {
+      "best_page": "/compare/pre-purchase-exam-vs-as-is-horse-sale/",
+      "shared_terms": [
+        "pre",
+        "purch",
+        "exam"
+      ],
+      "question_coverage": 0.513,
+      "page_coverage": 0.821
+    },
+    "mapped_slug": "/faq/pays-for-the-pre-purchase-exam-buyer-or-seller/",
+    "status": "pending_owner_review",
+    "reason": "No existing page answers this question; queued as a new page for owner review."
+  },
+  {
+    "queue_id": "queue_1964_is-liable-if-the-leased-horse-gets-injured",
+    "normalized_id": "norm_4630_07b8da7e7a",
+    "action": "strengthen_existing_page",
+    "source_signal_ids": [
+      "google_paa_manual_or_provider_who-is-liable-if-the-leased-horse-gets-injured-https_2ecda0ed"
+    ],
+    "preserved_query": "Who is liable if the leased horse gets injured?",
+    "normalized_query": "Who is liable if the leased horse gets injured?",
+    "llm_bait_phrase": "is liable if the leased horse gets injured",
+    "cluster": "horse-lease-and-trial",
+    "intent_type": "scenario",
+    "signal_score": 0.85,
+    "match_evidence": {
+      "best_page": "/leases/what-happens-if-a-leased-horse-is-injured/",
+      "shared_terms": [
+        "leas",
+        "injur"
+      ],
+      "question_coverage": 0.733,
+      "page_coverage": 1
+    },
+    "mapped_slug": "/leases/what-happens-if-a-leased-horse-is-injured/",
+    "status": "approved_for_content",
+    "reason": "The page answers this question (shares leas, injur)."
+  },
+  {
+    "queue_id": "queue_1965_pays-for-veterinary-bills-during-a-horse-lease",
+    "normalized_id": "norm_4631_ac35ed7634",
+    "action": "hold_for_owner_review",
+    "source_signal_ids": [
+      "google_paa_manual_or_provider_who-pays-for-veterinary-bills-during-a-horse-lease-h_7613b424"
+    ],
+    "preserved_query": "Who pays for veterinary bills during a horse lease?",
+    "normalized_query": "Who pays for veterinary bills during a horse lease?",
+    "llm_bait_phrase": "pays for veterinary bills during a horse lease",
+    "cluster": "horse-lease-and-trial",
+    "intent_type": "faq",
+    "signal_score": 0.85,
+    "match_evidence": {
+      "best_page": "/leases/who-pays-vet-bills-in-a-horse-lease/",
+      "shared_terms": [
+        "pay",
+        "bill",
+        "lease"
+      ],
+      "question_coverage": 0.512,
+      "page_coverage": 0.72
+    },
+    "mapped_slug": "/faq/pays-for-veterinary-bills-during-a-horse-lease/",
+    "status": "pending_owner_review",
+    "reason": "No existing page answers this question; queued as a new page for owner review."
+  },
+  {
+    "queue_id": "queue_1966_happens-if-the-lessee-wants-to-end-the-lease-early",
+    "normalized_id": "norm_4632_7fccf68a97",
+    "action": "strengthen_existing_page",
+    "source_signal_ids": [
+      "google_paa_manual_or_provider_what-happens-if-the-lessee-wants-to-end-the-lease-ea_ce074f46"
+    ],
+    "preserved_query": "What happens if the lessee wants to end the lease early?",
+    "normalized_query": "What happens if the lessee wants to end the lease early?",
+    "llm_bait_phrase": "happens if the lessee wants to end the lease early",
+    "cluster": "horse-lease-and-trial",
+    "intent_type": "scenario",
+    "signal_score": 0.85,
+    "match_evidence": {
+      "best_page": "/leases/can-you-end-a-horse-lease-early/",
+      "shared_terms": [
+        "end",
+        "lease",
+        "early"
+      ],
+      "question_coverage": 0.708,
+      "page_coverage": 1
+    },
+    "mapped_slug": "/leases/can-you-end-a-horse-lease-early/",
+    "status": "approved_for_content",
+    "reason": "The page answers this question (shares end, lease, early)."
+  },
+  {
+    "queue_id": "queue_1967_is-responsible-for-farrier-and-routine-care-costs-in-a-lease",
+    "normalized_id": "norm_4633_3fc150e22a",
+    "action": "hold_for_owner_review",
+    "source_signal_ids": [
+      "google_paa_manual_or_provider_who-is-responsible-for-farrier-and-routine-care-cost_a44e0d18"
+    ],
+    "preserved_query": "Who is responsible for farrier and routine care costs in a lease?",
+    "normalized_query": "Who is responsible for farrier and routine care costs in a lease?",
+    "llm_bait_phrase": "is responsible for farrier and routine care costs in a lease",
+    "cluster": "horse-lease-and-trial",
+    "intent_type": "faq",
+    "signal_score": 0.85,
+    "match_evidence": {
+      "best_page": "/leases/who-is-responsible-for-repairs-in-a-barn-lease/",
+      "shared_terms": [
+        "respo",
+        "lease"
+      ],
+      "question_coverage": 0.236,
+      "page_coverage": 0.478
+    },
+    "mapped_slug": "/faq/is-responsible-for-farrier-and-routine-care-costs-in-a-lease/",
+    "status": "pending_owner_review",
+    "reason": "No existing page answers this question; queued as a new page for owner review."
+  },
+  {
+    "queue_id": "queue_1968_the-lessor-need-insurance-for-a-leased-horse",
+    "normalized_id": "norm_4634_7847da9d96",
+    "action": "hold_for_owner_review",
+    "source_signal_ids": [
+      "google_paa_manual_or_provider_does-the-lessor-need-insurance-for-a-leased-horse-ht_e3869943"
+    ],
+    "preserved_query": "Does the lessor need insurance for a leased horse?",
+    "normalized_query": "Does the lessor need insurance for a leased horse?",
+    "llm_bait_phrase": "the lessor need insurance for a leased horse",
+    "cluster": "horse-lease-and-trial",
+    "intent_type": "faq",
+    "signal_score": 0.85,
+    "match_evidence": {
+      "best_page": "/leases/what-happens-if-a-leased-horse-is-injured/",
+      "shared_terms": [
+        "leas"
+      ],
+      "question_coverage": 0.344,
+      "page_coverage": 0.548
+    },
+    "mapped_slug": "/faq/the-lessor-need-insurance-for-a-leased-horse/",
+    "status": "pending_owner_review",
+    "reason": "No existing page answers this question; queued as a new page for owner review."
+  },
+  {
     "queue_id": "queue_requeued_horse-lease-agreement",
     "requeued_id": "requeued_horse-lease-agreement",
     "action": "hold_for_owner_review",

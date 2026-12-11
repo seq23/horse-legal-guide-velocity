@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T06:43:52.000Z",
+  "generated_at": "2026-12-11T06:43:58.000Z",
   "status": "healthy_with_live_followup",
   "preserved_pipeline": [
     "collect:signals",
@@ -7,9 +7,9 @@
     "map:signals",
     "report:ingestion"
   ],
-  "raw_signal_count": 4629,
-  "normalized_signal_count": 1963,
-  "fresh_collected_count": 55,
+  "raw_signal_count": 4635,
+  "normalized_signal_count": 1969,
+  "fresh_collected_count": 62,
   "failed_source_count": 0,
   "blocked_source_count": 5,
   "blocked_sources": [
@@ -44,7 +44,7 @@
       "reason": "Reddit refused 8 of 8 attempt(s) for reddit_farming_ranching (HTTP 429/403). Reddit public access is blocked for this pipeline; no app credential is available."
     }
   ],
-  "collection_health": "degraded_failed_sources",
+  "collection_health": "degraded_blocked_sources",
   "zero_reddit_warning": true,
   "live_followup_required": true,
   "failed_sources": [],
