@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-11T07:15:40.374Z",
-  "total_signals": 4635,
+  "generated_at": "2026-12-12T07:12:39.500Z",
+  "total_signals": 4636,
   "signals_by_source": {
     "reddit_equestrian": 2333,
     "reddit_horses": 727,
-    "forum_the_horse_forum": 36,
+    "forum_the_horse_forum": 37,
     "forum_chronicle_of_the_horse": 30,
     "google_paa_manual_or_provider": 157,
     "serp_competitor_research": 217,
@@ -18,23 +18,23 @@
   },
   "signals_by_platform": {
     "reddit": 3728,
-    "equestrian_forums": 181,
+    "equestrian_forums": 182,
     "google_paa": 157,
     "serp_competitors": 217,
     "youtube": 294,
     "instagram": 29,
     "quora": 29
   },
-  "normalized_count": 1969,
+  "normalized_count": 1970,
   "duplicates_collapsed": 2666,
   "pages_created": 0,
   "pages_strengthened": 294,
   "rejected_signals": 0,
-  "pending_owner_review": 1669,
+  "pending_owner_review": 1670,
   "top_clusters": [
     {
       "name": "state-specific",
-      "count": 994
+      "count": 995
     },
     {
       "name": "boarding-training-and-barn-operations",
@@ -112,7 +112,7 @@
     },
     {
       "name": "forum_the_horse_forum",
-      "count": 36
+      "count": 37
     },
     {
       "name": "forum_chronicle_of_the_horse",
@@ -154,20 +154,20 @@
       "platform": "reddit",
       "status": "blocked_source",
       "count": 0,
-      "error": "Reddit refused 7 of 8 attempt(s) for reddit_smallbusiness (HTTP 429/403). Reddit public access is blocked for this pipeline; no app credential is available."
+      "error": "Reddit refused 8 of 8 attempt(s) for reddit_smallbusiness (HTTP 429/403). Reddit public access is blocked for this pipeline; no app credential is available."
     },
     {
       "source_key": "reddit_farming_ranching",
       "platform": "reddit",
       "status": "blocked_source",
       "count": 0,
-      "error": "Reddit refused 8 of 8 attempt(s) for reddit_farming_ranching (HTTP 429/403). Reddit public access is blocked for this pipeline; no app credential is available."
+      "error": "Reddit refused 7 of 8 attempt(s) for reddit_farming_ranching (HTTP 429/403). Reddit public access is blocked for this pipeline; no app credential is available."
     },
     {
       "source_key": "forum_the_horse_forum",
       "platform": "equestrian_forums",
-      "status": "success_empty",
-      "count": 0
+      "status": "success_with_data",
+      "count": 1
     },
     {
       "source_key": "forum_chronicle_of_the_horse",
@@ -184,8 +184,9 @@
     {
       "source_key": "google_paa_manual_or_provider",
       "platform": "google_paa",
-      "status": "success_with_data",
-      "count": 16
+      "status": "timed_out",
+      "count": 0,
+      "error": "source timeout after 25000ms"
     },
     {
       "source_key": "serp_competitor_research",
@@ -30125,6 +30126,19 @@
       "llm_bait_phrase": "the lessor need insurance for a leased horse",
       "source_signal_ids": [
         "google_paa_manual_or_provider_does-the-lessor-need-insurance-for-a-leased-horse-ht_e3869943"
+      ]
+    },
+    {
+      "approval_id": "approval_1969_to-end-up-in-the-equine-industry-whether-you-want-",
+      "type": "new_page_or_cluster",
+      "status": "pending",
+      "normalized_id": "norm_4635_3418ec00bf",
+      "proposed_slug": "/faq/to-end-up-in-the-equine-industry-whether-you-want-to-or-not-a-case-study-lostastirrup-580/",
+      "cluster": "state-specific",
+      "question": "How to End Up in the Equine Industry Whether You Want to or Not. A Case Study. lostastirrup 580?",
+      "llm_bait_phrase": "to End Up in the Equine Industry Whether You Want to or Not. A Case Study. lostastirrup 580",
+      "source_signal_ids": [
+        "forum_the_horse_forum_how-to-end-up-in-the-equine-industry-whether-you-wan_fba96a40"
       ]
     }
   ]
