@@ -27,6 +27,28 @@ const path = require('node:path');
 const ROOT = path.resolve(__dirname, '../..');
 const REPORT = path.join(ROOT, '_ops/reports/self-heal-loop.json');
 
+const args = new Set(process.argv.slice(2));
+const DRY = args.has('--dry-run');
+const ALLOW_CONTENT = args.has('--allow-content');
+const MAX = Number((process.argv.find((a) => a.startsWith('--max=')) || '--max=3').split('=')[1]);
+
+const writeReport = (outcome) => {
+  fs.mkdirSync(path.dirname(REPORT), { recursive: true });
+  fs.writeFileSync(REPORT, `${JSON.stringify({
+    schema_version: '1.0',
+    generated_at: new Date().toISOString(),
+    mode: DRY ? 'dry-run' : (ALLOW_CONTENT ? 'repair-with-content' : 'repair-non-content'),
+    max_attempts: MAX,
+    ...outcome,
+  }, null, 2)}\n`);
+};
+
+const refuse = (reason) => {
+  console.error(reason);
+  writeReport({ steps_checked: 0, status: 'REFUSED', reason, unresolved: [], attempts: [] });
+  process.exit(1);
+};
+
 // step -> repair. Only where the repair writes what the check reads.
 const REPAIRS = {
   'validate:generated-surfaces': { command: 'npm run build', content: false,
@@ -125,29 +147,23 @@ const allSteps = [...new Set(
 // loudly rather than guess.
 const unclassified = allSteps.filter((s) => s !== 'npm test' && !s.startsWith('validate:') && !GENERATORS.has(s));
 if (unclassified.length) {
-  console.error(`self-heal: validate:all contains unclassified step(s): ${unclassified.join(', ')}.`);
+  const reason = `self-heal: validate:all contains unclassified step(s): ${unclassified.join(', ')}.`;
   console.error('Add each to GENERATORS in this file if it writes artifacts, or rename it validate:* if it only checks.');
   console.error('Refusing to run: an unclassified mutation inside the detection pass repairs the tree before anything can see the break.');
-  process.exit(1);
+  refuse(reason);
 }
 
 const steps = allSteps.filter((s) => !GENERATORS.has(s));
 
 if (!steps.length) {
-  console.error('self-heal: validate:all resolved to zero steps - refusing to report a clean tree it never checked.');
-  process.exit(1);
+  refuse('self-heal: validate:all resolved to zero steps - refusing to report a clean tree it never checked.');
 }
 console.log(`self-heal: detecting with ${steps.length} read-only step(s); ${allSteps.length - steps.length} generator(s) held back for the repair phase.`);
 
-const args = new Set(process.argv.slice(2));
 if (args.has('--list-checks')) {
   console.log(steps.join('\n'));
   process.exit(0);
 }
-const DRY = args.has('--dry-run');
-const ALLOW_CONTENT = args.has('--allow-content');
-const MAX = Number((process.argv.find((a) => a.startsWith('--max=')) || '--max=3').split('=')[1]);
-
 const run = (script) => {
   const cmd = script === 'npm test' ? ['test'] : ['run', script];
   const r = spawnSync('npm', [...cmd, '--silent'], { cwd: ROOT, encoding: 'utf8' });
@@ -187,17 +203,12 @@ for (let attempt = 1; attempt <= MAX && failed.length; attempt += 1) {
   console.log(`self-heal: attempt ${attempt} - ${failed.length} failing step(s)${failed.length ? `: ${failed.join(', ')}` : ''}`);
 }
 
-fs.mkdirSync(path.dirname(REPORT), { recursive: true });
-fs.writeFileSync(REPORT, `${JSON.stringify({
-  schema_version: '1.0',
-  generated_at: new Date().toISOString(),
-  mode: DRY ? 'dry-run' : (ALLOW_CONTENT ? 'repair-with-content' : 'repair-non-content'),
-  max_attempts: MAX,
+writeReport({
   steps_checked: steps.length,
   status: failed.length ? 'UNRESOLVED' : 'CLEAN',
   unresolved: failed,
   attempts,
-}, null, 2)}\n`);
+});
 
 console.log(`self-heal: ${failed.length ? `UNRESOLVED (${failed.join(', ')})` : 'CLEAN'} - report at ${path.relative(ROOT, REPORT)}`);
 process.exit(failed.length ? 1 : 0);

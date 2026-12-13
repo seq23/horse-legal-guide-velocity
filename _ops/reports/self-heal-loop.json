@@ -1,58 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-11-03T13:46:10.710Z",
+  "generated_at": "2026-12-13T09:55:47.357Z",
   "mode": "repair-non-content",
   "max_attempts": 3,
-  "steps_checked": 70,
-  "status": "UNRESOLVED",
-  "unresolved": [
-    "validate:meta-uniqueness"
-  ],
-  "attempts": [
-    {
-      "attempt": 1,
-      "failed_before": [
-        "validate:meta-uniqueness"
-      ],
-      "actions": [
-        {
-          "step": "validate:meta-uniqueness",
-          "action": "npm run build",
-          "ran": true,
-          "repair_exit": 0,
-          "why": "Reads titles and meta descriptions from rendered dist/ pages; the build is their only writer."
-        }
-      ]
-    },
-    {
-      "attempt": 2,
-      "failed_before": [
-        "validate:meta-uniqueness"
-      ],
-      "actions": [
-        {
-          "step": "validate:meta-uniqueness",
-          "action": "npm run build",
-          "ran": true,
-          "repair_exit": 0,
-          "why": "Reads titles and meta descriptions from rendered dist/ pages; the build is their only writer."
-        }
-      ]
-    },
-    {
-      "attempt": 3,
-      "failed_before": [
-        "validate:meta-uniqueness"
-      ],
-      "actions": [
-        {
-          "step": "validate:meta-uniqueness",
-          "action": "npm run build",
-          "ran": true,
-          "repair_exit": 0,
-          "why": "Reads titles and meta descriptions from rendered dist/ pages; the build is their only writer."
-        }
-      ]
-    }
-  ]
+  "steps_checked": 32,
+  "status": "CLEAN",
+  "unresolved": [],
+  "attempts": []
 }

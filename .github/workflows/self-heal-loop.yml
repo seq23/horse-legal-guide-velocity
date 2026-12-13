@@ -19,6 +19,14 @@ on:
         description: "Repair attempts before giving up (default 3)"
         required: false
         default: "3"
+  # Prove changes to the lane on main without waiting for the weekly sweep.
+  push:
+    branches: [main]
+    paths:
+      - '_ops/selfheal/**'
+      - '.github/workflows/self-heal-loop.yml'
+      - 'package.json'
+      - 'test/self-heal-plan.test.js'
   schedule:
     # Weekly since 23 Nov 2026 (owner rule: daily only when something changes daily AND someone acts on it daily).
     - cron: "41 7 * * 3"
@@ -61,8 +69,7 @@ jobs:
         id: heal
         run: npm run selfheal -- --max=${{ github.event.inputs.max_attempts || '3' }}
 
-      # Runs even when the loop exits non-zero: an UNRESOLVED report is the most
-      # useful artifact this workflow produces.
+      # Upload the report even when the loop refuses to start or leaves failures.
       - name: Upload self-heal report
         if: always()
         uses: actions/upload-artifact@v4
