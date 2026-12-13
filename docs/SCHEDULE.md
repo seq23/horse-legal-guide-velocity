@@ -7,13 +7,12 @@ schedule); see the notes below for what moved.
 
 | Job | Workflow | When | Cron |
 |---|---|---|---|
-| Agency Search Monitor | `agency-search-monitor.yml` | every day 09:17 CT | `17 9 * * *` |
+| Agency Search Monitor | `agency-search-monitor.yml` | Tue 09:17 CT | `17 9 * * 2` |
 | Approved Content Email | `approved-content-email.yml` | every day 09:17 CT | `17 9 * * *` |
-| Draft Queue Refresh | `drafts-refresh.yml` | every day 06:15 CT | `15 6 * * *` |
-| Editorial Continuity Sidecar | `editorial-continuity.yml` | Tue 04:10 CT | `10 4 * * 2` |
 | Entity Backlink Watch | `entity-backlink-watch.yml` | Fri 07:20 CT | `20 7 * * 5` |
 | Public Signal Processing | `public-signal-processing.yml` | Mon–Fri 08:30 CT | `30 8 * * 1-5` |
-| Self-Heal Loop | `self-heal-loop.yml` | every day 07:41 CT | `41 7 * * *` |
+| Search Loop | `search-loop.yml` | every day 13:23 UTC (07:23 CST / 08:23 CDT) | `23 13 * * *` |
+| Self-Heal Loop | `self-heal-loop.yml` | Wed 07:41 CT, also on pushes to main that touch the lane | `41 7 * * 3` |
 
 ## Notes
 
@@ -22,4 +21,8 @@ schedule); see the notes below for what moved.
 
 ## Moved on 1 Nov 2026
 - Entity Backlink Watch: Monday → Friday 07:20 CT.
-- Editorial Continuity Sidecar: Monday → Tuesday 04:10 CT.
+
+## On demand
+
+Draft Queue Refresh (`drafts-refresh.yml`) and Editorial Continuity Sidecar
+(`editorial-continuity.yml`) have run on demand since their schedules were removed on 3 Nov 2026.
