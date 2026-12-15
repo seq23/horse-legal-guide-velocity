@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T07:12:39.500Z",
-  "total_signals": 4636,
+  "generated_at": "2026-12-15T11:37:44.170Z",
+  "total_signals": 4643,
   "signals_by_source": {
     "reddit_equestrian": 2333,
     "reddit_horses": 727,
@@ -8,49 +8,49 @@
     "forum_chronicle_of_the_horse": 30,
     "google_paa_manual_or_provider": 157,
     "serp_competitor_research": 217,
-    "youtube_search_comments": 294,
+    "youtube_search_comments": 300,
     "instagram_public_social_framing": 29,
     "quora_question_patterns": 29,
     "reddit_legaladvice": 262,
     "reddit_smallbusiness": 263,
     "reddit_farming_ranching": 143,
-    "forum_horse_and_hound": 115
+    "forum_horse_and_hound": 116
   },
   "signals_by_platform": {
     "reddit": 3728,
-    "equestrian_forums": 182,
+    "equestrian_forums": 183,
     "google_paa": 157,
     "serp_competitors": 217,
-    "youtube": 294,
+    "youtube": 300,
     "instagram": 29,
     "quora": 29
   },
-  "normalized_count": 1970,
+  "normalized_count": 1977,
   "duplicates_collapsed": 2666,
   "pages_created": 0,
   "pages_strengthened": 294,
   "rejected_signals": 0,
-  "pending_owner_review": 1670,
+  "pending_owner_review": 1677,
   "top_clusters": [
     {
       "name": "state-specific",
-      "count": 995
+      "count": 998
     },
     {
       "name": "boarding-training-and-barn-operations",
-      "count": 311
+      "count": 312
     },
     {
       "name": "horse-lease-and-trial",
-      "count": 273
+      "count": 274
     },
     {
       "name": "horse-sale-and-purchase",
-      "count": 245
+      "count": 246
     },
     {
       "name": "liability-waivers-insurance",
-      "count": 62
+      "count": 63
     },
     {
       "name": "equine-business-formation",
@@ -84,7 +84,7 @@
     },
     {
       "name": "youtube_search_comments",
-      "count": 294
+      "count": 300
     },
     {
       "name": "reddit_smallbusiness",
@@ -108,7 +108,7 @@
     },
     {
       "name": "forum_horse_and_hound",
-      "count": 115
+      "count": 116
     },
     {
       "name": "forum_the_horse_forum",
@@ -161,7 +161,7 @@
       "platform": "reddit",
       "status": "blocked_source",
       "count": 0,
-      "error": "Reddit refused 7 of 8 attempt(s) for reddit_farming_ranching (HTTP 429/403). Reddit public access is blocked for this pipeline; no app credential is available."
+      "error": "Reddit refused 7 of 8 attempt(s) for reddit_farming_ranching (HTTP 403/429). Reddit public access is blocked for this pipeline; no app credential is available."
     },
     {
       "source_key": "forum_the_horse_forum",
@@ -178,8 +178,8 @@
     {
       "source_key": "forum_horse_and_hound",
       "platform": "equestrian_forums",
-      "status": "success_empty",
-      "count": 0
+      "status": "success_with_data",
+      "count": 8
     },
     {
       "source_key": "google_paa_manual_or_provider",
@@ -30139,6 +30139,97 @@
       "llm_bait_phrase": "to End Up in the Equine Industry Whether You Want to or Not. A Case Study. lostastirrup 580",
       "source_signal_ids": [
         "forum_the_horse_forum_how-to-end-up-in-the-equine-industry-whether-you-wan_fba96a40"
+      ]
+    },
+    {
+      "approval_id": "approval_1970_equinectar-experiences",
+      "type": "new_page_or_cluster",
+      "status": "pending",
+      "normalized_id": "norm_4636_7908e93cfa",
+      "proposed_slug": "/faq/equinectar-experiences/",
+      "cluster": "state-specific",
+      "question": "Equinectar - experiences — what should I know?",
+      "llm_bait_phrase": "Equinectar - experiences",
+      "source_signal_ids": [
+        "forum_horse_and_hound_equinectar-experiences-https-forums-horseandhound-co_f180c911"
+      ]
+    },
+    {
+      "approval_id": "approval_1971_leasing-out-your-horse-you-could-still-be-liable-w",
+      "type": "new_page_or_cluster",
+      "status": "pending",
+      "normalized_id": "norm_4637_fbad414a43",
+      "proposed_slug": "/scenario/leasing-out-your-horse-you-could-still-be-liable-when-something-goes-wrong/",
+      "cluster": "state-specific",
+      "question": "Leasing Out Your Horse? You Could Still Be Liable When Something Goes Wrong — what should I know?",
+      "llm_bait_phrase": "Leasing Out Your Horse? You Could Still Be Liable When Something Goes Wrong",
+      "source_signal_ids": [
+        "youtube_search_comments_leasing-out-your-horse-you-could-still-be-liable-whe_e21f2e4b"
+      ]
+    },
+    {
+      "approval_id": "approval_1972_sections-equine-law-101-contracts-equine-activity-",
+      "type": "new_page_or_cluster",
+      "status": "pending",
+      "normalized_id": "norm_4638_d03ae5cd21",
+      "proposed_slug": "/faq/sections-equine-law-101-contracts-equine-activity-liability-acts-and-agister-s-liens/",
+      "cluster": "liability-waivers-insurance",
+      "question": "Sections | Equine Law 101: Contracts Equine Activity Liability Acts and Agister's Liens — what should I know?",
+      "llm_bait_phrase": "Sections | Equine Law 101: Contracts Equine Activity Liability Acts and Agister's Liens",
+      "source_signal_ids": [
+        "youtube_search_comments_sections-equine-law-101-contracts-equine-activity-li_ce976553"
+      ]
+    },
+    {
+      "approval_id": "approval_1973_i-m-leasing-my-first-horse",
+      "type": "new_page_or_cluster",
+      "status": "pending",
+      "normalized_id": "norm_4639_5196df6e5b",
+      "proposed_slug": "/faq/i-m-leasing-my-first-horse/",
+      "cluster": "state-specific",
+      "question": "I'm Leasing My FIRST Horse! — what should I know?",
+      "llm_bait_phrase": "I'm Leasing My FIRST Horse!",
+      "source_signal_ids": [
+        "youtube_search_comments_i-m-leasing-my-first-horse-https-www-youtube-com-res_b1d652fb"
+      ]
+    },
+    {
+      "approval_id": "approval_1974_arriving-at-the-barn",
+      "type": "new_page_or_cluster",
+      "status": "pending",
+      "normalized_id": "norm_4640_e8613c6dd4",
+      "proposed_slug": "/faq/arriving-at-the-barn/",
+      "cluster": "boarding-training-and-barn-operations",
+      "question": "Arriving at the barn — what should I know?",
+      "llm_bait_phrase": "Arriving at the barn",
+      "source_signal_ids": [
+        "youtube_search_comments_arriving-at-the-barn-https-www-youtube-com-results-s_c9688d31"
+      ]
+    },
+    {
+      "approval_id": "approval_1975_creating-a-farm-lease-agreement",
+      "type": "new_page_or_cluster",
+      "status": "pending",
+      "normalized_id": "norm_4641_7755fa9939",
+      "proposed_slug": "/faq/creating-a-farm-lease-agreement/",
+      "cluster": "horse-lease-and-trial",
+      "question": "Creating a Farm Lease Agreement — what should I know?",
+      "llm_bait_phrase": "Creating a Farm Lease Agreement",
+      "source_signal_ids": [
+        "youtube_search_comments_creating-a-farm-lease-agreement-https-www-youtube-co_e269801c"
+      ]
+    },
+    {
+      "approval_id": "approval_1976_horse-sale-and-loan-agreement-pack-templatewright-",
+      "type": "new_page_or_cluster",
+      "status": "pending",
+      "normalized_id": "norm_4642_5ebf50fa2e",
+      "proposed_slug": "/faq/horse-sale-and-loan-agreement-pack-templatewright-walkthrough/",
+      "cluster": "horse-sale-and-purchase",
+      "question": "Horse Sale and Loan Agreement Pack | TemplateWright walkthrough — what should I know?",
+      "llm_bait_phrase": "Horse Sale and Loan Agreement Pack | TemplateWright walkthrough",
+      "source_signal_ids": [
+        "youtube_search_comments_horse-sale-and-loan-agreement-pack-templatewright-wa_73482c0a"
       ]
     }
   ]
