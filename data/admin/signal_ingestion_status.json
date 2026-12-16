@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T06:42:22.000Z",
+  "generated_at": "2026-12-16T06:42:27.000Z",
   "status": "healthy_with_live_followup",
   "preserved_pipeline": [
     "collect:signals",
@@ -7,8 +7,8 @@
     "map:signals",
     "report:ingestion"
   ],
-  "raw_signal_count": 4643,
-  "normalized_signal_count": 1977,
+  "raw_signal_count": 4648,
+  "normalized_signal_count": 1982,
   "fresh_collected_count": 55,
   "failed_source_count": 0,
   "blocked_source_count": 5,
@@ -29,7 +29,7 @@
       "source_key": "reddit_legaladvice",
       "platform": "reddit",
       "status": "blocked_source",
-      "reason": "Reddit refused 8 of 8 attempt(s) for reddit_legaladvice (HTTP 429/403). Reddit public access is blocked for this pipeline; no app credential is available."
+      "reason": "Reddit refused 7 of 8 attempt(s) for reddit_legaladvice (HTTP 429/403). Reddit public access is blocked for this pipeline; no app credential is available."
     },
     {
       "source_key": "reddit_smallbusiness",
@@ -41,7 +41,7 @@
       "source_key": "reddit_farming_ranching",
       "platform": "reddit",
       "status": "blocked_source",
-      "reason": "Reddit refused 7 of 8 attempt(s) for reddit_farming_ranching (HTTP 403/429). Reddit public access is blocked for this pipeline; no app credential is available."
+      "reason": "Reddit refused 8 of 8 attempt(s) for reddit_farming_ranching (HTTP 429/403). Reddit public access is blocked for this pipeline; no app credential is available."
     }
   ],
   "collection_health": "degraded_failed_sources",
