@@ -1,44 +1,45 @@
 {
   "schema_version": "2.0.0",
-  "generated_at": "2026-12-16T06:42:27.000Z",
+  "generated_at": "2026-12-16T07:26:00.000Z",
   "provider_status": {
     "gsc": "ok",
     "bing": "ok",
     "grounded_search": "DISABLED_BY_OWNER_POLICY"
   },
   "summary": {
-    "opportunities": 207,
+    "opportunities": 221,
     "new_candidates": 150,
-    "improve_existing": 6,
-    "differentiate_existing": 11,
-    "cannibalization_review": 40,
+    "improve_existing": 7,
+    "differentiate_existing": 12,
+    "cannibalization_review": 52,
     "active_query_failures": 0
   },
   "policy": "Provider and grounded-search data may create recommendations, pending candidates, and finished owner-review repairs only. They may not approve, publish, or mutate live legal pages.",
   "truth_boundary": "Grounded web surfacing is evidence of live cited sources, not literal organic rank. GSC is the source for owned-site Google clicks, impressions, CTR, and average position.",
   "opportunities": [
     {
-      "opportunity_id": "provider-opportunity-0092",
+      "opportunity_id": "provider-opportunity-0100",
       "query": "how to start an equestrian business",
       "type": "cannibalization_review",
       "target_page": "/business/how-to-start-an-equine-apparel-business/",
       "provider_pages": [
         "/hubs/equine-business-formation/",
         "/business/how-to-start-a-horse-retail-business/",
-        "/business/how-to-start-an-equine-apparel-business/"
+        "/business/how-to-start-an-equine-apparel-business/",
+        "/business/how-do-i-legally-start-a-horse-business/"
       ],
       "providers": [
         "gsc"
       ],
       "metrics": {
         "clicks": 0,
-        "impressions": 144,
-        "average_position": 58.2
+        "impressions": 188,
+        "average_position": 63.1
       },
       "active_query_evidence": null,
       "grounded_competitors": [],
       "coverage_match_score": 0.714,
-      "confidence": 0.773,
+      "confidence": 0.779,
       "reasons": [
         "provider_query_maps_to_multiple_pages",
         "impressions_without_clicks",
@@ -55,335 +56,32 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0071",
-      "query": "horse sale contract lawyer",
-      "type": "cannibalization_review",
-      "target_page": "/hubs/horse-sale-and-purchase/",
-      "provider_pages": [
-        "/hubs/horse-sale-and-purchase/",
-        "/insights/2026-05-10/how-to-think-about-horse-sale-contract-vs-bill-of-sale-before-you-act/",
-        "/questions/horse-sales-agreement/",
-        "/questions/sales-contract-horse-agreement/"
-      ],
-      "providers": [
-        "gsc"
-      ],
-      "metrics": {
-        "clicks": 0,
-        "impressions": 142,
-        "average_position": 73.38
-      },
-      "active_query_evidence": null,
-      "grounded_competitors": [],
-      "coverage_match_score": 0.333,
-      "confidence": 0.675,
-      "reasons": [
-        "provider_query_maps_to_multiple_pages",
-        "impressions_without_clicks",
-        "ranking_opportunity"
-      ],
-      "status": "pending_owner_review",
-      "automatic_actions_completed": [
-        "measurement",
-        "classification",
-        "competitor_observation"
-      ],
-      "automatic_approval": false,
-      "automatic_publication": false,
-      "live_page_change_authorized": false
-    },
-    {
-      "opportunity_id": "provider-opportunity-0063",
-      "query": "horse purchase agreement",
-      "type": "cannibalization_review",
-      "target_page": "/hubs/horse-sale-and-purchase/",
-      "provider_pages": [
-        "/hubs/horse-sale-and-purchase/",
-        "/questions/buying-a-horse-contract-advice/",
-        "/questions/contract-for-buying-a-horse-form/",
-        "/questions/horse-purchase-agreement-template/",
-        "/questions/horse-purchase-contract/",
-        "/questions/buying-a-horse-contract-clauses/",
-        "/questions/horse-purchase-contract-with-payments/",
-        "/questions/horse-sale-agreement/",
-        "/questions/horse-sales-agreement/",
-        "/questions/sales-contract-horse-agreement/",
-        "/questions/who-pays-for-purchase-agreement/"
-      ],
-      "providers": [
-        "gsc"
-      ],
-      "metrics": {
-        "clicks": 0,
-        "impressions": 113,
-        "average_position": 35.86
-      },
-      "active_query_evidence": null,
-      "grounded_competitors": [],
-      "coverage_match_score": 0.333,
-      "confidence": 0.646,
-      "reasons": [
-        "provider_query_maps_to_multiple_pages",
-        "impressions_without_clicks",
-        "ranking_opportunity"
-      ],
-      "status": "pending_owner_review",
-      "automatic_actions_completed": [
-        "measurement",
-        "classification",
-        "competitor_observation"
-      ],
-      "automatic_approval": false,
-      "automatic_publication": false,
-      "live_page_change_authorized": false
-    },
-    {
-      "opportunity_id": "provider-opportunity-0044",
+      "opportunity_id": "provider-opportunity-0048",
       "query": "horse bill of sale",
       "type": "cannibalization_review",
       "target_page": "/questions/horse-bill-of-sale-template/",
       "provider_pages": [
         "/questions/horse-bill-of-sale-template/",
         "/questions/horse-bill-of-sale-word-document/",
+        "/questions/horse-bill-of-sale-printable/",
+        "/questions/what-does-a-horse-bill-of-sale-look-like/",
         "/questions/how-to-write-a-horse-bill-of-sale/",
-        "/hubs/horse-sale-and-purchase/",
-        "/questions/horse-bill-of-sale-free-printable/"
+        "/questions/horse-bill-of-sale-free-printable/",
+        "/questions/horse-bill-of-sale-free/",
+        "/hubs/horse-sale-and-purchase/"
       ],
       "providers": [
         "gsc"
       ],
       "metrics": {
         "clicks": 0,
-        "impressions": 109,
-        "average_position": 44.69
+        "impressions": 161,
+        "average_position": 39.69
       },
       "active_query_evidence": null,
       "grounded_competitors": [],
       "coverage_match_score": 0.4,
-      "confidence": 0.659,
-      "reasons": [
-        "provider_query_maps_to_multiple_pages",
-        "impressions_without_clicks",
-        "ranking_opportunity"
-      ],
-      "status": "pending_owner_review",
-      "automatic_actions_completed": [
-        "measurement",
-        "classification",
-        "competitor_observation"
-      ],
-      "automatic_approval": false,
-      "automatic_publication": false,
-      "live_page_change_authorized": false
-    },
-    {
-      "opportunity_id": "provider-opportunity-0006",
-      "query": "black horse contract purchase",
-      "type": "cannibalization_review",
-      "target_page": "/hubs/horse-sale-and-purchase/",
-      "provider_pages": [
-        "/hubs/horse-sale-and-purchase/",
-        "/questions/contract-for-buying-a-horse-form/",
-        "/questions/horse-purchase-contract/",
-        "/questions/contract-for-buying-a-horse-checklist/",
-        "/questions/horse-purchase-agreement-template/",
-        "/questions/horse-purchase-contract-with-payments/"
-      ],
-      "providers": [
-        "gsc"
-      ],
-      "metrics": {
-        "clicks": 0,
-        "impressions": 91,
-        "average_position": 75.39
-      },
-      "active_query_evidence": null,
-      "grounded_competitors": [],
-      "coverage_match_score": 0.286,
-      "confidence": 0.612,
-      "reasons": [
-        "provider_query_maps_to_multiple_pages",
-        "impressions_without_clicks",
-        "ranking_opportunity"
-      ],
-      "status": "pending_owner_review",
-      "automatic_actions_completed": [
-        "measurement",
-        "classification",
-        "competitor_observation"
-      ],
-      "automatic_approval": false,
-      "automatic_publication": false,
-      "live_page_change_authorized": false
-    },
-    {
-      "opportunity_id": "provider-opportunity-0034",
-      "query": "equine liability waiver qld",
-      "type": "new_candidate",
-      "target_page": "/hubs/liability-waivers-insurance/",
-      "provider_pages": [
-        "/hubs/liability-waivers-insurance/"
-      ],
-      "providers": [
-        "gsc"
-      ],
-      "metrics": {
-        "clicks": 0,
-        "impressions": 68,
-        "average_position": 52.38
-      },
-      "active_query_evidence": null,
-      "grounded_competitors": [],
-      "coverage_match_score": 0.286,
-      "confidence": 0.589,
-      "reasons": [
-        "impressions_without_clicks",
-        "ranking_opportunity"
-      ],
-      "status": "pending_owner_review",
-      "automatic_actions_completed": [
-        "measurement",
-        "classification",
-        "competitor_observation"
-      ],
-      "automatic_approval": false,
-      "automatic_publication": false,
-      "live_page_change_authorized": false
-    },
-    {
-      "opportunity_id": "provider-opportunity-0008",
-      "query": "buy an equestrian franchise",
-      "type": "cannibalization_review",
-      "target_page": "/business/how-to-start-a-horse-retail-business/",
-      "provider_pages": [
-        "/business/how-to-start-a-horse-retail-business/",
-        "/business/how-to-start-an-equine-apparel-business/"
-      ],
-      "providers": [
-        "gsc"
-      ],
-      "metrics": {
-        "clicks": 0,
-        "impressions": 68,
-        "average_position": 44.47
-      },
-      "active_query_evidence": null,
-      "grounded_competitors": [],
-      "coverage_match_score": 0.25,
-      "confidence": 0.581,
-      "reasons": [
-        "provider_query_maps_to_multiple_pages",
-        "impressions_without_clicks",
-        "ranking_opportunity"
-      ],
-      "status": "pending_owner_review",
-      "automatic_actions_completed": [
-        "measurement",
-        "classification",
-        "competitor_observation"
-      ],
-      "automatic_approval": false,
-      "automatic_publication": false,
-      "live_page_change_authorized": false
-    },
-    {
-      "opportunity_id": "provider-opportunity-0015",
-      "query": "equestrian franchise",
-      "type": "cannibalization_review",
-      "target_page": "/business/how-to-start-a-horse-retail-business/",
-      "provider_pages": [
-        "/business/how-to-start-a-horse-retail-business/",
-        "/business/how-to-start-an-equine-apparel-business/"
-      ],
-      "providers": [
-        "gsc"
-      ],
-      "metrics": {
-        "clicks": 0,
-        "impressions": 62,
-        "average_position": 30.61
-      },
-      "active_query_evidence": null,
-      "grounded_competitors": [],
-      "coverage_match_score": 0.125,
-      "confidence": 0.543,
-      "reasons": [
-        "provider_query_maps_to_multiple_pages",
-        "impressions_without_clicks",
-        "ranking_opportunity"
-      ],
-      "status": "pending_owner_review",
-      "automatic_actions_completed": [
-        "measurement",
-        "classification",
-        "competitor_observation"
-      ],
-      "automatic_approval": false,
-      "automatic_publication": false,
-      "live_page_change_authorized": false
-    },
-    {
-      "opportunity_id": "provider-opportunity-0025",
-      "query": "equine law",
-      "type": "cannibalization_review",
-      "target_page": "/insights/",
-      "provider_pages": [
-        "/insights/",
-        "/questions/what-is-horse-law/",
-        "/"
-      ],
-      "providers": [
-        "gsc"
-      ],
-      "metrics": {
-        "clicks": 0,
-        "impressions": 58,
-        "average_position": 45.99
-      },
-      "active_query_evidence": null,
-      "grounded_competitors": [],
-      "coverage_match_score": 0.222,
-      "confidence": 0.564,
-      "reasons": [
-        "provider_query_maps_to_multiple_pages",
-        "impressions_without_clicks",
-        "ranking_opportunity"
-      ],
-      "status": "pending_owner_review",
-      "automatic_actions_completed": [
-        "measurement",
-        "classification",
-        "competitor_observation"
-      ],
-      "automatic_approval": false,
-      "automatic_publication": false,
-      "live_page_change_authorized": false
-    },
-    {
-      "opportunity_id": "provider-opportunity-0022",
-      "query": "equine bill of sale",
-      "type": "cannibalization_review",
-      "target_page": "/questions/horse-bill-of-sale-template/",
-      "provider_pages": [
-        "/questions/horse-bill-of-sale-template/",
-        "/questions/horse-bill-of-sale-word-document/",
-        "/questions/horse-bill-of-sale-free-printable/",
-        "/hubs/horse-sale-and-purchase/",
-        "/questions/basic-horse-sale-contract/",
-        "/questions/how-to-write-a-horse-bill-of-sale/"
-      ],
-      "providers": [
-        "gsc"
-      ],
-      "metrics": {
-        "clicks": 0,
-        "impressions": 50,
-        "average_position": 32.95
-      },
-      "active_query_evidence": null,
-      "grounded_competitors": [],
-      "coverage_match_score": 0.3,
-      "confidence": 0.575,
+      "confidence": 0.7,
       "reasons": [
         "provider_query_maps_to_multiple_pages",
         "impressions_without_clicks",
@@ -401,31 +99,27 @@
     },
     {
       "opportunity_id": "provider-opportunity-0078",
-      "query": "horse sales contract",
+      "query": "horse sale contract lawyer",
       "type": "cannibalization_review",
       "target_page": "/hubs/horse-sale-and-purchase/",
       "provider_pages": [
         "/hubs/horse-sale-and-purchase/",
-        "/questions/sales-contract-horse-agreement/",
-        "/questions/basic-horse-sale-contract/",
-        "/questions/horse-sale-agreement/",
-        "/questions/horse-sale-contract-template/",
+        "/insights/2026-05-10/how-to-think-about-horse-sale-contract-vs-bill-of-sale-before-you-act/",
         "/questions/horse-sales-agreement/",
-        "/questions/sample-horse-sale-contract/",
-        "/questions/horse-sale-contract-with-buy-back/"
+        "/questions/sales-contract-horse-agreement/"
       ],
       "providers": [
         "gsc"
       ],
       "metrics": {
         "clicks": 0,
-        "impressions": 44,
-        "average_position": 68.03
+        "impressions": 158,
+        "average_position": 71.76
       },
       "active_query_evidence": null,
       "grounded_competitors": [],
-      "coverage_match_score": 0.25,
-      "confidence": 0.556,
+      "coverage_match_score": 0.333,
+      "confidence": 0.683,
       "reasons": [
         "provider_query_maps_to_multiple_pages",
         "impressions_without_clicks",
@@ -442,7 +136,247 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0013",
+      "opportunity_id": "provider-opportunity-0070",
+      "query": "horse purchase agreement",
+      "type": "cannibalization_review",
+      "target_page": "/hubs/horse-sale-and-purchase/",
+      "provider_pages": [
+        "/hubs/horse-sale-and-purchase/",
+        "/questions/buying-a-horse-contract-advice/",
+        "/questions/contract-for-buying-a-horse-form/",
+        "/questions/equine-purchase-agreement-template/",
+        "/questions/horse-purchase-agreement/",
+        "/questions/horse-purchase-agreement-pdf/",
+        "/questions/horse-purchase-agreement-template/",
+        "/questions/horse-purchase-contract/",
+        "/questions/buying-a-horse-contract-clauses/",
+        "/questions/horse-purchase-contract-with-payments/",
+        "/questions/horse-sale-agreement/",
+        "/questions/horse-sales-agreement/",
+        "/questions/sales-contract-horse-agreement/",
+        "/questions/who-pays-for-purchase-agreement/"
+      ],
+      "providers": [
+        "gsc"
+      ],
+      "metrics": {
+        "clicks": 0,
+        "impressions": 149,
+        "average_position": 41.3
+      },
+      "active_query_evidence": null,
+      "grounded_competitors": [],
+      "coverage_match_score": 0.333,
+      "confidence": 0.682,
+      "reasons": [
+        "provider_query_maps_to_multiple_pages",
+        "impressions_without_clicks",
+        "ranking_opportunity"
+      ],
+      "status": "pending_owner_review",
+      "automatic_actions_completed": [
+        "measurement",
+        "classification",
+        "competitor_observation"
+      ],
+      "automatic_approval": false,
+      "automatic_publication": false,
+      "live_page_change_authorized": false
+    },
+    {
+      "opportunity_id": "provider-opportunity-0007",
+      "query": "black horse contract purchase",
+      "type": "cannibalization_review",
+      "target_page": "/hubs/horse-sale-and-purchase/",
+      "provider_pages": [
+        "/hubs/horse-sale-and-purchase/",
+        "/questions/contract-for-buying-a-horse-form/",
+        "/questions/horse-purchase-contract/",
+        "/questions/contract-for-buying-a-horse-checklist/",
+        "/questions/horse-purchase-agreement-template/",
+        "/questions/horse-purchase-agreement-pdf/",
+        "/questions/horse-purchase-agreement/",
+        "/questions/equine-purchase-agreement-template/",
+        "/questions/horse-purchase-contract-with-payments/"
+      ],
+      "providers": [
+        "gsc"
+      ],
+      "metrics": {
+        "clicks": 0,
+        "impressions": 107,
+        "average_position": 65.5
+      },
+      "active_query_evidence": null,
+      "grounded_competitors": [],
+      "coverage_match_score": 0.286,
+      "confidence": 0.628,
+      "reasons": [
+        "provider_query_maps_to_multiple_pages",
+        "impressions_without_clicks",
+        "ranking_opportunity"
+      ],
+      "status": "pending_owner_review",
+      "automatic_actions_completed": [
+        "measurement",
+        "classification",
+        "competitor_observation"
+      ],
+      "automatic_approval": false,
+      "automatic_publication": false,
+      "live_page_change_authorized": false
+    },
+    {
+      "opportunity_id": "provider-opportunity-0009",
+      "query": "buy an equestrian franchise",
+      "type": "cannibalization_review",
+      "target_page": "/business/how-to-start-a-horse-retail-business/",
+      "provider_pages": [
+        "/business/how-to-start-a-horse-retail-business/",
+        "/business/how-to-start-an-equine-apparel-business/"
+      ],
+      "providers": [
+        "gsc"
+      ],
+      "metrics": {
+        "clicks": 0,
+        "impressions": 88,
+        "average_position": 44.63
+      },
+      "active_query_evidence": null,
+      "grounded_competitors": [],
+      "coverage_match_score": 0.25,
+      "confidence": 0.6,
+      "reasons": [
+        "provider_query_maps_to_multiple_pages",
+        "impressions_without_clicks",
+        "ranking_opportunity"
+      ],
+      "status": "pending_owner_review",
+      "automatic_actions_completed": [
+        "measurement",
+        "classification",
+        "competitor_observation"
+      ],
+      "automatic_approval": false,
+      "automatic_publication": false,
+      "live_page_change_authorized": false
+    },
+    {
+      "opportunity_id": "provider-opportunity-0016",
+      "query": "equestrian franchise",
+      "type": "cannibalization_review",
+      "target_page": "/business/how-to-start-a-horse-retail-business/",
+      "provider_pages": [
+        "/business/how-to-start-a-horse-retail-business/",
+        "/business/how-to-start-an-equine-apparel-business/"
+      ],
+      "providers": [
+        "gsc"
+      ],
+      "metrics": {
+        "clicks": 0,
+        "impressions": 88,
+        "average_position": 30.31
+      },
+      "active_query_evidence": null,
+      "grounded_competitors": [],
+      "coverage_match_score": 0.125,
+      "confidence": 0.569,
+      "reasons": [
+        "provider_query_maps_to_multiple_pages",
+        "impressions_without_clicks",
+        "ranking_opportunity"
+      ],
+      "status": "pending_owner_review",
+      "automatic_actions_completed": [
+        "measurement",
+        "classification",
+        "competitor_observation"
+      ],
+      "automatic_approval": false,
+      "automatic_publication": false,
+      "live_page_change_authorized": false
+    },
+    {
+      "opportunity_id": "provider-opportunity-0036",
+      "query": "equine liability waiver qld",
+      "type": "new_candidate",
+      "target_page": "/hubs/liability-waivers-insurance/",
+      "provider_pages": [
+        "/hubs/liability-waivers-insurance/"
+      ],
+      "providers": [
+        "gsc"
+      ],
+      "metrics": {
+        "clicks": 0,
+        "impressions": 86,
+        "average_position": 52.4
+      },
+      "active_query_evidence": null,
+      "grounded_competitors": [],
+      "coverage_match_score": 0.286,
+      "confidence": 0.607,
+      "reasons": [
+        "impressions_without_clicks",
+        "ranking_opportunity"
+      ],
+      "status": "pending_owner_review",
+      "automatic_actions_completed": [
+        "measurement",
+        "classification",
+        "competitor_observation"
+      ],
+      "automatic_approval": false,
+      "automatic_publication": false,
+      "live_page_change_authorized": false
+    },
+    {
+      "opportunity_id": "provider-opportunity-0023",
+      "query": "equine bill of sale",
+      "type": "cannibalization_review",
+      "target_page": "/questions/horse-bill-of-sale-template/",
+      "provider_pages": [
+        "/questions/horse-bill-of-sale-template/",
+        "/questions/horse-bill-of-sale-word-document/",
+        "/questions/horse-bill-of-sale-printable/",
+        "/questions/horse-bill-of-sale-free-printable/",
+        "/questions/what-does-a-horse-bill-of-sale-look-like/",
+        "/questions/horse-bill-of-sale-free/",
+        "/questions/basic-horse-sale-contract/",
+        "/hubs/horse-sale-and-purchase/",
+        "/questions/how-to-write-a-horse-bill-of-sale/"
+      ],
+      "providers": [
+        "gsc"
+      ],
+      "metrics": {
+        "clicks": 0,
+        "impressions": 75,
+        "average_position": 32.38
+      },
+      "active_query_evidence": null,
+      "grounded_competitors": [],
+      "coverage_match_score": 0.3,
+      "confidence": 0.6,
+      "reasons": [
+        "provider_query_maps_to_multiple_pages",
+        "impressions_without_clicks",
+        "ranking_opportunity"
+      ],
+      "status": "pending_owner_review",
+      "automatic_actions_completed": [
+        "measurement",
+        "classification",
+        "competitor_observation"
+      ],
+      "automatic_approval": false,
+      "automatic_publication": false,
+      "live_page_change_authorized": false
+    },
+    {
+      "opportunity_id": "provider-opportunity-0014",
       "query": "equestrian business franchise",
       "type": "cannibalization_review",
       "target_page": "/hubs/equine-business-formation/",
@@ -455,13 +389,13 @@
       ],
       "metrics": {
         "clicks": 0,
-        "impressions": 44,
-        "average_position": 44.43
+        "impressions": 64,
+        "average_position": 45.13
       },
       "active_query_evidence": null,
       "grounded_competitors": [],
       "coverage_match_score": 0.143,
-      "confidence": 0.53,
+      "confidence": 0.55,
       "reasons": [
         "provider_query_maps_to_multiple_pages",
         "impressions_without_clicks",
@@ -478,7 +412,94 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0018",
+      "opportunity_id": "provider-opportunity-0077",
+      "query": "horse sale contract",
+      "type": "cannibalization_review",
+      "target_page": "/hubs/horse-sale-and-purchase/",
+      "provider_pages": [
+        "/hubs/horse-sale-and-purchase/",
+        "/questions/horse-sale-contract-free/",
+        "/questions/equine-purchase-agreement-template/",
+        "/questions/horse-purchase-agreement-pdf/",
+        "/questions/basic-horse-sale-contract/",
+        "/questions/horse-purchase-contract/",
+        "/questions/horse-sale-contract-template/",
+        "/questions/buying-a-horse-contract-advice/",
+        "/questions/contract-for-buying-a-horse-form/",
+        "/questions/free-contracts-for-selling-a-horse/",
+        "/questions/horse-bill-of-sale-template/",
+        "/questions/horse-purchase-agreement/",
+        "/questions/horse-sale-contract-with-buy-back/",
+        "/questions/horse-sales-agreement/",
+        "/questions/sample-horse-sale-contract/"
+      ],
+      "providers": [
+        "gsc"
+      ],
+      "metrics": {
+        "clicks": 0,
+        "impressions": 63,
+        "average_position": 41.07
+      },
+      "active_query_evidence": null,
+      "grounded_competitors": [],
+      "coverage_match_score": 0.333,
+      "confidence": 0.596,
+      "reasons": [
+        "provider_query_maps_to_multiple_pages",
+        "impressions_without_clicks",
+        "ranking_opportunity"
+      ],
+      "status": "pending_owner_review",
+      "automatic_actions_completed": [
+        "measurement",
+        "classification",
+        "competitor_observation"
+      ],
+      "automatic_approval": false,
+      "automatic_publication": false,
+      "live_page_change_authorized": false
+    },
+    {
+      "opportunity_id": "provider-opportunity-0027",
+      "query": "equine law",
+      "type": "cannibalization_review",
+      "target_page": "/",
+      "provider_pages": [
+        "/",
+        "/questions/what-is-horse-law/",
+        "/insights/",
+        "/liability/what-does-equine-liability-law-actually-protect-me-from/"
+      ],
+      "providers": [
+        "gsc"
+      ],
+      "metrics": {
+        "clicks": 0,
+        "impressions": 60,
+        "average_position": 36.25
+      },
+      "active_query_evidence": null,
+      "grounded_competitors": [],
+      "coverage_match_score": 0.222,
+      "confidence": 0.566,
+      "reasons": [
+        "provider_query_maps_to_multiple_pages",
+        "impressions_without_clicks",
+        "ranking_opportunity"
+      ],
+      "status": "pending_owner_review",
+      "automatic_actions_completed": [
+        "measurement",
+        "classification",
+        "competitor_observation"
+      ],
+      "automatic_approval": false,
+      "automatic_publication": false,
+      "live_page_change_authorized": false
+    },
+    {
+      "opportunity_id": "provider-opportunity-0019",
       "query": "equestrian franchise opportunity",
       "type": "new_candidate",
       "target_page": "/business/how-to-start-a-horse-retail-business/",
@@ -490,13 +511,13 @@
       ],
       "metrics": {
         "clicks": 0,
-        "impressions": 44,
-        "average_position": 27.5
+        "impressions": 56,
+        "average_position": 27.14
       },
       "active_query_evidence": null,
       "grounded_competitors": [],
       "coverage_match_score": 0.125,
-      "confidence": 0.525,
+      "confidence": 0.537,
       "reasons": [
         "impressions_without_clicks",
         "ranking_opportunity"
@@ -512,7 +533,157 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0059",
+      "opportunity_id": "provider-opportunity-0004",
+      "query": "bill of sale for horse",
+      "type": "cannibalization_review",
+      "target_page": "/questions/horse-bill-of-sale-template/",
+      "provider_pages": [
+        "/questions/horse-bill-of-sale-template/",
+        "/questions/horse-bill-of-sale-free-printable/",
+        "/questions/what-does-a-horse-bill-of-sale-look-like/",
+        "/questions/horse-bill-of-sale-free/",
+        "/questions/horse-bill-of-sale-printable/",
+        "/questions/how-to-write-a-horse-bill-of-sale/"
+      ],
+      "providers": [
+        "gsc"
+      ],
+      "metrics": {
+        "clicks": 0,
+        "impressions": 50,
+        "average_position": 31.4
+      },
+      "active_query_evidence": null,
+      "grounded_competitors": [],
+      "coverage_match_score": 0.4,
+      "confidence": 0.6,
+      "reasons": [
+        "provider_query_maps_to_multiple_pages",
+        "impressions_without_clicks",
+        "ranking_opportunity"
+      ],
+      "status": "pending_owner_review",
+      "automatic_actions_completed": [
+        "measurement",
+        "classification",
+        "competitor_observation"
+      ],
+      "automatic_approval": false,
+      "automatic_publication": false,
+      "live_page_change_authorized": false
+    },
+    {
+      "opportunity_id": "provider-opportunity-0121",
+      "query": "start an equestrian business",
+      "type": "cannibalization_review",
+      "target_page": "/business/how-to-start-an-equine-apparel-business/",
+      "provider_pages": [
+        "/business/how-to-start-an-equine-apparel-business/",
+        "/business/how-to-start-a-horse-retail-business/",
+        "/hubs/equine-business-formation/",
+        "/business/how-do-i-legally-start-a-horse-business/"
+      ],
+      "providers": [
+        "gsc"
+      ],
+      "metrics": {
+        "clicks": 0,
+        "impressions": 49,
+        "average_position": 60.78
+      },
+      "active_query_evidence": null,
+      "grounded_competitors": [],
+      "coverage_match_score": 0.429,
+      "confidence": 0.606,
+      "reasons": [
+        "provider_query_maps_to_multiple_pages",
+        "impressions_without_clicks",
+        "ranking_opportunity"
+      ],
+      "status": "pending_owner_review",
+      "automatic_actions_completed": [
+        "measurement",
+        "classification",
+        "competitor_observation"
+      ],
+      "automatic_approval": false,
+      "automatic_publication": false,
+      "live_page_change_authorized": false
+    },
+    {
+      "opportunity_id": "provider-opportunity-0054",
+      "query": "horse business liability insurance",
+      "type": "cannibalization_review",
+      "target_page": "/compare/llc-vs-insurance-for-horse-business-liability/",
+      "provider_pages": [
+        "/compare/llc-vs-insurance-for-horse-business-liability/",
+        "/liability/do-i-need-insurance-for-my-horse-business/"
+      ],
+      "providers": [
+        "gsc"
+      ],
+      "metrics": {
+        "clicks": 0,
+        "impressions": 45,
+        "average_position": 11.73
+      },
+      "active_query_evidence": null,
+      "grounded_competitors": [],
+      "coverage_match_score": 0.375,
+      "confidence": 0.589,
+      "reasons": [
+        "provider_query_maps_to_multiple_pages",
+        "impressions_without_clicks",
+        "ranking_opportunity"
+      ],
+      "status": "pending_owner_review",
+      "automatic_actions_completed": [
+        "measurement",
+        "classification",
+        "competitor_observation"
+      ],
+      "automatic_approval": false,
+      "automatic_publication": false,
+      "live_page_change_authorized": false
+    },
+    {
+      "opportunity_id": "provider-opportunity-0025",
+      "query": "equine business insurance",
+      "type": "cannibalization_review",
+      "target_page": "/liability/do-i-need-insurance-for-my-horse-business/",
+      "provider_pages": [
+        "/liability/do-i-need-insurance-for-my-horse-business/",
+        "/compare/llc-vs-insurance-for-horse-business-liability/"
+      ],
+      "providers": [
+        "gsc"
+      ],
+      "metrics": {
+        "clicks": 0,
+        "impressions": 42,
+        "average_position": 10.62
+      },
+      "active_query_evidence": null,
+      "grounded_competitors": [],
+      "coverage_match_score": 0.286,
+      "confidence": 0.563,
+      "reasons": [
+        "provider_query_maps_to_multiple_pages",
+        "impressions_without_clicks",
+        "ranking_opportunity"
+      ],
+      "status": "pending_owner_review",
+      "automatic_actions_completed": [
+        "measurement",
+        "classification",
+        "competitor_observation"
+      ],
+      "automatic_approval": false,
+      "automatic_publication": false,
+      "live_page_change_authorized": false
+    },
+    {
+      "opportunity_id": "provider-opportunity-0066",
       "query": "horse not as described",
       "type": "cannibalization_review",
       "target_page": "/faq/what-happens-if-a-horse-is-misrepresented-in-a-sale/",
@@ -548,22 +719,19 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0070",
-      "query": "horse sale contract",
+      "opportunity_id": "provider-opportunity-0085",
+      "query": "horse sales contract",
       "type": "cannibalization_review",
       "target_page": "/hubs/horse-sale-and-purchase/",
       "provider_pages": [
         "/hubs/horse-sale-and-purchase/",
+        "/questions/sales-contract-horse-agreement/",
         "/questions/basic-horse-sale-contract/",
-        "/questions/horse-purchase-contract/",
+        "/questions/horse-sale-agreement/",
         "/questions/horse-sale-contract-template/",
-        "/questions/horse-sale-contract-with-payments/",
-        "/questions/buying-a-horse-contract-advice/",
-        "/questions/contract-for-buying-a-horse-form/",
-        "/questions/horse-bill-of-sale-template/",
-        "/questions/horse-sale-contract-with-buy-back/",
         "/questions/horse-sales-agreement/",
-        "/questions/sample-horse-sale-contract/"
+        "/questions/sample-horse-sale-contract/",
+        "/questions/horse-sale-contract-with-buy-back/"
       ],
       "providers": [
         "gsc"
@@ -571,12 +739,12 @@
       "metrics": {
         "clicks": 0,
         "impressions": 38,
-        "average_position": 38.97
+        "average_position": 67.96
       },
       "active_query_evidence": null,
       "grounded_competitors": [],
-      "coverage_match_score": 0.333,
-      "confidence": 0.571,
+      "coverage_match_score": 0.25,
+      "confidence": 0.55,
       "reasons": [
         "provider_query_maps_to_multiple_pages",
         "impressions_without_clicks",
@@ -593,66 +761,26 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0003",
-      "query": "bill of sale for horse",
-      "type": "cannibalization_review",
-      "target_page": "/questions/horse-bill-of-sale-template/",
-      "provider_pages": [
-        "/questions/horse-bill-of-sale-template/",
-        "/questions/horse-bill-of-sale-free-printable/",
-        "/questions/how-to-write-a-horse-bill-of-sale/"
-      ],
-      "providers": [
-        "gsc"
-      ],
-      "metrics": {
-        "clicks": 0,
-        "impressions": 34,
-        "average_position": 29.07
-      },
-      "active_query_evidence": null,
-      "grounded_competitors": [],
-      "coverage_match_score": 0.4,
-      "confidence": 0.584,
-      "reasons": [
-        "provider_query_maps_to_multiple_pages",
-        "impressions_without_clicks",
-        "ranking_opportunity"
-      ],
-      "status": "pending_owner_review",
-      "automatic_actions_completed": [
-        "measurement",
-        "classification",
-        "competitor_observation"
-      ],
-      "automatic_approval": false,
-      "automatic_publication": false,
-      "live_page_change_authorized": false
-    },
-    {
-      "opportunity_id": "provider-opportunity-0109",
-      "query": "start an equestrian business",
-      "type": "cannibalization_review",
+      "opportunity_id": "provider-opportunity-0098",
+      "query": "how to franchise a riding school",
+      "type": "new_candidate",
       "target_page": "/business/how-to-start-a-horse-retail-business/",
       "provider_pages": [
-        "/business/how-to-start-a-horse-retail-business/",
-        "/business/how-to-start-an-equine-apparel-business/",
-        "/hubs/equine-business-formation/"
+        "/business/how-to-start-a-horse-retail-business/"
       ],
       "providers": [
         "gsc"
       ],
       "metrics": {
         "clicks": 0,
-        "impressions": 33,
-        "average_position": 53.67
+        "impressions": 36,
+        "average_position": 87.11
       },
       "active_query_evidence": null,
       "grounded_competitors": [],
       "coverage_match_score": 0.429,
-      "confidence": 0.59,
+      "confidence": 0.593,
       "reasons": [
-        "provider_query_maps_to_multiple_pages",
         "impressions_without_clicks",
         "ranking_opportunity"
       ],
@@ -667,25 +795,25 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0095",
-      "query": "image copyright ownership",
+      "opportunity_id": "provider-opportunity-0018",
+      "query": "equestrian franchise for barn owners",
       "type": "new_candidate",
-      "target_page": "/compare/use-of-image-rights-vs-copyright-ownership/",
+      "target_page": "/business/how-to-start-a-boarding-barn-legally/",
       "provider_pages": [
-        "/compare/use-of-image-rights-vs-copyright-ownership/"
+        "/business/how-to-start-a-boarding-barn-legally/"
       ],
       "providers": [
         "gsc"
       ],
       "metrics": {
         "clicks": 0,
-        "impressions": 32,
-        "average_position": 29.19
+        "impressions": 30,
+        "average_position": 64.8
       },
       "active_query_evidence": null,
       "grounded_competitors": [],
-      "coverage_match_score": 0.188,
-      "confidence": 0.529,
+      "coverage_match_score": 0.222,
+      "confidence": 0.536,
       "reasons": [
         "impressions_without_clicks",
         "ranking_opportunity"
@@ -701,7 +829,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0054",
+      "opportunity_id": "provider-opportunity-0060",
       "query": "horse law",
       "type": "cannibalization_review",
       "target_page": "/questions/what-is-horse-law/",
@@ -739,44 +867,8 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0048",
-      "query": "horse business liability insurance",
-      "type": "cannibalization_review",
-      "target_page": "/liability/do-i-need-insurance-for-my-horse-business/",
-      "provider_pages": [
-        "/liability/do-i-need-insurance-for-my-horse-business/",
-        "/compare/llc-vs-insurance-for-horse-business-liability/"
-      ],
-      "providers": [
-        "gsc"
-      ],
-      "metrics": {
-        "clicks": 0,
-        "impressions": 25,
-        "average_position": 11.48
-      },
-      "active_query_evidence": null,
-      "grounded_competitors": [],
-      "coverage_match_score": 0.375,
-      "confidence": 0.569,
-      "reasons": [
-        "provider_query_maps_to_multiple_pages",
-        "impressions_without_clicks",
-        "ranking_opportunity"
-      ],
-      "status": "pending_owner_review",
-      "automatic_actions_completed": [
-        "measurement",
-        "classification",
-        "competitor_observation"
-      ],
-      "automatic_approval": false,
-      "automatic_publication": false,
-      "live_page_change_authorized": false
-    },
-    {
-      "opportunity_id": "provider-opportunity-0090",
-      "query": "how to franchise a riding school",
+      "opportunity_id": "provider-opportunity-0017",
+      "query": "equestrian franchise cost",
       "type": "new_candidate",
       "target_page": "/business/how-to-start-a-horse-retail-business/",
       "provider_pages": [
@@ -787,13 +879,13 @@
       ],
       "metrics": {
         "clicks": 0,
-        "impressions": 24,
-        "average_position": 87.42
+        "impressions": 26,
+        "average_position": 46.46
       },
       "active_query_evidence": null,
       "grounded_competitors": [],
-      "coverage_match_score": 0.429,
-      "confidence": 0.581,
+      "coverage_match_score": 0.125,
+      "confidence": 0.507,
       "reasons": [
         "impressions_without_clicks",
         "ranking_opportunity"
@@ -809,84 +901,13 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0056",
-      "query": "horse lease agreement",
+      "opportunity_id": "provider-opportunity-0037",
+      "query": "equine professional liability",
       "type": "cannibalization_review",
-      "target_page": "/hubs/horse-lease-and-trial/",
+      "target_page": "/compare/llc-vs-insurance-for-horse-business-liability/",
       "provider_pages": [
-        "/hubs/horse-lease-and-trial/",
-        "/questions/terms-and-leasr-for-a-horse/"
-      ],
-      "providers": [
-        "gsc"
-      ],
-      "metrics": {
-        "clicks": 0,
-        "impressions": 24,
-        "average_position": 75.64
-      },
-      "active_query_evidence": null,
-      "grounded_competitors": [],
-      "coverage_match_score": 0.333,
-      "confidence": 0.557,
-      "reasons": [
-        "provider_query_maps_to_multiple_pages",
-        "impressions_without_clicks",
-        "ranking_opportunity"
-      ],
-      "status": "pending_owner_review",
-      "automatic_actions_completed": [
-        "measurement",
-        "classification",
-        "competitor_observation"
-      ],
-      "automatic_approval": false,
-      "automatic_publication": false,
-      "live_page_change_authorized": false
-    },
-    {
-      "opportunity_id": "provider-opportunity-0024",
-      "query": "equine business insurance",
-      "type": "cannibalization_review",
-      "target_page": "/liability/do-i-need-insurance-for-my-horse-business/",
-      "provider_pages": [
-        "/liability/do-i-need-insurance-for-my-horse-business/",
-        "/compare/llc-vs-insurance-for-horse-business-liability/"
-      ],
-      "providers": [
-        "gsc"
-      ],
-      "metrics": {
-        "clicks": 0,
-        "impressions": 24,
-        "average_position": 11.88
-      },
-      "active_query_evidence": null,
-      "grounded_competitors": [],
-      "coverage_match_score": 0.286,
-      "confidence": 0.545,
-      "reasons": [
-        "provider_query_maps_to_multiple_pages",
-        "impressions_without_clicks",
-        "ranking_opportunity"
-      ],
-      "status": "pending_owner_review",
-      "automatic_actions_completed": [
-        "measurement",
-        "classification",
-        "competitor_observation"
-      ],
-      "automatic_approval": false,
-      "automatic_publication": false,
-      "live_page_change_authorized": false
-    },
-    {
-      "opportunity_id": "provider-opportunity-0017",
-      "query": "equestrian franchise for barn owners",
-      "type": "new_candidate",
-      "target_page": "/business/how-to-start-a-boarding-barn-legally/",
-      "provider_pages": [
-        "/business/how-to-start-a-boarding-barn-legally/"
+        "/compare/llc-vs-insurance-for-horse-business-liability/",
+        "/liability/do-i-need-insurance-for-my-horse-business/"
       ],
       "providers": [
         "gsc"
@@ -894,13 +915,14 @@
       "metrics": {
         "clicks": 0,
         "impressions": 22,
-        "average_position": 62.82
+        "average_position": 37.08
       },
       "active_query_evidence": null,
       "grounded_competitors": [],
-      "coverage_match_score": 0.222,
-      "confidence": 0.528,
+      "coverage_match_score": 0.286,
+      "confidence": 0.543,
       "reasons": [
+        "provider_query_maps_to_multiple_pages",
         "impressions_without_clicks",
         "ranking_opportunity"
       ],
@@ -915,7 +937,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0073",
+      "opportunity_id": "provider-opportunity-0080",
       "query": "horse sale contract with first right of refusal",
       "type": "cannibalization_review",
       "target_page": "/questions/horse-sale-agreement-first-right-of-refusal/",
@@ -962,7 +984,192 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0077",
+      "opportunity_id": "provider-opportunity-0091",
+      "query": "horse trial contract",
+      "type": "cannibalization_review",
+      "target_page": "/hubs/horse-lease-and-trial/",
+      "provider_pages": [
+        "/hubs/horse-lease-and-trial/",
+        "/compare/horse-lease-vs-horse-trial-agreement/",
+        "/scenario/a-trial-horse-got-hurt-before-purchase-what-should-be-reviewed/",
+        "/questions/equine-purchase-agreement-template/",
+        "/questions/free-contracts-for-selling-a-horse/",
+        "/questions/horse-sale-contract-free/"
+      ],
+      "providers": [
+        "gsc"
+      ],
+      "metrics": {
+        "clicks": 0,
+        "impressions": 20,
+        "average_position": 13.25
+      },
+      "active_query_evidence": null,
+      "grounded_competitors": [],
+      "coverage_match_score": 0.333,
+      "confidence": 0.553,
+      "reasons": [
+        "provider_query_maps_to_multiple_pages",
+        "impressions_without_clicks",
+        "ranking_opportunity"
+      ],
+      "status": "pending_owner_review",
+      "automatic_actions_completed": [
+        "measurement",
+        "classification",
+        "competitor_observation"
+      ],
+      "automatic_approval": false,
+      "automatic_publication": false,
+      "live_page_change_authorized": false
+    },
+    {
+      "opportunity_id": "provider-opportunity-0057",
+      "query": "horse franchise opportunities",
+      "type": "new_candidate",
+      "target_page": "/business/how-to-start-a-horse-retail-business/",
+      "provider_pages": [
+        "/business/how-to-start-a-horse-retail-business/"
+      ],
+      "providers": [
+        "gsc"
+      ],
+      "metrics": {
+        "clicks": 0,
+        "impressions": 20,
+        "average_position": 59.8
+      },
+      "active_query_evidence": null,
+      "grounded_competitors": [],
+      "coverage_match_score": 0.167,
+      "confidence": 0.512,
+      "reasons": [
+        "impressions_without_clicks",
+        "ranking_opportunity"
+      ],
+      "status": "pending_owner_review",
+      "automatic_actions_completed": [
+        "measurement",
+        "classification",
+        "competitor_observation"
+      ],
+      "automatic_approval": false,
+      "automatic_publication": false,
+      "live_page_change_authorized": false
+    },
+    {
+      "opportunity_id": "provider-opportunity-0089",
+      "query": "horse trial agreement",
+      "type": "cannibalization_review",
+      "target_page": "/hubs/horse-lease-and-trial/",
+      "provider_pages": [
+        "/hubs/horse-lease-and-trial/",
+        "/scenario/a-trial-horse-got-hurt-before-purchase-what-should-be-reviewed/",
+        "/compare/horse-lease-vs-horse-trial-agreement/",
+        "/questions/buying-a-horse-contract-clauses/",
+        "/questions/do-you-have-horse-purcase-agreement/",
+        "/questions/free-contracts-for-selling-a-horse/",
+        "/questions/horse-purchase-agreement-payment-plan/",
+        "/questions/horse-purchase-agreement-template/",
+        "/questions/horse-purchase-contract/",
+        "/questions/horse-sales-agreement-with-payment-plan/"
+      ],
+      "providers": [
+        "gsc"
+      ],
+      "metrics": {
+        "clicks": 0,
+        "impressions": 19,
+        "average_position": 28.42
+      },
+      "active_query_evidence": null,
+      "grounded_competitors": [],
+      "coverage_match_score": 0.5,
+      "confidence": 0.594,
+      "reasons": [
+        "provider_query_maps_to_multiple_pages",
+        "ranking_opportunity"
+      ],
+      "status": "pending_owner_review",
+      "automatic_actions_completed": [
+        "measurement",
+        "classification",
+        "competitor_observation"
+      ],
+      "automatic_approval": false,
+      "automatic_publication": false,
+      "live_page_change_authorized": false
+    },
+    {
+      "opportunity_id": "provider-opportunity-0035",
+      "query": "equine liability waiver",
+      "type": "cannibalization_review",
+      "target_page": "/hubs/liability-waivers-insurance/",
+      "provider_pages": [
+        "/hubs/liability-waivers-insurance/",
+        "/liability/what-does-equine-liability-law-actually-protect-me-from/"
+      ],
+      "providers": [
+        "gsc"
+      ],
+      "metrics": {
+        "clicks": 0,
+        "impressions": 18,
+        "average_position": 55.35
+      },
+      "active_query_evidence": null,
+      "grounded_competitors": [],
+      "coverage_match_score": 0.286,
+      "confidence": 0.539,
+      "reasons": [
+        "provider_query_maps_to_multiple_pages",
+        "ranking_opportunity"
+      ],
+      "status": "pending_owner_review",
+      "automatic_actions_completed": [
+        "measurement",
+        "classification",
+        "competitor_observation"
+      ],
+      "automatic_approval": false,
+      "automatic_publication": false,
+      "live_page_change_authorized": false
+    },
+    {
+      "opportunity_id": "provider-opportunity-0047",
+      "query": "horse barn franchise opportunity",
+      "type": "new_candidate",
+      "target_page": "/business/how-to-start-a-boarding-barn-legally/",
+      "provider_pages": [
+        "/business/how-to-start-a-boarding-barn-legally/"
+      ],
+      "providers": [
+        "gsc"
+      ],
+      "metrics": {
+        "clicks": 0,
+        "impressions": 18,
+        "average_position": 55.44
+      },
+      "active_query_evidence": null,
+      "grounded_competitors": [],
+      "coverage_match_score": 0.222,
+      "confidence": 0.524,
+      "reasons": [
+        "ranking_opportunity"
+      ],
+      "status": "pending_owner_review",
+      "automatic_actions_completed": [
+        "measurement",
+        "classification",
+        "competitor_observation"
+      ],
+      "automatic_approval": false,
+      "automatic_publication": false,
+      "live_page_change_authorized": false
+    },
+    {
+      "opportunity_id": "provider-opportunity-0084",
       "query": "horse sales agreement",
       "type": "cannibalization_review",
       "target_page": "/hubs/horse-sale-and-purchase/",
@@ -981,13 +1188,13 @@
       ],
       "metrics": {
         "clicks": 0,
-        "impressions": 19,
-        "average_position": 78.08
+        "impressions": 17,
+        "average_position": 78.15
       },
       "active_query_evidence": null,
       "grounded_competitors": [],
       "coverage_match_score": 0.333,
-      "confidence": 0.552,
+      "confidence": 0.55,
       "reasons": [
         "provider_query_maps_to_multiple_pages",
         "ranking_opportunity"
@@ -1003,50 +1210,13 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0016",
-      "query": "equestrian franchise cost",
-      "type": "new_candidate",
-      "target_page": "/business/how-to-start-a-horse-retail-business/",
-      "provider_pages": [
-        "/business/how-to-start-a-horse-retail-business/"
-      ],
-      "providers": [
-        "gsc"
-      ],
-      "metrics": {
-        "clicks": 0,
-        "impressions": 18,
-        "average_position": 47
-      },
-      "active_query_evidence": null,
-      "grounded_competitors": [],
-      "coverage_match_score": 0.125,
-      "confidence": 0.499,
-      "reasons": [
-        "ranking_opportunity"
-      ],
-      "status": "pending_owner_review",
-      "automatic_actions_completed": [
-        "measurement",
-        "classification",
-        "competitor_observation"
-      ],
-      "automatic_approval": false,
-      "automatic_publication": false,
-      "live_page_change_authorized": false
-    },
-    {
-      "opportunity_id": "provider-opportunity-0038",
-      "query": "equine sale agreements",
+      "opportunity_id": "provider-opportunity-0072",
+      "query": "horse purchase dispute",
       "type": "cannibalization_review",
-      "target_page": "/hubs/horse-sale-and-purchase/",
+      "target_page": "/faq/what-happens-if-a-horse-sale-goes-wrong/",
       "provider_pages": [
-        "/hubs/horse-sale-and-purchase/",
-        "/reference/what-should-be-included-in-a-horse-sale-contract/",
-        "/questions/basic-horse-sale-contract/",
-        "/questions/horse-sale-agreement/",
-        "/questions/horse-sales-agreement-with-payment-plan/",
-        "/questions/sample-horse-sale-contract/"
+        "/faq/what-happens-if-a-horse-sale-goes-wrong/",
+        "/faq/what-happens-if-a-horse-is-misrepresented-in-a-sale/"
       ],
       "providers": [
         "gsc"
@@ -1054,12 +1224,12 @@
       "metrics": {
         "clicks": 0,
         "impressions": 17,
-        "average_position": 74.45
+        "average_position": 25.03
       },
       "active_query_evidence": null,
       "grounded_competitors": [],
-      "coverage_match_score": 0.143,
-      "confidence": 0.503,
+      "coverage_match_score": 0.286,
+      "confidence": 0.538,
       "reasons": [
         "provider_query_maps_to_multiple_pages",
         "ranking_opportunity"
@@ -1075,12 +1245,15 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0051",
-      "query": "horse franchise opportunities",
-      "type": "new_candidate",
-      "target_page": "/business/how-to-start-a-horse-retail-business/",
+      "opportunity_id": "provider-opportunity-0003",
+      "query": "bill of sale for a horse",
+      "type": "cannibalization_review",
+      "target_page": "/questions/horse-bill-of-sale-printable/",
       "provider_pages": [
-        "/business/how-to-start-a-horse-retail-business/"
+        "/questions/horse-bill-of-sale-printable/",
+        "/questions/horse-bill-of-sale-template/",
+        "/questions/how-to-write-a-horse-bill-of-sale/",
+        "/questions/horse-bill-of-sale-free-printable/"
       ],
       "providers": [
         "gsc"
@@ -1088,12 +1261,81 @@
       "metrics": {
         "clicks": 0,
         "impressions": 16,
-        "average_position": 60.13
+        "average_position": 59.79
       },
       "active_query_evidence": null,
       "grounded_competitors": [],
-      "coverage_match_score": 0.167,
-      "confidence": 0.508,
+      "coverage_match_score": 0.5,
+      "confidence": 0.591,
+      "reasons": [
+        "provider_query_maps_to_multiple_pages",
+        "ranking_opportunity"
+      ],
+      "status": "pending_owner_review",
+      "automatic_actions_completed": [
+        "measurement",
+        "classification",
+        "competitor_observation"
+      ],
+      "automatic_approval": false,
+      "automatic_publication": false,
+      "live_page_change_authorized": false
+    },
+    {
+      "opportunity_id": "provider-opportunity-0062",
+      "query": "horse lease agreement",
+      "type": "cannibalization_review",
+      "target_page": "/hubs/horse-lease-and-trial/",
+      "provider_pages": [
+        "/hubs/horse-lease-and-trial/",
+        "/questions/terms-and-leasr-for-a-horse/"
+      ],
+      "providers": [
+        "gsc"
+      ],
+      "metrics": {
+        "clicks": 0,
+        "impressions": 16,
+        "average_position": 73.53
+      },
+      "active_query_evidence": null,
+      "grounded_competitors": [],
+      "coverage_match_score": 0.333,
+      "confidence": 0.549,
+      "reasons": [
+        "provider_query_maps_to_multiple_pages",
+        "ranking_opportunity"
+      ],
+      "status": "pending_owner_review",
+      "automatic_actions_completed": [
+        "measurement",
+        "classification",
+        "competitor_observation"
+      ],
+      "automatic_approval": false,
+      "automatic_publication": false,
+      "live_page_change_authorized": false
+    },
+    {
+      "opportunity_id": "provider-opportunity-0104",
+      "query": "image copyright ownership",
+      "type": "new_candidate",
+      "target_page": "/compare/use-of-image-rights-vs-copyright-ownership/",
+      "provider_pages": [
+        "/compare/use-of-image-rights-vs-copyright-ownership/"
+      ],
+      "providers": [
+        "gsc"
+      ],
+      "metrics": {
+        "clicks": 0,
+        "impressions": 16,
+        "average_position": 29.19
+      },
+      "active_query_evidence": null,
+      "grounded_competitors": [],
+      "coverage_match_score": 0.188,
+      "confidence": 0.513,
       "reasons": [
         "ranking_opportunity"
       ],
@@ -1108,7 +1350,40 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0069",
+      "opportunity_id": "provider-opportunity-0043",
+      "query": "equine sponsorships",
+      "type": "new_candidate",
+      "target_page": "/ip/how-do-i-get-a-sponsorship-for-horse-riding/",
+      "provider_pages": [
+        "/ip/how-do-i-get-a-sponsorship-for-horse-riding/"
+      ],
+      "providers": [
+        "gsc"
+      ],
+      "metrics": {
+        "clicks": 0,
+        "impressions": 16,
+        "average_position": 42.63
+      },
+      "active_query_evidence": null,
+      "grounded_competitors": [],
+      "coverage_match_score": 0.143,
+      "confidence": 0.502,
+      "reasons": [
+        "ranking_opportunity"
+      ],
+      "status": "pending_owner_review",
+      "automatic_actions_completed": [
+        "measurement",
+        "classification",
+        "competitor_observation"
+      ],
+      "automatic_approval": false,
+      "automatic_publication": false,
+      "live_page_change_authorized": false
+    },
+    {
+      "opportunity_id": "provider-opportunity-0076",
       "query": "horse sale agreement contract",
       "type": "cannibalization_review",
       "target_page": "/questions/sales-contract-horse-agreement/",
@@ -1149,12 +1424,15 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0033",
-      "query": "equine liability waiver",
-      "type": "new_candidate",
-      "target_page": "/hubs/liability-waivers-insurance/",
+      "opportunity_id": "provider-opportunity-0039",
+      "query": "equine purchase",
+      "type": "cannibalization_review",
+      "target_page": "/hubs/horse-sale-and-purchase/",
       "provider_pages": [
-        "/hubs/liability-waivers-insurance/"
+        "/hubs/horse-sale-and-purchase/",
+        "/questions/horse-purchase-contract/",
+        "/questions/buying-a-horse-contract-advice/",
+        "/questions/horse-purchase-agreement/"
       ],
       "providers": [
         "gsc"
@@ -1162,52 +1440,12 @@
       "metrics": {
         "clicks": 0,
         "impressions": 14,
-        "average_position": 51.43
+        "average_position": 71.46
       },
       "active_query_evidence": null,
       "grounded_competitors": [],
-      "coverage_match_score": 0.286,
-      "confidence": 0.535,
-      "reasons": [
-        "ranking_opportunity"
-      ],
-      "status": "pending_owner_review",
-      "automatic_actions_completed": [
-        "measurement",
-        "classification",
-        "competitor_observation"
-      ],
-      "automatic_approval": false,
-      "automatic_publication": false,
-      "live_page_change_authorized": false
-    },
-    {
-      "opportunity_id": "provider-opportunity-0082",
-      "query": "horse trial agreement",
-      "type": "cannibalization_review",
-      "target_page": "/hubs/horse-lease-and-trial/",
-      "provider_pages": [
-        "/hubs/horse-lease-and-trial/",
-        "/compare/horse-lease-vs-horse-trial-agreement/",
-        "/questions/buying-a-horse-contract-clauses/",
-        "/questions/do-you-have-horse-purcase-agreement/",
-        "/questions/horse-purchase-agreement-payment-plan/",
-        "/questions/horse-purchase-agreement-template/",
-        "/questions/horse-purchase-contract/",
-        "/questions/horse-sales-agreement-with-payment-plan/"
-      ],
-      "providers": [
-        "gsc"
-      ],
-      "metrics": {
-        "clicks": 0,
-        "impressions": 13,
-        "average_position": 33.75
-      },
-      "active_query_evidence": null,
-      "grounded_competitors": [],
-      "coverage_match_score": 0.5,
-      "confidence": 0.588,
+      "coverage_match_score": 0.154,
+      "confidence": 0.502,
       "reasons": [
         "provider_query_maps_to_multiple_pages",
         "ranking_opportunity"
@@ -1223,13 +1461,17 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0065",
-      "query": "horse purchase dispute",
+      "opportunity_id": "provider-opportunity-0041",
+      "query": "equine sale agreements",
       "type": "cannibalization_review",
-      "target_page": "/faq/what-happens-if-a-horse-sale-goes-wrong/",
+      "target_page": "/hubs/horse-sale-and-purchase/",
       "provider_pages": [
-        "/faq/what-happens-if-a-horse-sale-goes-wrong/",
-        "/faq/what-happens-if-a-horse-is-misrepresented-in-a-sale/"
+        "/hubs/horse-sale-and-purchase/",
+        "/questions/basic-horse-sale-contract/",
+        "/questions/horse-sale-agreement/",
+        "/questions/horse-sales-agreement-with-payment-plan/",
+        "/questions/sample-horse-sale-contract/",
+        "/reference/what-should-be-included-in-a-horse-sale-contract/"
       ],
       "providers": [
         "gsc"
@@ -1237,12 +1479,12 @@
       "metrics": {
         "clicks": 0,
         "impressions": 13,
-        "average_position": 28.11
+        "average_position": 73.45
       },
       "active_query_evidence": null,
       "grounded_competitors": [],
-      "coverage_match_score": 0.286,
-      "confidence": 0.534,
+      "coverage_match_score": 0.143,
+      "confidence": 0.499,
       "reasons": [
         "provider_query_maps_to_multiple_pages",
         "ranking_opportunity"
@@ -1258,12 +1500,11 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0035",
-      "query": "equine professional liability",
-      "type": "cannibalization_review",
-      "target_page": "/compare/llc-vs-insurance-for-horse-business-liability/",
+      "opportunity_id": "provider-opportunity-0012",
+      "query": "do i need insurance for my horse",
+      "type": "differentiate_existing",
+      "target_page": "/liability/do-i-need-insurance-for-my-horse-business/",
       "provider_pages": [
-        "/compare/llc-vs-insurance-for-horse-business-liability/",
         "/liability/do-i-need-insurance-for-my-horse-business/"
       ],
       "providers": [
@@ -1272,14 +1513,15 @@
       "metrics": {
         "clicks": 0,
         "impressions": 12,
-        "average_position": 32.77
+        "average_position": 45.33
       },
       "active_query_evidence": null,
       "grounded_competitors": [],
-      "coverage_match_score": 0.286,
-      "confidence": 0.533,
+      "coverage_match_score": 0.875,
+      "confidence": 0.681,
       "reasons": [
-        "provider_query_maps_to_multiple_pages",
+        "query_matches_existing_coverage",
+        "target_is_in_live_similarity_cluster",
         "ranking_opportunity"
       ],
       "status": "pending_owner_review",
@@ -1293,7 +1535,41 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0028",
+      "opportunity_id": "provider-opportunity-0042",
+      "query": "equine small business insurance",
+      "type": "cannibalization_review",
+      "target_page": "/liability/do-i-need-insurance-for-my-horse-business/",
+      "provider_pages": [
+        "/liability/do-i-need-insurance-for-my-horse-business/",
+        "/compare/llc-vs-insurance-for-horse-business-liability/"
+      ],
+      "providers": [
+        "gsc"
+      ],
+      "metrics": {
+        "clicks": 0,
+        "impressions": 12,
+        "average_position": 8.47
+      },
+      "active_query_evidence": null,
+      "grounded_competitors": [],
+      "coverage_match_score": 0.286,
+      "confidence": 0.533,
+      "reasons": [
+        "provider_query_maps_to_multiple_pages"
+      ],
+      "status": "pending_owner_review",
+      "automatic_actions_completed": [
+        "measurement",
+        "classification",
+        "competitor_observation"
+      ],
+      "automatic_approval": false,
+      "automatic_publication": false,
+      "live_page_change_authorized": false
+    },
+    {
+      "opportunity_id": "provider-opportunity-0030",
       "query": "equine lease agreement law firm wellington",
       "type": "cannibalization_review",
       "target_page": "/compare/",
@@ -1328,7 +1604,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0107",
+      "opportunity_id": "provider-opportunity-0119",
       "query": "spark equestrian franchise",
       "type": "new_candidate",
       "target_page": "/business/how-to-start-a-horse-retail-business/",
@@ -1340,13 +1616,13 @@
       ],
       "metrics": {
         "clicks": 0,
-        "impressions": 11,
-        "average_position": 38.36
+        "impressions": 12,
+        "average_position": 37.83
       },
       "active_query_evidence": null,
       "grounded_competitors": [],
       "coverage_match_score": 0.125,
-      "confidence": 0.492,
+      "confidence": 0.493,
       "reasons": [
         "ranking_opportunity"
       ],
@@ -1361,14 +1637,13 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0002",
-      "query": "bill of sale for a horse",
+      "opportunity_id": "provider-opportunity-0075",
+      "query": "horse sale agreement",
       "type": "cannibalization_review",
-      "target_page": "/questions/horse-bill-of-sale-template/",
+      "target_page": "/hubs/horse-sale-and-purchase/",
       "provider_pages": [
-        "/questions/horse-bill-of-sale-template/",
-        "/questions/how-to-write-a-horse-bill-of-sale/",
-        "/questions/horse-bill-of-sale-free-printable/"
+        "/hubs/horse-sale-and-purchase/",
+        "/questions/horse-sale-contract-free/"
       ],
       "providers": [
         "gsc"
@@ -1376,42 +1651,7 @@
       "metrics": {
         "clicks": 0,
         "impressions": 10,
-        "average_position": 62.2
-      },
-      "active_query_evidence": null,
-      "grounded_competitors": [],
-      "coverage_match_score": 0.5,
-      "confidence": 0.585,
-      "reasons": [
-        "provider_query_maps_to_multiple_pages",
-        "ranking_opportunity"
-      ],
-      "status": "pending_owner_review",
-      "automatic_actions_completed": [
-        "measurement",
-        "classification",
-        "competitor_observation"
-      ],
-      "automatic_approval": false,
-      "automatic_publication": false,
-      "live_page_change_authorized": false
-    },
-    {
-      "opportunity_id": "provider-opportunity-0083",
-      "query": "horse trial contract",
-      "type": "cannibalization_review",
-      "target_page": "/hubs/horse-lease-and-trial/",
-      "provider_pages": [
-        "/hubs/horse-lease-and-trial/",
-        "/scenario/a-trial-horse-got-hurt-before-purchase-what-should-be-reviewed/"
-      ],
-      "providers": [
-        "gsc"
-      ],
-      "metrics": {
-        "clicks": 0,
-        "impressions": 10,
-        "average_position": 19.22
+        "average_position": 58.8
       },
       "active_query_evidence": null,
       "grounded_competitors": [],
@@ -1432,107 +1672,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0066",
-      "query": "horse riding liability insurance",
-      "type": "new_candidate",
-      "target_page": "/hubs/liability-waivers-insurance/",
-      "provider_pages": [
-        "/hubs/liability-waivers-insurance/"
-      ],
-      "providers": [
-        "gsc"
-      ],
-      "metrics": {
-        "clicks": 0,
-        "impressions": 10,
-        "average_position": 6.8
-      },
-      "active_query_evidence": null,
-      "grounded_competitors": [],
-      "coverage_match_score": 0.286,
-      "confidence": 0.531,
-      "reasons": [],
-      "status": "pending_owner_review",
-      "automatic_actions_completed": [
-        "measurement",
-        "classification",
-        "competitor_observation"
-      ],
-      "automatic_approval": false,
-      "automatic_publication": false,
-      "live_page_change_authorized": false
-    },
-    {
-      "opportunity_id": "provider-opportunity-0043",
-      "query": "horse barn franchise opportunity",
-      "type": "new_candidate",
-      "target_page": "/business/how-to-start-a-boarding-barn-legally/",
-      "provider_pages": [
-        "/business/how-to-start-a-boarding-barn-legally/"
-      ],
-      "providers": [
-        "gsc"
-      ],
-      "metrics": {
-        "clicks": 0,
-        "impressions": 10,
-        "average_position": 60.6
-      },
-      "active_query_evidence": null,
-      "grounded_competitors": [],
-      "coverage_match_score": 0.222,
-      "confidence": 0.516,
-      "reasons": [
-        "ranking_opportunity"
-      ],
-      "status": "pending_owner_review",
-      "automatic_actions_completed": [
-        "measurement",
-        "classification",
-        "competitor_observation"
-      ],
-      "automatic_approval": false,
-      "automatic_publication": false,
-      "live_page_change_authorized": false
-    },
-    {
-      "opportunity_id": "provider-opportunity-0036",
-      "query": "equine purchase",
-      "type": "cannibalization_review",
-      "target_page": "/hubs/horse-sale-and-purchase/",
-      "provider_pages": [
-        "/hubs/horse-sale-and-purchase/",
-        "/questions/horse-purchase-contract/",
-        "/questions/buying-a-horse-contract-advice/"
-      ],
-      "providers": [
-        "gsc"
-      ],
-      "metrics": {
-        "clicks": 0,
-        "impressions": 10,
-        "average_position": 69.25
-      },
-      "active_query_evidence": null,
-      "grounded_competitors": [],
-      "coverage_match_score": 0.154,
-      "confidence": 0.498,
-      "reasons": [
-        "provider_query_maps_to_multiple_pages",
-        "ranking_opportunity"
-      ],
-      "status": "pending_owner_review",
-      "automatic_actions_completed": [
-        "measurement",
-        "classification",
-        "competitor_observation"
-      ],
-      "automatic_approval": false,
-      "automatic_publication": false,
-      "live_page_change_authorized": false
-    },
-    {
-      "opportunity_id": "provider-opportunity-0019",
+      "opportunity_id": "provider-opportunity-0020",
       "query": "equestrian law",
       "type": "cannibalization_review",
       "target_page": "/questions/what-is-horse-law/",
@@ -1567,28 +1707,26 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0093",
-      "query": "how to vet a boarding barn",
-      "type": "differentiate_existing",
-      "target_page": "/business/how-to-start-a-boarding-barn-legally/",
+      "opportunity_id": "provider-opportunity-0022",
+      "query": "equestrian sponsorships",
+      "type": "new_candidate",
+      "target_page": "/ip/how-do-i-get-a-sponsorship-for-horse-riding/",
       "provider_pages": [
-        "/hubs/boarding-training-and-barn-operations/"
+        "/ip/how-do-i-get-a-sponsorship-for-horse-riding/"
       ],
       "providers": [
         "gsc"
       ],
       "metrics": {
         "clicks": 0,
-        "impressions": 8,
-        "average_position": 55
+        "impressions": 10,
+        "average_position": 71.4
       },
       "active_query_evidence": null,
       "grounded_competitors": [],
-      "coverage_match_score": 0.714,
-      "confidence": 0.637,
+      "coverage_match_score": 0.125,
+      "confidence": 0.491,
       "reasons": [
-        "query_matches_existing_coverage",
-        "target_is_in_live_similarity_cluster",
         "ranking_opportunity"
       ],
       "status": "pending_owner_review",
@@ -1602,7 +1740,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0087",
+      "opportunity_id": "provider-opportunity-0095",
       "query": "how do i create a legal contract for horse sale or purchase",
       "type": "cannibalization_review",
       "target_page": "/hubs/horse-sale-and-purchase/",
@@ -1637,7 +1775,42 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0053",
+      "opportunity_id": "provider-opportunity-0052",
+      "query": "horse bill of sale template",
+      "type": "cannibalization_review",
+      "target_page": "/questions/horse-bill-of-sale-template/",
+      "provider_pages": [
+        "/questions/horse-bill-of-sale-template/",
+        "/questions/horse-bill-of-sale-printable/"
+      ],
+      "providers": [
+        "gsc"
+      ],
+      "metrics": {
+        "clicks": 0,
+        "impressions": 8,
+        "average_position": 20.78
+      },
+      "active_query_evidence": null,
+      "grounded_competitors": [],
+      "coverage_match_score": 0.4,
+      "confidence": 0.558,
+      "reasons": [
+        "provider_query_maps_to_multiple_pages",
+        "ranking_opportunity"
+      ],
+      "status": "pending_owner_review",
+      "automatic_actions_completed": [
+        "measurement",
+        "classification",
+        "competitor_observation"
+      ],
+      "automatic_approval": false,
+      "automatic_publication": false,
+      "live_page_change_authorized": false
+    },
+    {
+      "opportunity_id": "provider-opportunity-0059",
       "query": "horse insurance for leasing",
       "type": "new_candidate",
       "target_page": "/faq/",
@@ -1668,7 +1841,140 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0037",
+      "opportunity_id": "provider-opportunity-0065",
+      "query": "horse liability waiver",
+      "type": "new_candidate",
+      "target_page": "/hubs/liability-waivers-insurance/",
+      "provider_pages": [
+        "/hubs/liability-waivers-insurance/"
+      ],
+      "providers": [
+        "gsc"
+      ],
+      "metrics": {
+        "clicks": 0,
+        "impressions": 8,
+        "average_position": 42
+      },
+      "active_query_evidence": null,
+      "grounded_competitors": [],
+      "coverage_match_score": 0.3,
+      "confidence": 0.533,
+      "reasons": [
+        "ranking_opportunity"
+      ],
+      "status": "pending_owner_review",
+      "automatic_actions_completed": [
+        "measurement",
+        "classification",
+        "competitor_observation"
+      ],
+      "automatic_approval": false,
+      "automatic_publication": false,
+      "live_page_change_authorized": false
+    },
+    {
+      "opportunity_id": "provider-opportunity-0073",
+      "query": "horse riding liability insurance",
+      "type": "new_candidate",
+      "target_page": "/hubs/liability-waivers-insurance/",
+      "provider_pages": [
+        "/hubs/liability-waivers-insurance/"
+      ],
+      "providers": [
+        "gsc"
+      ],
+      "metrics": {
+        "clicks": 0,
+        "impressions": 8,
+        "average_position": 5.25
+      },
+      "active_query_evidence": null,
+      "grounded_competitors": [],
+      "coverage_match_score": 0.286,
+      "confidence": 0.529,
+      "reasons": [],
+      "status": "pending_owner_review",
+      "automatic_actions_completed": [
+        "measurement",
+        "classification",
+        "competitor_observation"
+      ],
+      "automatic_approval": false,
+      "automatic_publication": false,
+      "live_page_change_authorized": false
+    },
+    {
+      "opportunity_id": "provider-opportunity-0026",
+      "query": "equine inherent risk law",
+      "type": "new_candidate",
+      "target_page": "/",
+      "provider_pages": [
+        "/"
+      ],
+      "providers": [
+        "gsc"
+      ],
+      "metrics": {
+        "clicks": 0,
+        "impressions": 8,
+        "average_position": 20.5
+      },
+      "active_query_evidence": null,
+      "grounded_competitors": [],
+      "coverage_match_score": 0.222,
+      "confidence": 0.514,
+      "reasons": [
+        "ranking_opportunity"
+      ],
+      "status": "pending_owner_review",
+      "automatic_actions_completed": [
+        "measurement",
+        "classification",
+        "competitor_observation"
+      ],
+      "automatic_approval": false,
+      "automatic_publication": false,
+      "live_page_change_authorized": false
+    },
+    {
+      "opportunity_id": "provider-opportunity-0028",
+      "query": "equine law advice",
+      "type": "cannibalization_review",
+      "target_page": "/articles/",
+      "provider_pages": [
+        "/articles/",
+        "/",
+        "/insights/"
+      ],
+      "providers": [
+        "gsc"
+      ],
+      "metrics": {
+        "clicks": 0,
+        "impressions": 8,
+        "average_position": 87.06
+      },
+      "active_query_evidence": null,
+      "grounded_competitors": [],
+      "coverage_match_score": 0.222,
+      "confidence": 0.514,
+      "reasons": [
+        "provider_query_maps_to_multiple_pages",
+        "ranking_opportunity"
+      ],
+      "status": "pending_owner_review",
+      "automatic_actions_completed": [
+        "measurement",
+        "classification",
+        "competitor_observation"
+      ],
+      "automatic_approval": false,
+      "automatic_publication": false,
+      "live_page_change_authorized": false
+    },
+    {
+      "opportunity_id": "provider-opportunity-0040",
       "query": "equine purchase process",
       "type": "cannibalization_review",
       "target_page": "/questions/buying-a-horse-contract-advice/",
@@ -1703,7 +2009,41 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0084",
+      "opportunity_id": "provider-opportunity-0045",
+      "query": "hipaa therapy horses",
+      "type": "new_candidate",
+      "target_page": "/hubs/therapeutic-riding-and-hipaa/",
+      "provider_pages": [
+        "/hubs/therapeutic-riding-and-hipaa/"
+      ],
+      "providers": [
+        "gsc",
+        "bing"
+      ],
+      "metrics": {
+        "clicks": 0,
+        "impressions": 8,
+        "average_position": 22
+      },
+      "active_query_evidence": null,
+      "grounded_competitors": [],
+      "coverage_match_score": 0.154,
+      "confidence": 0.496,
+      "reasons": [
+        "ranking_opportunity"
+      ],
+      "status": "pending_owner_review",
+      "automatic_actions_completed": [
+        "measurement",
+        "classification",
+        "competitor_observation"
+      ],
+      "automatic_approval": false,
+      "automatic_publication": false,
+      "live_page_change_authorized": false
+    },
+    {
+      "opportunity_id": "provider-opportunity-0092",
       "query": "horseback riding franchise",
       "type": "new_candidate",
       "target_page": "/business/how-to-start-a-horse-retail-business/",
@@ -1736,7 +2076,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0012",
+      "opportunity_id": "provider-opportunity-0013",
       "query": "equestrian academy franchise",
       "type": "new_candidate",
       "target_page": "/business/how-to-start-a-horse-retail-business/",
@@ -1769,7 +2109,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0050",
+      "opportunity_id": "provider-opportunity-0056",
       "query": "horse equine bill of sale",
       "type": "cannibalization_review",
       "target_page": "/questions/horse-bill-of-sale-template/",
@@ -1805,12 +2145,12 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0047",
-      "query": "horse bill of sale template",
-      "type": "new_candidate",
-      "target_page": "/questions/horse-bill-of-sale-template/",
+      "opportunity_id": "provider-opportunity-0102",
+      "query": "how to vet a boarding barn",
+      "type": "differentiate_existing",
+      "target_page": "/business/how-to-start-a-boarding-barn-legally/",
       "provider_pages": [
-        "/questions/horse-bill-of-sale-template/"
+        "/hubs/boarding-training-and-barn-operations/"
       ],
       "providers": [
         "gsc"
@@ -1818,13 +2158,15 @@
       "metrics": {
         "clicks": 0,
         "impressions": 6,
-        "average_position": 16.33
+        "average_position": 54.67
       },
       "active_query_evidence": null,
       "grounded_competitors": [],
-      "coverage_match_score": 0.4,
-      "confidence": 0.556,
+      "coverage_match_score": 0.714,
+      "confidence": 0.635,
       "reasons": [
+        "query_matches_existing_coverage",
+        "target_is_in_live_similarity_cluster",
         "ranking_opportunity"
       ],
       "status": "pending_owner_review",
@@ -1838,7 +2180,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0005",
+      "opportunity_id": "provider-opportunity-0006",
       "query": "bill of sale horses",
       "type": "cannibalization_review",
       "target_page": "/questions/horse-bill-of-sale-free-printable/",
@@ -1874,7 +2216,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0067",
+      "opportunity_id": "provider-opportunity-0074",
       "query": "horse riding liability waiver",
       "type": "new_candidate",
       "target_page": "/hubs/liability-waivers-insurance/",
@@ -1905,7 +2247,75 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0062",
+      "opportunity_id": "provider-opportunity-0011",
+      "query": "commercial equine liability insurance",
+      "type": "new_candidate",
+      "target_page": "/compare/llc-vs-insurance-for-horse-business-liability/",
+      "provider_pages": [
+        "/compare/llc-vs-insurance-for-horse-business-liability/"
+      ],
+      "providers": [
+        "gsc"
+      ],
+      "metrics": {
+        "clicks": 0,
+        "impressions": 6,
+        "average_position": 19.33
+      },
+      "active_query_evidence": null,
+      "grounded_competitors": [],
+      "coverage_match_score": 0.286,
+      "confidence": 0.527,
+      "reasons": [
+        "ranking_opportunity"
+      ],
+      "status": "pending_owner_review",
+      "automatic_actions_completed": [
+        "measurement",
+        "classification",
+        "competitor_observation"
+      ],
+      "automatic_approval": false,
+      "automatic_publication": false,
+      "live_page_change_authorized": false
+    },
+    {
+      "opportunity_id": "provider-opportunity-0015",
+      "query": "equestrian business insurance",
+      "type": "cannibalization_review",
+      "target_page": "/liability/do-i-need-insurance-for-my-horse-business/",
+      "provider_pages": [
+        "/liability/do-i-need-insurance-for-my-horse-business/",
+        "/compare/llc-vs-insurance-for-horse-business-liability/"
+      ],
+      "providers": [
+        "gsc"
+      ],
+      "metrics": {
+        "clicks": 0,
+        "impressions": 6,
+        "average_position": 38.83
+      },
+      "active_query_evidence": null,
+      "grounded_competitors": [],
+      "coverage_match_score": 0.25,
+      "confidence": 0.518,
+      "reasons": [
+        "provider_query_maps_to_multiple_pages",
+        "ranking_opportunity"
+      ],
+      "status": "pending_owner_review",
+      "automatic_actions_completed": [
+        "measurement",
+        "classification",
+        "competitor_observation"
+      ],
+      "automatic_approval": false,
+      "automatic_publication": false,
+      "live_page_change_authorized": false
+    },
+    {
+      "opportunity_id": "provider-opportunity-0069",
       "query": "horse property lawsuit",
       "type": "cannibalization_review",
       "target_page": "/insights/",
@@ -1940,72 +2350,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0042",
-      "query": "hipaa therapy horses",
-      "type": "new_candidate",
-      "target_page": "/hubs/therapeutic-riding-and-hipaa/",
-      "provider_pages": [
-        "/hubs/therapeutic-riding-and-hipaa/"
-      ],
-      "providers": [
-        "gsc",
-        "bing"
-      ],
-      "metrics": {
-        "clicks": 0,
-        "impressions": 6,
-        "average_position": 2
-      },
-      "active_query_evidence": null,
-      "grounded_competitors": [],
-      "coverage_match_score": 0.154,
-      "confidence": 0.494,
-      "reasons": [],
-      "status": "pending_owner_review",
-      "automatic_actions_completed": [
-        "measurement",
-        "classification",
-        "competitor_observation"
-      ],
-      "automatic_approval": false,
-      "automatic_publication": false,
-      "live_page_change_authorized": false
-    },
-    {
-      "opportunity_id": "provider-opportunity-0096",
-      "query": "image right solicitors",
-      "type": "new_candidate",
-      "target_page": "/compare/use-of-image-rights-vs-copyright-ownership/",
-      "provider_pages": [
-        "/compare/use-of-image-rights-vs-copyright-ownership/"
-      ],
-      "providers": [
-        "gsc"
-      ],
-      "metrics": {
-        "clicks": 0,
-        "impressions": 6,
-        "average_position": 54
-      },
-      "active_query_evidence": null,
-      "grounded_competitors": [],
-      "coverage_match_score": 0.125,
-      "confidence": 0.487,
-      "reasons": [
-        "ranking_opportunity"
-      ],
-      "status": "pending_owner_review",
-      "automatic_actions_completed": [
-        "measurement",
-        "classification",
-        "competitor_observation"
-      ],
-      "automatic_approval": false,
-      "automatic_publication": false,
-      "live_page_change_authorized": false
-    },
-    {
-      "opportunity_id": "provider-opportunity-0143",
+      "opportunity_id": "provider-opportunity-0157",
       "query": "can you legally purchase a horse with a verbal sale",
       "type": "improve_existing",
       "target_page": "/faq/is-a-verbal-agreement-legally-binding-in-a-horse-sale/",
@@ -2036,13 +2381,13 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0100",
-      "query": "koopovereenkomst paard",
+      "opportunity_id": "provider-opportunity-0029",
+      "query": "equine laws",
       "type": "cannibalization_review",
-      "target_page": "/questions/horse-purchase-contract/",
+      "target_page": "/",
       "provider_pages": [
-        "/questions/horse-purchase-contract/",
-        "/questions/buying-a-horse-contract-clauses/"
+        "/",
+        "/liability/what-does-equine-liability-law-actually-protect-me-from/"
       ],
       "providers": [
         "gsc"
@@ -2050,7 +2395,44 @@
       "metrics": {
         "clicks": 0,
         "impressions": 5,
-        "average_position": 49.33
+        "average_position": 31.33
+      },
+      "active_query_evidence": null,
+      "grounded_competitors": [],
+      "coverage_match_score": 0.143,
+      "confidence": 0.491,
+      "reasons": [
+        "provider_query_maps_to_multiple_pages",
+        "ranking_opportunity"
+      ],
+      "status": "pending_owner_review",
+      "automatic_actions_completed": [
+        "measurement",
+        "classification",
+        "competitor_observation"
+      ],
+      "automatic_approval": false,
+      "automatic_publication": false,
+      "live_page_change_authorized": false
+    },
+    {
+      "opportunity_id": "provider-opportunity-0110",
+      "query": "koopovereenkomst paard",
+      "type": "cannibalization_review",
+      "target_page": "/questions/horse-purchase-contract/",
+      "provider_pages": [
+        "/questions/horse-purchase-contract/",
+        "/questions/buying-a-horse-contract-clauses/",
+        "/questions/equine-purchase-agreement-template/",
+        "/questions/horse-purchase-agreement/"
+      ],
+      "providers": [
+        "gsc"
+      ],
+      "metrics": {
+        "clicks": 0,
+        "impressions": 5,
+        "average_position": 49
       },
       "active_query_evidence": null,
       "grounded_competitors": [],
@@ -2071,42 +2453,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0011",
-      "query": "do i need insurance for my horse",
-      "type": "differentiate_existing",
-      "target_page": "/liability/do-i-need-insurance-for-my-horse-business/",
-      "provider_pages": [
-        "/liability/do-i-need-insurance-for-my-horse-business/"
-      ],
-      "providers": [
-        "gsc"
-      ],
-      "metrics": {
-        "clicks": 0,
-        "impressions": 4,
-        "average_position": 49
-      },
-      "active_query_evidence": null,
-      "grounded_competitors": [],
-      "coverage_match_score": 0.875,
-      "confidence": 0.673,
-      "reasons": [
-        "query_matches_existing_coverage",
-        "target_is_in_live_similarity_cluster",
-        "ranking_opportunity"
-      ],
-      "status": "pending_owner_review",
-      "automatic_actions_completed": [
-        "measurement",
-        "classification",
-        "competitor_observation"
-      ],
-      "automatic_approval": false,
-      "automatic_publication": false,
-      "live_page_change_authorized": false
-    },
-    {
-      "opportunity_id": "provider-opportunity-0009",
+      "opportunity_id": "provider-opportunity-0010",
       "query": "can you return a horse after purchase from a private seller",
       "type": "improve_existing",
       "target_page": "/faq/can-a-buyer-return-a-horse-after-purchase/",
@@ -2139,7 +2486,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0113",
+      "opportunity_id": "provider-opportunity-0127",
       "query": "ending a horse lease early",
       "type": "improve_existing",
       "target_page": "/leases/can-you-end-a-horse-lease-early/",
@@ -2170,7 +2517,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0121",
+      "opportunity_id": "provider-opportunity-0135",
       "query": "if someone gets hurt by riding a horse on my property on colorado",
       "type": "new_candidate",
       "target_page": "",
@@ -2199,7 +2546,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0088",
+      "opportunity_id": "provider-opportunity-0096",
       "query": "how do i create a partnership or syndicate for owning horses legally",
       "type": "new_candidate",
       "target_page": "/business/partnership-agreement-for-horse-business/",
@@ -2232,12 +2579,15 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0068",
-      "query": "horse sale agreement",
-      "type": "new_candidate",
-      "target_page": "/hubs/horse-sale-and-purchase/",
+      "opportunity_id": "provider-opportunity-0118",
+      "query": "simple horse bill of sale",
+      "type": "cannibalization_review",
+      "target_page": "/questions/horse-bill-of-sale-free-printable/",
       "provider_pages": [
-        "/hubs/horse-sale-and-purchase/"
+        "/questions/horse-bill-of-sale-free-printable/",
+        "/questions/horse-bill-of-sale-free/",
+        "/questions/horse-bill-of-sale-template/",
+        "/questions/how-to-write-a-horse-bill-of-sale/"
       ],
       "providers": [
         "gsc"
@@ -2245,7 +2595,41 @@
       "metrics": {
         "clicks": 0,
         "impressions": 4,
-        "average_position": 51
+        "average_position": 31.5
+      },
+      "active_query_evidence": null,
+      "grounded_competitors": [],
+      "coverage_match_score": 0.4,
+      "confidence": 0.554,
+      "reasons": [
+        "provider_query_maps_to_multiple_pages",
+        "ranking_opportunity"
+      ],
+      "status": "pending_owner_review",
+      "automatic_actions_completed": [
+        "measurement",
+        "classification",
+        "competitor_observation"
+      ],
+      "automatic_approval": false,
+      "automatic_publication": false,
+      "live_page_change_authorized": false
+    },
+    {
+      "opportunity_id": "provider-opportunity-0033",
+      "query": "equine liability releases law firm wellington",
+      "type": "new_candidate",
+      "target_page": "/hubs/liability-waivers-insurance/",
+      "provider_pages": [
+        "/hubs/liability-waivers-insurance/"
+      ],
+      "providers": [
+        "gsc"
+      ],
+      "metrics": {
+        "clicks": 0,
+        "impressions": 4,
+        "average_position": 80
       },
       "active_query_evidence": null,
       "grounded_competitors": [],
@@ -2265,12 +2649,12 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0058",
-      "query": "horse liability waiver",
+      "opportunity_id": "provider-opportunity-0063",
+      "query": "horse leasing agreement",
       "type": "new_candidate",
-      "target_page": "/hubs/liability-waivers-insurance/",
+      "target_page": "/hubs/horse-lease-and-trial/",
       "provider_pages": [
-        "/hubs/liability-waivers-insurance/"
+        "/hubs/horse-lease-and-trial/"
       ],
       "providers": [
         "gsc"
@@ -2278,13 +2662,48 @@
       "metrics": {
         "clicks": 0,
         "impressions": 4,
-        "average_position": 31.5
+        "average_position": 89
+      },
+      "active_query_evidence": null,
+      "grounded_competitors": [],
+      "coverage_match_score": 0.333,
+      "confidence": 0.537,
+      "reasons": [
+        "ranking_opportunity"
+      ],
+      "status": "pending_owner_review",
+      "automatic_actions_completed": [
+        "measurement",
+        "classification",
+        "competitor_observation"
+      ],
+      "automatic_approval": false,
+      "automatic_publication": false,
+      "live_page_change_authorized": false
+    },
+    {
+      "opportunity_id": "provider-opportunity-0005",
+      "query": "bill of sale for horses",
+      "type": "cannibalization_review",
+      "target_page": "/questions/horse-bill-of-sale-printable/",
+      "provider_pages": [
+        "/questions/horse-bill-of-sale-printable/",
+        "/questions/horse-bill-of-sale-template/"
+      ],
+      "providers": [
+        "gsc"
+      ],
+      "metrics": {
+        "clicks": 0,
+        "impressions": 4,
+        "average_position": 53.5
       },
       "active_query_evidence": null,
       "grounded_competitors": [],
       "coverage_match_score": 0.3,
       "confidence": 0.529,
       "reasons": [
+        "provider_query_maps_to_multiple_pages",
         "ranking_opportunity"
       ],
       "status": "pending_owner_review",
@@ -2298,40 +2717,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0010",
-      "query": "commercial equine liability insurance",
-      "type": "new_candidate",
-      "target_page": "/compare/llc-vs-insurance-for-horse-business-liability/",
-      "provider_pages": [
-        "/compare/llc-vs-insurance-for-horse-business-liability/"
-      ],
-      "providers": [
-        "gsc"
-      ],
-      "metrics": {
-        "clicks": 0,
-        "impressions": 4,
-        "average_position": 28
-      },
-      "active_query_evidence": null,
-      "grounded_competitors": [],
-      "coverage_match_score": 0.286,
-      "confidence": 0.525,
-      "reasons": [
-        "ranking_opportunity"
-      ],
-      "status": "pending_owner_review",
-      "automatic_actions_completed": [
-        "measurement",
-        "classification",
-        "competitor_observation"
-      ],
-      "automatic_approval": false,
-      "automatic_publication": false,
-      "live_page_change_authorized": false
-    },
-    {
-      "opportunity_id": "provider-opportunity-0032",
+      "opportunity_id": "provider-opportunity-0034",
       "query": "equine liability releases lawyer wellington",
       "type": "new_candidate",
       "target_page": "/hubs/liability-waivers-insurance/",
@@ -2364,40 +2750,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0040",
-      "query": "equine small business insurance",
-      "type": "new_candidate",
-      "target_page": "/liability/do-i-need-insurance-for-my-horse-business/",
-      "provider_pages": [
-        "/liability/do-i-need-insurance-for-my-horse-business/"
-      ],
-      "providers": [
-        "gsc"
-      ],
-      "metrics": {
-        "clicks": 0,
-        "impressions": 4,
-        "average_position": 10.5
-      },
-      "active_query_evidence": null,
-      "grounded_competitors": [],
-      "coverage_match_score": 0.286,
-      "confidence": 0.525,
-      "reasons": [
-        "ranking_opportunity"
-      ],
-      "status": "pending_owner_review",
-      "automatic_actions_completed": [
-        "measurement",
-        "classification",
-        "competitor_observation"
-      ],
-      "automatic_approval": false,
-      "automatic_publication": false,
-      "live_page_change_authorized": false
-    },
-    {
-      "opportunity_id": "provider-opportunity-0064",
+      "opportunity_id": "provider-opportunity-0071",
       "query": "horse purchase contract",
       "type": "new_candidate",
       "target_page": "/hubs/horse-sale-and-purchase/",
@@ -2430,7 +2783,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0075",
+      "opportunity_id": "provider-opportunity-0082",
       "query": "horse sale contracts law firm wellington",
       "type": "new_candidate",
       "target_page": "/insights/",
@@ -2463,7 +2816,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0076",
+      "opportunity_id": "provider-opportunity-0083",
       "query": "horse sale contracts lawyer wellington",
       "type": "new_candidate",
       "target_page": "/questions/horse-sales-agreement/",
@@ -2494,42 +2847,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0026",
-      "query": "equine law advice",
-      "type": "cannibalization_review",
-      "target_page": "/articles/",
-      "provider_pages": [
-        "/articles/",
-        "/insights/"
-      ],
-      "providers": [
-        "gsc"
-      ],
-      "metrics": {
-        "clicks": 0,
-        "impressions": 4,
-        "average_position": 90.5
-      },
-      "active_query_evidence": null,
-      "grounded_competitors": [],
-      "coverage_match_score": 0.222,
-      "confidence": 0.51,
-      "reasons": [
-        "provider_query_maps_to_multiple_pages",
-        "ranking_opportunity"
-      ],
-      "status": "pending_owner_review",
-      "automatic_actions_completed": [
-        "measurement",
-        "classification",
-        "competitor_observation"
-      ],
-      "automatic_approval": false,
-      "automatic_publication": false,
-      "live_page_change_authorized": false
-    },
-    {
-      "opportunity_id": "provider-opportunity-0086",
+      "opportunity_id": "provider-opportunity-0094",
       "query": "horseback riding liability waiver",
       "type": "new_candidate",
       "target_page": "/hubs/liability-waivers-insurance/",
@@ -2595,113 +2913,113 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0041",
-      "query": "equine sponsorships",
-      "type": "new_candidate",
-      "target_page": "/ip/how-do-i-get-a-sponsorship-for-horse-riding/",
-      "provider_pages": [
-        "/ip/how-do-i-get-a-sponsorship-for-horse-riding/"
-      ],
-      "providers": [
-        "gsc"
-      ],
-      "metrics": {
-        "clicks": 0,
-        "impressions": 4,
-        "average_position": 53
-      },
-      "active_query_evidence": null,
-      "grounded_competitors": [],
-      "coverage_match_score": 0.143,
-      "confidence": 0.49,
-      "reasons": [
-        "ranking_opportunity"
-      ],
-      "status": "pending_owner_review",
-      "automatic_actions_completed": [
-        "measurement",
-        "classification",
-        "competitor_observation"
-      ],
-      "automatic_approval": false,
-      "automatic_publication": false,
-      "live_page_change_authorized": false
-    },
-    {
-      "opportunity_id": "provider-opportunity-0097",
-      "query": "image rights",
-      "type": "new_candidate",
-      "target_page": "/compare/use-of-image-rights-vs-copyright-ownership/",
-      "provider_pages": [
-        "/compare/use-of-image-rights-vs-copyright-ownership/"
-      ],
-      "providers": [
-        "gsc"
-      ],
-      "metrics": {
-        "clicks": 0,
-        "impressions": 4,
-        "average_position": 43
-      },
-      "active_query_evidence": null,
-      "grounded_competitors": [],
-      "coverage_match_score": 0.125,
-      "confidence": 0.485,
-      "reasons": [
-        "ranking_opportunity"
-      ],
-      "status": "pending_owner_review",
-      "automatic_actions_completed": [
-        "measurement",
-        "classification",
-        "competitor_observation"
-      ],
-      "automatic_approval": false,
-      "automatic_publication": false,
-      "live_page_change_authorized": false
-    },
-    {
-      "opportunity_id": "provider-opportunity-0098",
-      "query": "image rights management",
-      "type": "new_candidate",
-      "target_page": "/compare/use-of-image-rights-vs-copyright-ownership/",
-      "provider_pages": [
-        "/compare/use-of-image-rights-vs-copyright-ownership/"
-      ],
-      "providers": [
-        "gsc"
-      ],
-      "metrics": {
-        "clicks": 0,
-        "impressions": 4,
-        "average_position": 14.5
-      },
-      "active_query_evidence": null,
-      "grounded_competitors": [],
-      "coverage_match_score": 0.125,
-      "confidence": 0.485,
-      "reasons": [
-        "ranking_opportunity"
-      ],
-      "status": "pending_owner_review",
-      "automatic_actions_completed": [
-        "measurement",
-        "classification",
-        "competitor_observation"
-      ],
-      "automatic_approval": false,
-      "automatic_publication": false,
-      "live_page_change_authorized": false
-    },
-    {
-      "opportunity_id": "provider-opportunity-0106",
-      "query": "simple horse bill of sale",
+      "opportunity_id": "provider-opportunity-0021",
+      "query": "equestrian liability insurance",
       "type": "cannibalization_review",
-      "target_page": "/questions/horse-bill-of-sale-free-printable/",
+      "target_page": "/hubs/liability-waivers-insurance/",
       "provider_pages": [
-        "/questions/horse-bill-of-sale-free-printable/",
-        "/questions/horse-bill-of-sale-template/",
-        "/questions/how-to-write-a-horse-bill-of-sale/"
+        "/hubs/liability-waivers-insurance/",
+        "/liability/what-does-equine-liability-law-actually-protect-me-from/"
+      ],
+      "providers": [
+        "gsc"
+      ],
+      "metrics": {
+        "clicks": 0,
+        "impressions": 4,
+        "average_position": 7
+      },
+      "active_query_evidence": null,
+      "grounded_competitors": [],
+      "coverage_match_score": 0.167,
+      "confidence": 0.496,
+      "reasons": [
+        "provider_query_maps_to_multiple_pages"
+      ],
+      "status": "pending_owner_review",
+      "automatic_actions_completed": [
+        "measurement",
+        "classification",
+        "competitor_observation"
+      ],
+      "automatic_approval": false,
+      "automatic_publication": false,
+      "live_page_change_authorized": false
+    },
+    {
+      "opportunity_id": "provider-opportunity-0061",
+      "query": "horse laws",
+      "type": "cannibalization_review",
+      "target_page": "/articles/",
+      "provider_pages": [
+        "/articles/",
+        "/questions/what-is-horse-law/"
+      ],
+      "providers": [
+        "gsc"
+      ],
+      "metrics": {
+        "clicks": 0,
+        "impressions": 4,
+        "average_position": 73.5
+      },
+      "active_query_evidence": null,
+      "grounded_competitors": [],
+      "coverage_match_score": 0.167,
+      "confidence": 0.496,
+      "reasons": [
+        "provider_query_maps_to_multiple_pages",
+        "ranking_opportunity"
+      ],
+      "status": "pending_owner_review",
+      "automatic_actions_completed": [
+        "measurement",
+        "classification",
+        "competitor_observation"
+      ],
+      "automatic_approval": false,
+      "automatic_publication": false,
+      "live_page_change_authorized": false
+    },
+    {
+      "opportunity_id": "provider-opportunity-0125",
+      "query": "yes",
+      "type": "new_candidate",
+      "target_page": "/questions/equine-purchase-agreement-template/",
+      "provider_pages": [
+        "/questions/equine-purchase-agreement-template/"
+      ],
+      "providers": [
+        "gsc"
+      ],
+      "metrics": {
+        "clicks": 0,
+        "impressions": 4,
+        "average_position": 5.25
+      },
+      "active_query_evidence": null,
+      "grounded_competitors": [],
+      "coverage_match_score": 0,
+      "confidence": 0.454,
+      "reasons": [],
+      "status": "pending_owner_review",
+      "automatic_actions_completed": [
+        "measurement",
+        "classification",
+        "competitor_observation"
+      ],
+      "automatic_approval": false,
+      "automatic_publication": false,
+      "live_page_change_authorized": false
+    },
+    {
+      "opportunity_id": "provider-opportunity-0002",
+      "query": "basic horse bill of sale",
+      "type": "cannibalization_review",
+      "target_page": "/questions/horse-bill-of-sale-free/",
+      "provider_pages": [
+        "/questions/horse-bill-of-sale-free/",
+        "/questions/horse-bill-of-sale-printable/"
       ],
       "providers": [
         "gsc"
@@ -2709,7 +3027,7 @@
       "metrics": {
         "clicks": 0,
         "impressions": 3,
-        "average_position": 38.33
+        "average_position": 42.33
       },
       "active_query_evidence": null,
       "grounded_competitors": [],
@@ -2730,7 +3048,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0110",
+      "opportunity_id": "provider-opportunity-0123",
       "query": "what are the legal aspects of horse sale contracts",
       "type": "cannibalization_review",
       "target_page": "/hubs/horse-sale-and-purchase/",
@@ -2766,7 +3084,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0101",
+      "opportunity_id": "provider-opportunity-0112",
       "query": "lease to own horse contract",
       "type": "new_candidate",
       "target_page": "/questions/lease-to-own-horse-contract-agreement/",
@@ -2799,7 +3117,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0057",
+      "opportunity_id": "provider-opportunity-0064",
       "query": "horse legal",
       "type": "new_candidate",
       "target_page": "/insights/",
@@ -2833,7 +3151,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0139",
+      "opportunity_id": "provider-opportunity-0153",
       "query": "is this an appropriate clause for a horse lease agreementrisk of loss and insurance: lessee assumes risk of loss or injury to said horse. both the owners’s private horse insurance policy and the lessee’s commercial horse policy shall remain in full force and effect for the entire lease term, and proof of active coverage shall be provided prior to the commencement of the lease.",
       "type": "new_candidate",
       "target_page": "",
@@ -2862,12 +3180,45 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0091",
-      "query": "how to start a horse business",
+      "opportunity_id": "provider-opportunity-0105",
+      "query": "image right solicitors",
+      "type": "new_candidate",
+      "target_page": "/compare/use-of-image-rights-vs-copyright-ownership/",
+      "provider_pages": [
+        "/compare/use-of-image-rights-vs-copyright-ownership/"
+      ],
+      "providers": [
+        "gsc"
+      ],
+      "metrics": {
+        "clicks": 0,
+        "impressions": 3,
+        "average_position": 54
+      },
+      "active_query_evidence": null,
+      "grounded_competitors": [],
+      "coverage_match_score": 0.125,
+      "confidence": 0.484,
+      "reasons": [
+        "ranking_opportunity"
+      ],
+      "status": "pending_owner_review",
+      "automatic_actions_completed": [
+        "measurement",
+        "classification",
+        "competitor_observation"
+      ],
+      "automatic_approval": false,
+      "automatic_publication": false,
+      "live_page_change_authorized": false
+    },
+    {
+      "opportunity_id": "provider-opportunity-0099",
+      "query": "how to start a riding school business",
       "type": "differentiate_existing",
       "target_page": "/business/how-to-start-a-horse-retail-business/",
       "provider_pages": [
-        "/hubs/equine-business-formation/"
+        "/business/how-do-i-legally-start-a-horse-business/"
       ],
       "providers": [
         "gsc"
@@ -2875,12 +3226,12 @@
       "metrics": {
         "clicks": 0,
         "impressions": 2,
-        "average_position": 39
+        "average_position": 63
       },
       "active_query_evidence": null,
       "grounded_competitors": [],
-      "coverage_match_score": 0.857,
-      "confidence": 0.666,
+      "coverage_match_score": 0.714,
+      "confidence": 0.631,
       "reasons": [
         "query_matches_existing_coverage",
         "target_is_in_live_similarity_cluster",
@@ -2897,7 +3248,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0089",
+      "opportunity_id": "provider-opportunity-0097",
       "query": "how to become an equine therapist",
       "type": "differentiate_existing",
       "target_page": "/business/how-to-start-an-equine-apparel-business/",
@@ -2931,42 +3282,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0094",
-      "query": "how to write a receipt for a horse",
-      "type": "differentiate_existing",
-      "target_page": "/business/how-to-start-a-horse-retail-business/",
-      "provider_pages": [
-        "/questions/how-to-write-a-horse-bill-of-sale/"
-      ],
-      "providers": [
-        "gsc"
-      ],
-      "metrics": {
-        "clicks": 0,
-        "impressions": 2,
-        "average_position": 14
-      },
-      "active_query_evidence": null,
-      "grounded_competitors": [],
-      "coverage_match_score": 0.571,
-      "confidence": 0.595,
-      "reasons": [
-        "query_matches_existing_coverage",
-        "target_is_in_live_similarity_cluster",
-        "ranking_opportunity"
-      ],
-      "status": "pending_owner_review",
-      "automatic_actions_completed": [
-        "measurement",
-        "classification",
-        "competitor_observation"
-      ],
-      "automatic_approval": false,
-      "automatic_publication": false,
-      "live_page_change_authorized": false
-    },
-    {
-      "opportunity_id": "provider-opportunity-0176",
+      "opportunity_id": "provider-opportunity-0191",
       "query": "equine assisted therapy specific business",
       "type": "new_candidate",
       "target_page": "",
@@ -2995,7 +3311,40 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0177",
+      "opportunity_id": "provider-opportunity-0090",
+      "query": "horse trial agreement template",
+      "type": "new_candidate",
+      "target_page": "/questions/equine-purchase-agreement-template/",
+      "provider_pages": [
+        "/questions/equine-purchase-agreement-template/"
+      ],
+      "providers": [
+        "gsc"
+      ],
+      "metrics": {
+        "clicks": 0,
+        "impressions": 2,
+        "average_position": 34
+      },
+      "active_query_evidence": null,
+      "grounded_competitors": [],
+      "coverage_match_score": 0.5,
+      "confidence": 0.577,
+      "reasons": [
+        "ranking_opportunity"
+      ],
+      "status": "pending_owner_review",
+      "automatic_actions_completed": [
+        "measurement",
+        "classification",
+        "competitor_observation"
+      ],
+      "automatic_approval": false,
+      "automatic_publication": false,
+      "live_page_change_authorized": false
+    },
+    {
+      "opportunity_id": "provider-opportunity-0190",
       "query": "can a barn sell a horse after two months of non payment",
       "type": "new_candidate",
       "target_page": "",
@@ -3024,7 +3373,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0155",
+      "opportunity_id": "provider-opportunity-0170",
       "query": "how often does a horse get sued",
       "type": "new_candidate",
       "target_page": "",
@@ -3053,7 +3402,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0128",
+      "opportunity_id": "provider-opportunity-0142",
       "query": "what happens when horse boarder does not pay bill",
       "type": "new_candidate",
       "target_page": "",
@@ -3082,7 +3431,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0045",
+      "opportunity_id": "provider-opportunity-0049",
       "query": "horse bill of sale example",
       "type": "new_candidate",
       "target_page": "/questions/horse-bill-of-sale-template/",
@@ -3115,7 +3464,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0046",
+      "opportunity_id": "provider-opportunity-0050",
       "query": "horse bill of sale form",
       "type": "new_candidate",
       "target_page": "/questions/horse-bill-of-sale-template/",
@@ -3148,7 +3497,40 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0145",
+      "opportunity_id": "provider-opportunity-0051",
+      "query": "horse bill of sale pdf",
+      "type": "new_candidate",
+      "target_page": "/questions/horse-bill-of-sale-printable/",
+      "provider_pages": [
+        "/questions/horse-bill-of-sale-printable/"
+      ],
+      "providers": [
+        "gsc"
+      ],
+      "metrics": {
+        "clicks": 0,
+        "impressions": 2,
+        "average_position": 62
+      },
+      "active_query_evidence": null,
+      "grounded_competitors": [],
+      "coverage_match_score": 0.4,
+      "confidence": 0.552,
+      "reasons": [
+        "ranking_opportunity"
+      ],
+      "status": "pending_owner_review",
+      "automatic_actions_completed": [
+        "measurement",
+        "classification",
+        "competitor_observation"
+      ],
+      "automatic_approval": false,
+      "automatic_publication": false,
+      "live_page_change_authorized": false
+    },
+    {
+      "opportunity_id": "provider-opportunity-0160",
       "query": "is leasing a horse for a trial period normal to purchase",
       "type": "new_candidate",
       "target_page": "",
@@ -3177,7 +3559,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0049",
+      "opportunity_id": "provider-opportunity-0055",
       "query": "horse care business insurance",
       "type": "new_candidate",
       "target_page": "/compare/llc-vs-insurance-for-horse-business-liability/",
@@ -3210,7 +3592,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0079",
+      "opportunity_id": "provider-opportunity-0086",
       "query": "horse service business insurance",
       "type": "new_candidate",
       "target_page": "/compare/llc-vs-insurance-for-horse-business-liability/",
@@ -3241,7 +3623,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0146",
+      "opportunity_id": "provider-opportunity-0158",
       "query": "intellectual property rights of a horse barn",
       "type": "new_candidate",
       "target_page": "",
@@ -3270,7 +3652,42 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0116",
+      "opportunity_id": "provider-opportunity-0113",
+      "query": "leasing a horse contract",
+      "type": "cannibalization_review",
+      "target_page": "/hubs/horse-lease-and-trial/",
+      "provider_pages": [
+        "/hubs/horse-lease-and-trial/",
+        "/questions/lease-to-own-horse-contract-agreement/"
+      ],
+      "providers": [
+        "gsc"
+      ],
+      "metrics": {
+        "clicks": 0,
+        "impressions": 2,
+        "average_position": 96.5
+      },
+      "active_query_evidence": null,
+      "grounded_competitors": [],
+      "coverage_match_score": 0.375,
+      "confidence": 0.546,
+      "reasons": [
+        "provider_query_maps_to_multiple_pages",
+        "ranking_opportunity"
+      ],
+      "status": "pending_owner_review",
+      "automatic_actions_completed": [
+        "measurement",
+        "classification",
+        "competitor_observation"
+      ],
+      "automatic_approval": false,
+      "automatic_publication": false,
+      "live_page_change_authorized": false
+    },
+    {
+      "opportunity_id": "provider-opportunity-0130",
       "query": "return mis represented horse to seller contract",
       "type": "new_candidate",
       "target_page": "",
@@ -3299,7 +3716,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0141",
+      "opportunity_id": "provider-opportunity-0155",
       "query": "can horses be kept if boarder does not pay",
       "type": "new_candidate",
       "target_page": "",
@@ -3328,40 +3745,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0031",
-      "query": "equine liability releases law firm wellington",
-      "type": "new_candidate",
-      "target_page": "/hubs/liability-waivers-insurance/",
-      "provider_pages": [
-        "/hubs/liability-waivers-insurance/"
-      ],
-      "providers": [
-        "gsc"
-      ],
-      "metrics": {
-        "clicks": 0,
-        "impressions": 2,
-        "average_position": 77
-      },
-      "active_query_evidence": null,
-      "grounded_competitors": [],
-      "coverage_match_score": 0.333,
-      "confidence": 0.535,
-      "reasons": [
-        "ranking_opportunity"
-      ],
-      "status": "pending_owner_review",
-      "automatic_actions_completed": [
-        "measurement",
-        "classification",
-        "competitor_observation"
-      ],
-      "automatic_approval": false,
-      "automatic_publication": false,
-      "live_page_change_authorized": false
-    },
-    {
-      "opportunity_id": "provider-opportunity-0052",
+      "opportunity_id": "provider-opportunity-0058",
       "query": "horse half lease agreement",
       "type": "new_candidate",
       "target_page": "/hubs/horse-lease-and-trial/",
@@ -3394,7 +3778,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0072",
+      "opportunity_id": "provider-opportunity-0079",
       "query": "horse sale contract template",
       "type": "new_candidate",
       "target_page": "/questions/horse-sale-contract-template/",
@@ -3427,7 +3811,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0074",
+      "opportunity_id": "provider-opportunity-0081",
       "query": "horse sale contract with payments",
       "type": "new_candidate",
       "target_page": "/questions/horse-purchase-contract-with-payments/",
@@ -3458,7 +3842,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0080",
+      "opportunity_id": "provider-opportunity-0087",
       "query": "horse trainer liability insurance",
       "type": "new_candidate",
       "target_page": "/hubs/liability-waivers-insurance/",
@@ -3491,7 +3875,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0081",
+      "opportunity_id": "provider-opportunity-0088",
       "query": "horse training agreement",
       "type": "new_candidate",
       "target_page": "/compare/",
@@ -3524,7 +3908,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0105",
+      "opportunity_id": "provider-opportunity-0117",
       "query": "release of claims settlement agreement",
       "type": "new_candidate",
       "target_page": "/compare/release-of-claims-vs-settlement-agreement/",
@@ -3557,7 +3941,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0156",
+      "opportunity_id": "provider-opportunity-0168",
       "query": "i've had a horse boarded at my place for 7 months.  he has not paid.  what should i do?",
       "type": "new_candidate",
       "target_page": "",
@@ -3586,40 +3970,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0004",
-      "query": "bill of sale for horses",
-      "type": "new_candidate",
-      "target_page": "/questions/horse-bill-of-sale-template/",
-      "provider_pages": [
-        "/questions/horse-bill-of-sale-template/"
-      ],
-      "providers": [
-        "gsc"
-      ],
-      "metrics": {
-        "clicks": 0,
-        "impressions": 2,
-        "average_position": 48
-      },
-      "active_query_evidence": null,
-      "grounded_competitors": [],
-      "coverage_match_score": 0.3,
-      "confidence": 0.527,
-      "reasons": [
-        "ranking_opportunity"
-      ],
-      "status": "pending_owner_review",
-      "automatic_actions_completed": [
-        "measurement",
-        "classification",
-        "competitor_observation"
-      ],
-      "automatic_approval": false,
-      "automatic_publication": false,
-      "live_page_change_authorized": false
-    },
-    {
-      "opportunity_id": "provider-opportunity-0007",
+      "opportunity_id": "provider-opportunity-0008",
       "query": "boarding barn rules",
       "type": "new_candidate",
       "target_page": "/business/how-to-start-a-boarding-barn-legally/",
@@ -3650,7 +4001,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0129",
+      "opportunity_id": "provider-opportunity-0143",
       "query": "california horse lease agreement veterinary emergency expenses termination refund legal guidance",
       "type": "new_candidate",
       "target_page": "",
@@ -3679,7 +4030,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0023",
+      "opportunity_id": "provider-opportunity-0024",
       "query": "equine business",
       "type": "new_candidate",
       "target_page": "/hubs/equine-business-formation/",
@@ -3712,7 +4063,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0030",
+      "opportunity_id": "provider-opportunity-0032",
       "query": "equine liability releases attorney wellington",
       "type": "new_candidate",
       "target_page": "/hubs/liability-waivers-insurance/",
@@ -3745,7 +4096,102 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0140",
+      "opportunity_id": "provider-opportunity-0038",
+      "query": "equine professional liability insurance",
+      "type": "new_candidate",
+      "target_page": "/compare/llc-vs-insurance-for-horse-business-liability/",
+      "provider_pages": [
+        "/compare/llc-vs-insurance-for-horse-business-liability/"
+      ],
+      "providers": [
+        "gsc"
+      ],
+      "metrics": {
+        "clicks": 0,
+        "impressions": 2,
+        "average_position": 4
+      },
+      "active_query_evidence": null,
+      "grounded_competitors": [],
+      "coverage_match_score": 0.286,
+      "confidence": 0.523,
+      "reasons": [],
+      "status": "pending_owner_review",
+      "automatic_actions_completed": [
+        "measurement",
+        "classification",
+        "competitor_observation"
+      ],
+      "automatic_approval": false,
+      "automatic_publication": false,
+      "live_page_change_authorized": false
+    },
+    {
+      "opportunity_id": "provider-opportunity-0044",
+      "query": "grow equine business online",
+      "type": "new_candidate",
+      "target_page": "/business/how-do-i-legally-start-a-horse-business/",
+      "provider_pages": [
+        "/business/how-do-i-legally-start-a-horse-business/"
+      ],
+      "providers": [
+        "gsc"
+      ],
+      "metrics": {
+        "clicks": 0,
+        "impressions": 2,
+        "average_position": 66
+      },
+      "active_query_evidence": null,
+      "grounded_competitors": [],
+      "coverage_match_score": 0.286,
+      "confidence": 0.523,
+      "reasons": [
+        "ranking_opportunity"
+      ],
+      "status": "pending_owner_review",
+      "automatic_actions_completed": [
+        "measurement",
+        "classification",
+        "competitor_observation"
+      ],
+      "automatic_approval": false,
+      "automatic_publication": false,
+      "live_page_change_authorized": false
+    },
+    {
+      "opportunity_id": "provider-opportunity-0053",
+      "query": "horse boarding business plan",
+      "type": "new_candidate",
+      "target_page": "/business/how-to-start-a-boarding-barn-legally/",
+      "provider_pages": [
+        "/business/how-to-start-a-boarding-barn-legally/"
+      ],
+      "providers": [
+        "gsc"
+      ],
+      "metrics": {
+        "clicks": 0,
+        "impressions": 2,
+        "average_position": 10
+      },
+      "active_query_evidence": null,
+      "grounded_competitors": [],
+      "coverage_match_score": 0.286,
+      "confidence": 0.523,
+      "reasons": [],
+      "status": "pending_owner_review",
+      "automatic_actions_completed": [
+        "measurement",
+        "classification",
+        "competitor_observation"
+      ],
+      "automatic_approval": false,
+      "automatic_publication": false,
+      "live_page_change_authorized": false
+    },
+    {
+      "opportunity_id": "provider-opportunity-0156",
       "query": "outright purchase horse meaning",
       "type": "new_candidate",
       "target_page": "",
@@ -3774,40 +4220,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0014",
-      "query": "equestrian business insurance",
-      "type": "new_candidate",
-      "target_page": "/liability/do-i-need-insurance-for-my-horse-business/",
-      "provider_pages": [
-        "/liability/do-i-need-insurance-for-my-horse-business/"
-      ],
-      "providers": [
-        "gsc"
-      ],
-      "metrics": {
-        "clicks": 0,
-        "impressions": 2,
-        "average_position": 27
-      },
-      "active_query_evidence": null,
-      "grounded_competitors": [],
-      "coverage_match_score": 0.25,
-      "confidence": 0.514,
-      "reasons": [
-        "ranking_opportunity"
-      ],
-      "status": "pending_owner_review",
-      "automatic_actions_completed": [
-        "measurement",
-        "classification",
-        "competitor_observation"
-      ],
-      "automatic_approval": false,
-      "automatic_publication": false,
-      "live_page_change_authorized": false
-    },
-    {
-      "opportunity_id": "provider-opportunity-0061",
+      "opportunity_id": "provider-opportunity-0068",
       "query": "horse payment plan contract",
       "type": "new_candidate",
       "target_page": "/questions/horse-purchase-agreement-payment-plan/",
@@ -3838,7 +4251,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0117",
+      "opportunity_id": "provider-opportunity-0131",
       "query": "if i lease my horse and the lease agreement states a maximum jump height of 0.90cm at shows should i allow them to jump higher at home",
       "type": "new_candidate",
       "target_page": "",
@@ -3867,7 +4280,42 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0123",
+      "opportunity_id": "provider-opportunity-0111",
+      "query": "law of the horse",
+      "type": "cannibalization_review",
+      "target_page": "/articles/",
+      "provider_pages": [
+        "/articles/",
+        "/insights/"
+      ],
+      "providers": [
+        "gsc"
+      ],
+      "metrics": {
+        "clicks": 0,
+        "impressions": 2,
+        "average_position": 70.5
+      },
+      "active_query_evidence": null,
+      "grounded_competitors": [],
+      "coverage_match_score": 0.25,
+      "confidence": 0.514,
+      "reasons": [
+        "provider_query_maps_to_multiple_pages",
+        "ranking_opportunity"
+      ],
+      "status": "pending_owner_review",
+      "automatic_actions_completed": [
+        "measurement",
+        "classification",
+        "competitor_observation"
+      ],
+      "automatic_approval": false,
+      "automatic_publication": false,
+      "live_page_change_authorized": false
+    },
+    {
+      "opportunity_id": "provider-opportunity-0137",
       "query": "what kind of letter do i send to a boarder that has not paid her bill for several months for horse boarding to lien the horse in texas",
       "type": "new_candidate",
       "target_page": "",
@@ -3896,7 +4344,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0060",
+      "opportunity_id": "provider-opportunity-0067",
       "query": "horse ownership laws",
       "type": "new_candidate",
       "target_page": "/questions/what-is-horse-law/",
@@ -3929,7 +4377,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0144",
+      "opportunity_id": "provider-opportunity-0159",
       "query": "if im leasing a horse property that has been willed to 3 different owners at equal shares, and one wants us gone but the other 2 want me to continue a new lease in nc what should i do?",
       "type": "new_candidate",
       "target_page": "",
@@ -3958,7 +4406,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0154",
+      "opportunity_id": "provider-opportunity-0169",
       "query": "law for horse boarding and breeding facilties to collect debt owed there was verbal agreement to pay monthly but they are missing payments now",
       "type": "new_candidate",
       "target_page": "",
@@ -3987,38 +4435,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0020",
-      "query": "equestrian liability insurance",
-      "type": "new_candidate",
-      "target_page": "/hubs/liability-waivers-insurance/",
-      "provider_pages": [
-        "/hubs/liability-waivers-insurance/"
-      ],
-      "providers": [
-        "gsc"
-      ],
-      "metrics": {
-        "clicks": 0,
-        "impressions": 2,
-        "average_position": 7
-      },
-      "active_query_evidence": null,
-      "grounded_competitors": [],
-      "coverage_match_score": 0.167,
-      "confidence": 0.494,
-      "reasons": [],
-      "status": "pending_owner_review",
-      "automatic_actions_completed": [
-        "measurement",
-        "classification",
-        "competitor_observation"
-      ],
-      "automatic_approval": false,
-      "automatic_publication": false,
-      "live_page_change_authorized": false
-    },
-    {
-      "opportunity_id": "provider-opportunity-0142",
+      "opportunity_id": "provider-opportunity-0154",
       "query": "hipaa horse therapy",
       "type": "new_candidate",
       "target_page": "",
@@ -4047,7 +4464,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0122",
+      "opportunity_id": "provider-opportunity-0136",
       "query": "hipaa horse therapy definition",
       "type": "new_candidate",
       "target_page": "",
@@ -4076,12 +4493,12 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0055",
-      "query": "horse laws",
+      "opportunity_id": "provider-opportunity-0046",
+      "query": "horse",
       "type": "new_candidate",
-      "target_page": "/questions/what-is-horse-law/",
+      "target_page": "/hubs/horse-sale-and-purchase/",
       "provider_pages": [
-        "/questions/what-is-horse-law/"
+        "/hubs/horse-sale-and-purchase/"
       ],
       "providers": [
         "gsc"
@@ -4089,40 +4506,7 @@
       "metrics": {
         "clicks": 0,
         "impressions": 2,
-        "average_position": 50
-      },
-      "active_query_evidence": null,
-      "grounded_competitors": [],
-      "coverage_match_score": 0.167,
-      "confidence": 0.494,
-      "reasons": [
-        "ranking_opportunity"
-      ],
-      "status": "pending_owner_review",
-      "automatic_actions_completed": [
-        "measurement",
-        "classification",
-        "competitor_observation"
-      ],
-      "automatic_approval": false,
-      "automatic_publication": false,
-      "live_page_change_authorized": false
-    },
-    {
-      "opportunity_id": "provider-opportunity-0099",
-      "query": "just horse riders returns",
-      "type": "new_candidate",
-      "target_page": "/questions/legalities-of-returning-a-horse/",
-      "provider_pages": [
-        "/questions/legalities-of-returning-a-horse/"
-      ],
-      "providers": [
-        "gsc"
-      ],
-      "metrics": {
-        "clicks": 0,
-        "impressions": 2,
-        "average_position": 1
+        "average_position": 2
       },
       "active_query_evidence": null,
       "grounded_competitors": [],
@@ -4140,7 +4524,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0029",
+      "opportunity_id": "provider-opportunity-0031",
       "query": "equine legal advice",
       "type": "new_candidate",
       "target_page": "/",
@@ -4153,7 +4537,7 @@
       "metrics": {
         "clicks": 0,
         "impressions": 2,
-        "average_position": 41
+        "average_position": 49
       },
       "active_query_evidence": null,
       "grounded_competitors": [],
@@ -4173,73 +4557,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0039",
-      "query": "equine sales contract",
-      "type": "new_candidate",
-      "target_page": "/hubs/horse-sale-and-purchase/",
-      "provider_pages": [
-        "/hubs/horse-sale-and-purchase/"
-      ],
-      "providers": [
-        "gsc"
-      ],
-      "metrics": {
-        "clicks": 0,
-        "impressions": 2,
-        "average_position": 59
-      },
-      "active_query_evidence": null,
-      "grounded_competitors": [],
-      "coverage_match_score": 0.154,
-      "confidence": 0.49,
-      "reasons": [
-        "ranking_opportunity"
-      ],
-      "status": "pending_owner_review",
-      "automatic_actions_completed": [
-        "measurement",
-        "classification",
-        "competitor_observation"
-      ],
-      "automatic_approval": false,
-      "automatic_publication": false,
-      "live_page_change_authorized": false
-    },
-    {
-      "opportunity_id": "provider-opportunity-0027",
-      "query": "equine laws",
-      "type": "new_candidate",
-      "target_page": "/",
-      "provider_pages": [
-        "/"
-      ],
-      "providers": [
-        "gsc"
-      ],
-      "metrics": {
-        "clicks": 0,
-        "impressions": 2,
-        "average_position": 67
-      },
-      "active_query_evidence": null,
-      "grounded_competitors": [],
-      "coverage_match_score": 0.143,
-      "confidence": 0.488,
-      "reasons": [
-        "ranking_opportunity"
-      ],
-      "status": "pending_owner_review",
-      "automatic_actions_completed": [
-        "measurement",
-        "classification",
-        "competitor_observation"
-      ],
-      "automatic_approval": false,
-      "automatic_publication": false,
-      "live_page_change_authorized": false
-    },
-    {
-      "opportunity_id": "provider-opportunity-0085",
+      "opportunity_id": "provider-opportunity-0093",
       "query": "horseback riding lawsuit",
       "type": "new_candidate",
       "target_page": "/scenario/",
@@ -4272,7 +4590,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0198",
+      "opportunity_id": "provider-opportunity-0212",
       "query": "sold horses to person, have tefused to pay me for them, i went to reprosess, she presented me with board invoice.. is this legal",
       "type": "new_candidate",
       "target_page": "",
@@ -4301,12 +4619,12 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0021",
-      "query": "equestrian sponsorships",
+      "opportunity_id": "provider-opportunity-0106",
+      "query": "image rights",
       "type": "new_candidate",
-      "target_page": "/ip/how-do-i-get-a-sponsorship-for-horse-riding/",
+      "target_page": "/compare/use-of-image-rights-vs-copyright-ownership/",
       "provider_pages": [
-        "/ip/how-do-i-get-a-sponsorship-for-horse-riding/"
+        "/compare/use-of-image-rights-vs-copyright-ownership/"
       ],
       "providers": [
         "gsc"
@@ -4314,7 +4632,7 @@
       "metrics": {
         "clicks": 0,
         "impressions": 2,
-        "average_position": 78
+        "average_position": 43
       },
       "active_query_evidence": null,
       "grounded_competitors": [],
@@ -4334,7 +4652,40 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0103",
+      "opportunity_id": "provider-opportunity-0107",
+      "query": "image rights management",
+      "type": "new_candidate",
+      "target_page": "/compare/use-of-image-rights-vs-copyright-ownership/",
+      "provider_pages": [
+        "/compare/use-of-image-rights-vs-copyright-ownership/"
+      ],
+      "providers": [
+        "gsc"
+      ],
+      "metrics": {
+        "clicks": 0,
+        "impressions": 2,
+        "average_position": 14.5
+      },
+      "active_query_evidence": null,
+      "grounded_competitors": [],
+      "coverage_match_score": 0.125,
+      "confidence": 0.483,
+      "reasons": [
+        "ranking_opportunity"
+      ],
+      "status": "pending_owner_review",
+      "automatic_actions_completed": [
+        "measurement",
+        "classification",
+        "competitor_observation"
+      ],
+      "automatic_approval": false,
+      "automatic_publication": false,
+      "live_page_change_authorized": false
+    },
+    {
+      "opportunity_id": "provider-opportunity-0115",
       "query": "opinion and ownership photos",
       "type": "new_candidate",
       "target_page": "/compare/use-of-image-rights-vs-copyright-ownership/",
@@ -4367,7 +4718,42 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0114",
+      "opportunity_id": "provider-opportunity-0101",
+      "query": "how to start an equine therapy business",
+      "type": "differentiate_existing",
+      "target_page": "/business/how-to-start-an-equine-assisted-therapy-business/",
+      "provider_pages": [
+        "/therapeutic/how-do-i-start-an-equine-assisted-therapy-program-legally/"
+      ],
+      "providers": [
+        "gsc"
+      ],
+      "metrics": {
+        "clicks": 0,
+        "impressions": 1,
+        "average_position": 64
+      },
+      "active_query_evidence": null,
+      "grounded_competitors": [],
+      "coverage_match_score": 0.875,
+      "confidence": 0.67,
+      "reasons": [
+        "query_matches_existing_coverage",
+        "target_is_in_live_similarity_cluster",
+        "ranking_opportunity"
+      ],
+      "status": "pending_owner_review",
+      "automatic_actions_completed": [
+        "measurement",
+        "classification",
+        "competitor_observation"
+      ],
+      "automatic_approval": false,
+      "automatic_publication": false,
+      "live_page_change_authorized": false
+    },
+    {
+      "opportunity_id": "provider-opportunity-0128",
       "query": "what should be included on a barn equine lease",
       "type": "differentiate_existing",
       "target_page": "/leases/what-should-be-included-in-a-barn-lease/",
@@ -4399,7 +4785,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0134",
+      "opportunity_id": "provider-opportunity-0146",
       "query": "who pays vet bills under a horse lease victoria",
       "type": "differentiate_existing",
       "target_page": "/leases/who-pays-vet-bills-in-a-horse-lease/",
@@ -4431,7 +4817,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0138",
+      "opportunity_id": "provider-opportunity-0152",
       "query": "who pays vet bills under a horse lease racing victoria",
       "type": "differentiate_existing",
       "target_page": "/leases/who-pays-vet-bills-in-a-horse-lease/",
@@ -4463,7 +4849,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0189",
+      "opportunity_id": "provider-opportunity-0201",
       "query": "what does a blanket clause in a horse lease be",
       "type": "improve_existing",
       "target_page": "/leases/what-should-be-included-in-a-horse-lease-agreement/",
@@ -4494,7 +4880,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0161",
+      "opportunity_id": "provider-opportunity-0178",
       "query": "what is a in barn/off property lease horse",
       "type": "differentiate_existing",
       "target_page": "/leases/what-liability-applies-in-a-horse-property-lease/",
@@ -4526,7 +4912,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0127",
+      "opportunity_id": "provider-opportunity-0138",
       "query": "when should a horse lease be made effective? shipping date?",
       "type": "improve_existing",
       "target_page": "/scenario/what-should-be-documented-when-a-lease-horse-is-injured/",
@@ -4557,7 +4943,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0137",
+      "opportunity_id": "provider-opportunity-0151",
       "query": "who pays vet bills under a racehorse lease racing victoria",
       "type": "differentiate_existing",
       "target_page": "/leases/who-pays-vet-bills-in-a-horse-lease/",
@@ -4589,7 +4975,38 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0130",
+      "opportunity_id": "provider-opportunity-0220",
+      "query": "what should a bill of sale include to protect the buyer of a horse",
+      "type": "improve_existing",
+      "target_page": "/faq/what-should-be-included-in-a-horse-bill-of-sale/",
+      "provider_pages": [],
+      "providers": [
+        "bing"
+      ],
+      "metrics": {
+        "clicks": 0,
+        "impressions": 1,
+        "average_position": 3
+      },
+      "active_query_evidence": null,
+      "grounded_competitors": [],
+      "coverage_match_score": 0.583,
+      "confidence": 0.597,
+      "reasons": [
+        "query_matches_existing_coverage"
+      ],
+      "status": "pending_owner_review",
+      "automatic_actions_completed": [
+        "measurement",
+        "classification",
+        "competitor_observation"
+      ],
+      "automatic_approval": false,
+      "automatic_publication": false,
+      "live_page_change_authorized": false
+    },
+    {
+      "opportunity_id": "provider-opportunity-0145",
       "query": "equine activity liability act",
       "type": "differentiate_existing",
       "target_page": "/liability/what-is-the-equine-activity-liability-act/",
@@ -4621,7 +5038,42 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0150",
+      "opportunity_id": "provider-opportunity-0103",
+      "query": "how to write a receipt for a horse",
+      "type": "differentiate_existing",
+      "target_page": "/business/how-to-start-a-horse-retail-business/",
+      "provider_pages": [
+        "/questions/how-to-write-a-horse-bill-of-sale/"
+      ],
+      "providers": [
+        "gsc"
+      ],
+      "metrics": {
+        "clicks": 0,
+        "impressions": 1,
+        "average_position": 14
+      },
+      "active_query_evidence": null,
+      "grounded_competitors": [],
+      "coverage_match_score": 0.571,
+      "confidence": 0.594,
+      "reasons": [
+        "query_matches_existing_coverage",
+        "target_is_in_live_similarity_cluster",
+        "ranking_opportunity"
+      ],
+      "status": "pending_owner_review",
+      "automatic_actions_completed": [
+        "measurement",
+        "classification",
+        "competitor_observation"
+      ],
+      "automatic_approval": false,
+      "automatic_publication": false,
+      "live_page_change_authorized": false
+    },
+    {
+      "opportunity_id": "provider-opportunity-0162",
       "query": "what do i need to do to make my property a boarding barn in suffolk va",
       "type": "improve_existing",
       "target_page": "/boarding/what-legal-documents-do-i-need-to-run-a-boarding-barn/",
@@ -4652,7 +5104,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0187",
+      "opportunity_id": "provider-opportunity-0199",
       "query": "am i liable if someone else rides my horse",
       "type": "new_candidate",
       "target_page": "",
@@ -4681,7 +5133,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0159",
+      "opportunity_id": "provider-opportunity-0176",
       "query": "can a boarding kennel claim ownership and sell  a pet for unpaid services",
       "type": "new_candidate",
       "target_page": "",
@@ -4710,7 +5162,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0178",
+      "opportunity_id": "provider-opportunity-0211",
       "query": "is a horse a trademark",
       "type": "new_candidate",
       "target_page": "",
@@ -4739,7 +5191,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0166",
+      "opportunity_id": "provider-opportunity-0181",
       "query": "what does ny require in an equine bill of sale",
       "type": "new_candidate",
       "target_page": "",
@@ -4768,7 +5220,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0133",
+      "opportunity_id": "provider-opportunity-0150",
       "query": "what happens if a horse is left at a boarding facility without payment",
       "type": "new_candidate",
       "target_page": "",
@@ -4797,7 +5249,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0111",
+      "opportunity_id": "provider-opportunity-0124",
       "query": "what happens if demand letter is ignored",
       "type": "new_candidate",
       "target_page": "/disputes/what-happens-if-i-do-not-respond-to-a-legal-letter/",
@@ -4830,7 +5282,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0167",
+      "opportunity_id": "provider-opportunity-0184",
       "query": "do you need an indemnification clause on a horse oease gareement",
       "type": "new_candidate",
       "target_page": "",
@@ -4859,7 +5311,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0183",
+      "opportunity_id": "provider-opportunity-0204",
       "query": "how to take a horse due to a boarding bill apha",
       "type": "new_candidate",
       "target_page": "",
@@ -4888,7 +5340,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0131",
+      "opportunity_id": "provider-opportunity-0144",
       "query": "does ownership hsve to be proven before a sale of a horse in your possession",
       "type": "new_candidate",
       "target_page": "",
@@ -4917,7 +5369,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0190",
+      "opportunity_id": "provider-opportunity-0202",
       "query": "how does the equine retail business work",
       "type": "new_candidate",
       "target_page": "",
@@ -4946,7 +5398,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0112",
+      "opportunity_id": "provider-opportunity-0126",
       "query": "important inclusions for a horse lease",
       "type": "new_candidate",
       "target_page": "",
@@ -4975,7 +5427,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0175",
+      "opportunity_id": "provider-opportunity-0189",
       "query": "can a barn sell a horse after two months of non payment ohio",
       "type": "new_candidate",
       "target_page": "",
@@ -5004,7 +5456,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0180",
+      "opportunity_id": "provider-opportunity-0206",
       "query": "lefally what do you do about someone not paying board on their horse",
       "type": "new_candidate",
       "target_page": "",
@@ -5033,7 +5485,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0151",
+      "opportunity_id": "provider-opportunity-0165",
       "query": "what forms are required if i board a horse at my barn",
       "type": "new_candidate",
       "target_page": "",
@@ -5062,7 +5514,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0179",
+      "opportunity_id": "provider-opportunity-0205",
       "query": "person dosentnpay thier  horse board what repercutuins do i have",
       "type": "new_candidate",
       "target_page": "",
@@ -5091,7 +5543,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0194",
+      "opportunity_id": "provider-opportunity-0209",
       "query": "what information should you pass on about your lease horse that is just nice for them to know?",
       "type": "new_candidate",
       "target_page": "",
@@ -5120,7 +5572,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0203",
+      "opportunity_id": "provider-opportunity-0216",
       "query": "can a barn owner sell a horse due to nonpayment of board in ohio",
       "type": "new_candidate",
       "target_page": "",
@@ -5149,7 +5601,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0164",
+      "opportunity_id": "provider-opportunity-0177",
       "query": "what would count as an exception to needing a horse lease in writing",
       "type": "new_candidate",
       "target_page": "",
@@ -5178,7 +5630,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0149",
+      "opportunity_id": "provider-opportunity-0167",
       "query": "in barn lease vs part board",
       "type": "new_candidate",
       "target_page": "",
@@ -5207,7 +5659,40 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0184",
+      "opportunity_id": "provider-opportunity-0108",
+      "query": "insurance for horse businesses",
+      "type": "new_candidate",
+      "target_page": "/liability/do-i-need-insurance-for-my-horse-business/",
+      "provider_pages": [
+        "/liability/do-i-need-insurance-for-my-horse-business/"
+      ],
+      "providers": [
+        "gsc"
+      ],
+      "metrics": {
+        "clicks": 0,
+        "impressions": 1,
+        "average_position": 11
+      },
+      "active_query_evidence": null,
+      "grounded_competitors": [],
+      "coverage_match_score": 0.375,
+      "confidence": 0.545,
+      "reasons": [
+        "ranking_opportunity"
+      ],
+      "status": "pending_owner_review",
+      "automatic_actions_completed": [
+        "measurement",
+        "classification",
+        "competitor_observation"
+      ],
+      "automatic_approval": false,
+      "automatic_publication": false,
+      "live_page_change_authorized": false
+    },
+    {
+      "opportunity_id": "provider-opportunity-0197",
       "query": "intellectual property in the horse world example",
       "type": "new_candidate",
       "target_page": "",
@@ -5236,40 +5721,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0102",
-      "query": "leasing a horse contract",
-      "type": "new_candidate",
-      "target_page": "/questions/lease-to-own-horse-contract-agreement/",
-      "provider_pages": [
-        "/questions/lease-to-own-horse-contract-agreement/"
-      ],
-      "providers": [
-        "gsc"
-      ],
-      "metrics": {
-        "clicks": 0,
-        "impressions": 1,
-        "average_position": 97
-      },
-      "active_query_evidence": null,
-      "grounded_competitors": [],
-      "coverage_match_score": 0.375,
-      "confidence": 0.545,
-      "reasons": [
-        "ranking_opportunity"
-      ],
-      "status": "pending_owner_review",
-      "automatic_actions_completed": [
-        "measurement",
-        "classification",
-        "competitor_observation"
-      ],
-      "automatic_approval": false,
-      "automatic_publication": false,
-      "live_page_change_authorized": false
-    },
-    {
-      "opportunity_id": "provider-opportunity-0202",
+      "opportunity_id": "provider-opportunity-0215",
       "query": "can you buy a horse and place them under and llc later",
       "type": "new_candidate",
       "target_page": "",
@@ -5298,7 +5750,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0132",
+      "opportunity_id": "provider-opportunity-0147",
       "query": "if a lease shows a horse and wins who gets the check",
       "type": "new_candidate",
       "target_page": "",
@@ -5328,35 +5780,6 @@
     },
     {
       "opportunity_id": "provider-opportunity-0200",
-      "query": "can a boarding facility keep me from my horse if i owe them money",
-      "type": "new_candidate",
-      "target_page": "",
-      "provider_pages": [],
-      "providers": [
-        "bing"
-      ],
-      "metrics": {
-        "clicks": 0,
-        "impressions": 1,
-        "average_position": 3
-      },
-      "active_query_evidence": null,
-      "grounded_competitors": [],
-      "coverage_match_score": 0.357,
-      "confidence": 0.54,
-      "reasons": [],
-      "status": "pending_owner_review",
-      "automatic_actions_completed": [
-        "measurement",
-        "classification",
-        "competitor_observation"
-      ],
-      "automatic_approval": false,
-      "automatic_publication": false,
-      "live_page_change_authorized": false
-    },
-    {
-      "opportunity_id": "provider-opportunity-0188",
       "query": "purchased a horse that cannot be ridden what is my remedy with the seller",
       "type": "new_candidate",
       "target_page": "",
@@ -5385,7 +5808,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0205",
+      "opportunity_id": "provider-opportunity-0218",
       "query": "• under no circumstances will the horse be released if the payment is delayed",
       "type": "new_candidate",
       "target_page": "",
@@ -5414,7 +5837,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0173",
+      "opportunity_id": "provider-opportunity-0183",
       "query": "do you have horse purcase agreement",
       "type": "new_candidate",
       "target_page": "",
@@ -5443,7 +5866,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0192",
+      "opportunity_id": "provider-opportunity-0193",
       "query": "kentucky law regarding horse purchase agreement",
       "type": "new_candidate",
       "target_page": "",
@@ -5472,7 +5895,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0204",
+      "opportunity_id": "provider-opportunity-0213",
       "query": "legalities of returning a horse",
       "type": "new_candidate",
       "target_page": "",
@@ -5501,7 +5924,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0193",
+      "opportunity_id": "provider-opportunity-0195",
       "query": "person dosentnpay thier horse board what repercutuins do i have to go",
       "type": "new_candidate",
       "target_page": "",
@@ -5530,7 +5953,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0174",
+      "opportunity_id": "provider-opportunity-0188",
       "query": "selling a lame horse at the auction",
       "type": "new_candidate",
       "target_page": "",
@@ -5559,7 +5982,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0171",
+      "opportunity_id": "provider-opportunity-0186",
       "query": "what do i do in pennsylvania a horse has not been paid board on for 3 months on my property",
       "type": "new_candidate",
       "target_page": "",
@@ -5588,7 +6011,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0191",
+      "opportunity_id": "provider-opportunity-0196",
       "query": "what to do if someone does not pay for  there horse being stabled",
       "type": "new_candidate",
       "target_page": "",
@@ -5617,7 +6040,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0126",
+      "opportunity_id": "provider-opportunity-0140",
       "query": "can you sue a horse dealer for selling bad horse and then exchanging for another bad horse?",
       "type": "new_candidate",
       "target_page": "",
@@ -5646,7 +6069,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0124",
+      "opportunity_id": "provider-opportunity-0141",
       "query": "equine lease agreement elements horse identification expenses insurance use termination",
       "type": "new_candidate",
       "target_page": "",
@@ -5675,36 +6098,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0206",
-      "query": "legal advice for horse misrepresented",
-      "type": "new_candidate",
-      "target_page": "",
-      "provider_pages": [],
-      "providers": [
-        "bing"
-      ],
-      "metrics": {
-        "clicks": 0,
-        "impressions": 1,
-        "average_position": 4
-      },
-      "active_query_evidence": null,
-      "grounded_competitors": [],
-      "coverage_match_score": 0.3,
-      "confidence": 0.526,
-      "reasons": [],
-      "status": "pending_owner_review",
-      "automatic_actions_completed": [
-        "measurement",
-        "classification",
-        "competitor_observation"
-      ],
-      "automatic_approval": false,
-      "automatic_publication": false,
-      "live_page_change_authorized": false
-    },
-    {
-      "opportunity_id": "provider-opportunity-0195",
+      "opportunity_id": "provider-opportunity-0198",
       "query": "person dosentnpay in bc thier horse board what repercutuins do i have to go",
       "type": "new_candidate",
       "target_page": "",
@@ -5733,7 +6127,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0186",
+      "opportunity_id": "provider-opportunity-0203",
       "query": "buying a horse in texas, if the horse comes up lame when we recieve it",
       "type": "new_candidate",
       "target_page": "",
@@ -5762,7 +6156,36 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0125",
+      "opportunity_id": "provider-opportunity-0219",
+      "query": "can a boarding facility keep me froom my horses if i owe them money",
+      "type": "new_candidate",
+      "target_page": "",
+      "provider_pages": [],
+      "providers": [
+        "bing"
+      ],
+      "metrics": {
+        "clicks": 0,
+        "impressions": 1,
+        "average_position": 6
+      },
+      "active_query_evidence": null,
+      "grounded_competitors": [],
+      "coverage_match_score": 0.286,
+      "confidence": 0.522,
+      "reasons": [],
+      "status": "pending_owner_review",
+      "automatic_actions_completed": [
+        "measurement",
+        "classification",
+        "competitor_observation"
+      ],
+      "automatic_approval": false,
+      "automatic_publication": false,
+      "live_page_change_authorized": false
+    },
+    {
+      "opportunity_id": "provider-opportunity-0139",
       "query": "horse care products partnership agreement key points",
       "type": "new_candidate",
       "target_page": "",
@@ -5791,7 +6214,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0136",
+      "opportunity_id": "provider-opportunity-0148",
       "query": "does ownership have to be proven before a sale of a horse in your possession if two people tell you they own the horse",
       "type": "new_candidate",
       "target_page": "",
@@ -5820,7 +6243,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0153",
+      "opportunity_id": "provider-opportunity-0164",
       "query": "horse board in bc when is notice due date for payment",
       "type": "new_candidate",
       "target_page": "",
@@ -5849,7 +6272,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0172",
+      "opportunity_id": "provider-opportunity-0187",
       "query": "if a horse is boarded at your farm and the owner no longer pays its monthy board payment at what point is that abandonment",
       "type": "new_candidate",
       "target_page": "",
@@ -5878,7 +6301,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0181",
+      "opportunity_id": "provider-opportunity-0207",
       "query": "who keeps the barn if it’s added on lease property",
       "type": "new_candidate",
       "target_page": "",
@@ -5907,7 +6330,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0170",
+      "opportunity_id": "provider-opportunity-0182",
       "query": "if a client does not pay me for boarding his horese wat can i do ?",
       "type": "new_candidate",
       "target_page": "",
@@ -5936,7 +6359,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0196",
+      "opportunity_id": "provider-opportunity-0192",
       "query": "if i tell someone if they plan to sell a horse in the future im happy to buy them back and they say ok a verbal contractr",
       "type": "new_candidate",
       "target_page": "",
@@ -5965,7 +6388,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0201",
+      "opportunity_id": "provider-opportunity-0214",
       "query": "does an owner leasing a horse absolve the owner from liability when the horse is under the lessee's custody and control in pennsylvania",
       "type": "new_candidate",
       "target_page": "",
@@ -5994,7 +6417,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0147",
+      "opportunity_id": "provider-opportunity-0161",
       "query": "equine legal requirements for barns signs",
       "type": "new_candidate",
       "target_page": "",
@@ -6023,7 +6446,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0148",
+      "opportunity_id": "provider-opportunity-0166",
       "query": "good reasons not to pay board for the last moneh of my horse boarding",
       "type": "new_candidate",
       "target_page": "",
@@ -6052,7 +6475,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0165",
+      "opportunity_id": "provider-opportunity-0173",
       "query": "horse bought at auction ends up lame 55k",
       "type": "new_candidate",
       "target_page": "",
@@ -6081,7 +6504,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0108",
+      "opportunity_id": "provider-opportunity-0120",
       "query": "stalking horse contract",
       "type": "new_candidate",
       "target_page": "/insights/",
@@ -6114,7 +6537,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0169",
+      "opportunity_id": "provider-opportunity-0180",
       "query": "what do i do if a horse is boarded at my facility in the state of massachusetts and the owner hasn’t paid board in 30 days",
       "type": "new_candidate",
       "target_page": "",
@@ -6143,36 +6566,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0207",
-      "query": "does an the lessor of a horse absolve the owner from liability when the horse is under the lessee's custody and control in pennsylvania",
-      "type": "new_candidate",
-      "target_page": "",
-      "provider_pages": [],
-      "providers": [
-        "bing"
-      ],
-      "metrics": {
-        "clicks": 0,
-        "impressions": 1,
-        "average_position": 8
-      },
-      "active_query_evidence": null,
-      "grounded_competitors": [],
-      "coverage_match_score": 0.238,
-      "confidence": 0.511,
-      "reasons": [],
-      "status": "pending_owner_review",
-      "automatic_actions_completed": [
-        "measurement",
-        "classification",
-        "competitor_observation"
-      ],
-      "automatic_approval": false,
-      "automatic_publication": false,
-      "live_page_change_authorized": false
-    },
-    {
-      "opportunity_id": "provider-opportunity-0118",
+      "opportunity_id": "provider-opportunity-0133",
       "query": "factual situations a barn owner or manager might encounter that might have legal consequences.",
       "type": "new_candidate",
       "target_page": "",
@@ -6201,7 +6595,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0157",
+      "opportunity_id": "provider-opportunity-0179",
       "query": "i bought a horse two weeks ago, the owners said they would be there to help me if i stayed at the same barn",
       "type": "new_candidate",
       "target_page": "",
@@ -6230,7 +6624,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0199",
+      "opportunity_id": "provider-opportunity-0221",
       "query": "equine law englisch",
       "type": "new_candidate",
       "target_page": "",
@@ -6259,7 +6653,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0135",
+      "opportunity_id": "provider-opportunity-0149",
       "query": "equine law wise",
       "type": "new_candidate",
       "target_page": "",
@@ -6288,7 +6682,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0197",
+      "opportunity_id": "provider-opportunity-0210",
       "query": "horse legal solutions",
       "type": "new_candidate",
       "target_page": "",
@@ -6317,7 +6711,36 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0182",
+      "opportunity_id": "provider-opportunity-0217",
+      "query": "spell legal horse concern",
+      "type": "new_candidate",
+      "target_page": "",
+      "provider_pages": [],
+      "providers": [
+        "bing"
+      ],
+      "metrics": {
+        "clicks": 0,
+        "impressions": 1,
+        "average_position": 4
+      },
+      "active_query_evidence": null,
+      "grounded_competitors": [],
+      "coverage_match_score": 0.222,
+      "confidence": 0.507,
+      "reasons": [],
+      "status": "pending_owner_review",
+      "automatic_actions_completed": [
+        "measurement",
+        "classification",
+        "competitor_observation"
+      ],
+      "automatic_approval": false,
+      "automatic_publication": false,
+      "live_page_change_authorized": false
+    },
+    {
+      "opportunity_id": "provider-opportunity-0194",
       "query": "can an owner of a horse be liable for injuries caused by the horse who is lent to an independent horse training school and who ahs no monetary connection withhtat school?",
       "type": "new_candidate",
       "target_page": "",
@@ -6346,7 +6769,40 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0160",
+      "opportunity_id": "provider-opportunity-0114",
+      "query": "llc vs trademark",
+      "type": "new_candidate",
+      "target_page": "/compare/trademark-vs-llc-name-horse-business/",
+      "provider_pages": [
+        "/compare/trademark-vs-llc-name-horse-business/"
+      ],
+      "providers": [
+        "gsc"
+      ],
+      "metrics": {
+        "clicks": 0,
+        "impressions": 1,
+        "average_position": 27
+      },
+      "active_query_evidence": null,
+      "grounded_competitors": [],
+      "coverage_match_score": 0.188,
+      "confidence": 0.498,
+      "reasons": [
+        "ranking_opportunity"
+      ],
+      "status": "pending_owner_review",
+      "automatic_actions_completed": [
+        "measurement",
+        "classification",
+        "competitor_observation"
+      ],
+      "automatic_approval": false,
+      "automatic_publication": false,
+      "live_page_change_authorized": false
+    },
+    {
+      "opportunity_id": "provider-opportunity-0174",
       "query": "sold horses, reposscrssing due to non payment.. can i be charged board fir time they had?",
       "type": "new_candidate",
       "target_page": "",
@@ -6375,7 +6831,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0162",
+      "opportunity_id": "provider-opportunity-0172",
       "query": "if a horse sold for over 10k is sold without a bill of sale and person has owned for 30 days and decides they want a refund can they take a legal course of action",
       "type": "new_candidate",
       "target_page": "",
@@ -6404,7 +6860,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0104",
+      "opportunity_id": "provider-opportunity-0116",
       "query": "quels droits à l'image obtient un sponsor dans le sport équestre ?",
       "type": "new_candidate",
       "target_page": "/ip/can-a-sponsor-use-my-image-without-permission/",
@@ -6435,7 +6891,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0152",
+      "opportunity_id": "provider-opportunity-0163",
       "query": "los angeles animal shelter horse owner not paying for boarding gonna be taken away form pdf california",
       "type": "new_candidate",
       "target_page": "",
@@ -6464,7 +6920,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0163",
+      "opportunity_id": "provider-opportunity-0171",
       "query": "are horse brands trademarked",
       "type": "new_candidate",
       "target_page": "",
@@ -6493,7 +6949,71 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0158",
+      "opportunity_id": "provider-opportunity-0109",
+      "query": "just horse riders returns",
+      "type": "new_candidate",
+      "target_page": "/questions/legalities-of-returning-a-horse/",
+      "provider_pages": [
+        "/questions/legalities-of-returning-a-horse/"
+      ],
+      "providers": [
+        "gsc"
+      ],
+      "metrics": {
+        "clicks": 0,
+        "impressions": 1,
+        "average_position": 1
+      },
+      "active_query_evidence": null,
+      "grounded_competitors": [],
+      "coverage_match_score": 0.167,
+      "confidence": 0.493,
+      "reasons": [],
+      "status": "pending_owner_review",
+      "automatic_actions_completed": [
+        "measurement",
+        "classification",
+        "competitor_observation"
+      ],
+      "automatic_approval": false,
+      "automatic_publication": false,
+      "live_page_change_authorized": false
+    },
+    {
+      "opportunity_id": "provider-opportunity-0122",
+      "query": "usef liability insurance",
+      "type": "new_candidate",
+      "target_page": "/hubs/liability-waivers-insurance/",
+      "provider_pages": [
+        "/hubs/liability-waivers-insurance/"
+      ],
+      "providers": [
+        "gsc"
+      ],
+      "metrics": {
+        "clicks": 0,
+        "impressions": 1,
+        "average_position": 48
+      },
+      "active_query_evidence": null,
+      "grounded_competitors": [],
+      "coverage_match_score": 0.167,
+      "confidence": 0.493,
+      "reasons": [
+        "ranking_opportunity"
+      ],
+      "status": "pending_owner_review",
+      "automatic_actions_completed": [
+        "measurement",
+        "classification",
+        "competitor_observation"
+      ],
+      "automatic_approval": false,
+      "automatic_publication": false,
+      "live_page_change_authorized": false
+    },
+    {
+      "opportunity_id": "provider-opportunity-0175",
       "query": "when leasing a horse and the barn staff are respon sible for the lease aggreement as a 3rd party, or agent, and don't own the horse, is it standard to include a lease fee as a percent of lease price the lease price",
       "type": "new_candidate",
       "target_page": "",
@@ -6522,7 +7042,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0115",
+      "opportunity_id": "provider-opportunity-0129",
       "query": "horsed legal",
       "type": "new_candidate",
       "target_page": "",
@@ -6551,7 +7071,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0185",
+      "opportunity_id": "provider-opportunity-0208",
       "query": "kossert horses legal notice",
       "type": "new_candidate",
       "target_page": "",
@@ -6580,7 +7100,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0120",
+      "opportunity_id": "provider-opportunity-0132",
       "query": "provlem with removing field boarder 1 sentence",
       "type": "new_candidate",
       "target_page": "",
@@ -6609,7 +7129,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0119",
+      "opportunity_id": "provider-opportunity-0134",
       "query": "sole proprietorships in horses",
       "type": "new_candidate",
       "target_page": "",
@@ -6638,7 +7158,7 @@
       "live_page_change_authorized": false
     },
     {
-      "opportunity_id": "provider-opportunity-0168",
+      "opportunity_id": "provider-opportunity-0185",
       "query": "equest law",
       "type": "new_candidate",
       "target_page": "",
