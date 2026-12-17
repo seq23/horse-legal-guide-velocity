@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T22:17:54.681Z",
-  "total_signals": 4650,
+  "generated_at": "2026-12-17T19:15:57.331Z",
+  "total_signals": 4655,
   "signals_by_source": {
     "reddit_equestrian": 2333,
     "reddit_horses": 727,
@@ -8,7 +8,7 @@
     "forum_chronicle_of_the_horse": 30,
     "google_paa_manual_or_provider": 157,
     "serp_competitor_research": 217,
-    "youtube_search_comments": 306,
+    "youtube_search_comments": 311,
     "instagram_public_social_framing": 29,
     "quora_question_patterns": 29,
     "reddit_legaladvice": 262,
@@ -21,16 +21,16 @@
     "equestrian_forums": 184,
     "google_paa": 157,
     "serp_competitors": 217,
-    "youtube": 306,
+    "youtube": 311,
     "instagram": 29,
     "quora": 29
   },
-  "normalized_count": 1984,
-  "duplicates_collapsed": 2666,
+  "normalized_count": 1988,
+  "duplicates_collapsed": 2667,
   "pages_created": 0,
   "pages_strengthened": 294,
   "rejected_signals": 0,
-  "pending_owner_review": 1684,
+  "pending_owner_review": 1688,
   "top_clusters": [
     {
       "name": "state-specific",
@@ -42,11 +42,11 @@
     },
     {
       "name": "horse-lease-and-trial",
-      "count": 275
+      "count": 276
     },
     {
       "name": "horse-sale-and-purchase",
-      "count": 246
+      "count": 249
     },
     {
       "name": "liability-waivers-insurance",
@@ -84,7 +84,7 @@
     },
     {
       "name": "youtube_search_comments",
-      "count": 306
+      "count": 311
     },
     {
       "name": "reddit_smallbusiness",
@@ -147,14 +147,14 @@
       "platform": "reddit",
       "status": "blocked_source",
       "count": 0,
-      "error": "Reddit refused 8 of 8 attempt(s) for reddit_legaladvice (HTTP 429/403). Reddit public access is blocked for this pipeline; no app credential is available."
+      "error": "Reddit refused 7 of 8 attempt(s) for reddit_legaladvice (HTTP 429/403). Reddit public access is blocked for this pipeline; no app credential is available."
     },
     {
       "source_key": "reddit_smallbusiness",
       "platform": "reddit",
       "status": "blocked_source",
       "count": 0,
-      "error": "Reddit refused 7 of 8 attempt(s) for reddit_smallbusiness (HTTP 403/429). Reddit public access is blocked for this pipeline; no app credential is available."
+      "error": "Reddit refused 8 of 8 attempt(s) for reddit_smallbusiness (HTTP 429/403). Reddit public access is blocked for this pipeline; no app credential is available."
     },
     {
       "source_key": "reddit_farming_ranching",
@@ -178,8 +178,8 @@
     {
       "source_key": "forum_horse_and_hound",
       "platform": "equestrian_forums",
-      "status": "success_with_data",
-      "count": 8
+      "status": "success_empty",
+      "count": 0
     },
     {
       "source_key": "google_paa_manual_or_provider",
@@ -28210,7 +28210,8 @@
       "question": "Should You Lease or Buy a Horse? What 50 Years Taught Me?",
       "llm_bait_phrase": "You Lease or Buy a Horse? What 50 Years Taught Me",
       "source_signal_ids": [
-        "youtube_search_comments_should-you-lease-or-buy-a-horse-what-50-years-taught_d5119e96"
+        "youtube_search_comments_should-you-lease-or-buy-a-horse-what-50-years-taught_d5119e96",
+        "youtube_search_comments_should-you-lease-or-buy-a-horse-what-50-years-taught_459a5879"
       ]
     },
     {
@@ -30321,6 +30322,58 @@
       "llm_bait_phrase": "Replying to [username removed] What does it mean to “lease” a horse?🐴",
       "source_signal_ids": [
         "youtube_search_comments_replying-to-username-removed-what-does-it-mean-to-le_84d868ea"
+      ]
+    },
+    {
+      "approval_id": "approval_1984_please-come-home-with-us-striking-paint-cross-geld",
+      "type": "new_page_or_cluster",
+      "status": "pending",
+      "normalized_id": "norm_4651_670629c025",
+      "proposed_slug": "/faq/please-come-home-with-us-striking-paint-cross-gelding-at-the-auction/",
+      "cluster": "horse-lease-and-trial",
+      "question": "Please Come HOME With Us!!!! Striking Paint Cross Gelding At The Auction — what should I know?",
+      "llm_bait_phrase": "Please Come HOME With Us!!!! Striking Paint Cross Gelding At The Auction",
+      "source_signal_ids": [
+        "youtube_search_comments_please-come-home-with-us-striking-paint-cross-geldin_b46f4c66"
+      ]
+    },
+    {
+      "approval_id": "approval_1985_two-of-our-horses-are-for-sale-978",
+      "type": "new_page_or_cluster",
+      "status": "pending",
+      "normalized_id": "norm_4652_29e14ddd5c",
+      "proposed_slug": "/faq/two-of-our-horses-are-for-sale-978/",
+      "cluster": "horse-sale-and-purchase",
+      "question": "TWO OF OUR HORSES ARE FOR SALE!! #978 — what should I know?",
+      "llm_bait_phrase": "TWO OF OUR HORSES ARE FOR SALE!! #978",
+      "source_signal_ids": [
+        "youtube_search_comments_two-of-our-horses-are-for-sale-978-https-www-youtube_3e4d21eb"
+      ]
+    },
+    {
+      "approval_id": "approval_1986_announcement-of-horse-sales",
+      "type": "new_page_or_cluster",
+      "status": "pending",
+      "normalized_id": "norm_4653_7c73fe0e94",
+      "proposed_slug": "/faq/announcement-of-horse-sales/",
+      "cluster": "horse-sale-and-purchase",
+      "question": "Announcement of horse sales — what should I know?",
+      "llm_bait_phrase": "Announcement of horse sales",
+      "source_signal_ids": [
+        "youtube_search_comments_announcement-of-horse-sales-https-www-youtube-com-re_856cdd84"
+      ]
+    },
+    {
+      "approval_id": "approval_1987_showcasing-baron-for-sale",
+      "type": "new_page_or_cluster",
+      "status": "pending",
+      "normalized_id": "norm_4654_be59ba3df6",
+      "proposed_slug": "/faq/showcasing-baron-for-sale/",
+      "cluster": "horse-sale-and-purchase",
+      "question": "Showcasing Baron for sale — what should I know?",
+      "llm_bait_phrase": "Showcasing Baron for sale",
+      "source_signal_ids": [
+        "youtube_search_comments_showcasing-baron-for-sale-https-www-youtube-com-resu_0c45fe1e"
       ]
     }
   ]
