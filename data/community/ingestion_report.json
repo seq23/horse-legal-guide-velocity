@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T19:11:31.830Z",
-  "total_signals": 4663,
+  "generated_at": "2026-12-21T22:12:50.715Z",
+  "total_signals": 4668,
   "signals_by_source": {
     "reddit_equestrian": 2333,
     "reddit_horses": 727,
@@ -8,7 +8,7 @@
     "forum_chronicle_of_the_horse": 30,
     "google_paa_manual_or_provider": 157,
     "serp_competitor_research": 217,
-    "youtube_search_comments": 317,
+    "youtube_search_comments": 322,
     "instagram_public_social_framing": 29,
     "quora_question_patterns": 29,
     "reddit_legaladvice": 262,
@@ -21,20 +21,20 @@
     "equestrian_forums": 186,
     "google_paa": 157,
     "serp_competitors": 217,
-    "youtube": 317,
+    "youtube": 322,
     "instagram": 29,
     "quora": 29
   },
-  "normalized_count": 1996,
+  "normalized_count": 2001,
   "duplicates_collapsed": 2667,
   "pages_created": 0,
   "pages_strengthened": 294,
   "rejected_signals": 0,
-  "pending_owner_review": 1696,
+  "pending_owner_review": 1701,
   "top_clusters": [
     {
       "name": "state-specific",
-      "count": 1008
+      "count": 1009
     },
     {
       "name": "boarding-training-and-barn-operations",
@@ -42,11 +42,11 @@
     },
     {
       "name": "horse-lease-and-trial",
-      "count": 276
+      "count": 277
     },
     {
       "name": "horse-sale-and-purchase",
-      "count": 250
+      "count": 253
     },
     {
       "name": "liability-waivers-insurance",
@@ -84,7 +84,7 @@
     },
     {
       "name": "youtube_search_comments",
-      "count": 317
+      "count": 322
     },
     {
       "name": "reddit_smallbusiness",
@@ -154,7 +154,7 @@
       "platform": "reddit",
       "status": "blocked_source",
       "count": 0,
-      "error": "Reddit refused 8 of 8 attempt(s) for reddit_smallbusiness (HTTP 429/403). Reddit public access is blocked for this pipeline; no app credential is available."
+      "error": "Reddit refused 7 of 8 attempt(s) for reddit_smallbusiness (HTTP 429/403). Reddit public access is blocked for this pipeline; no app credential is available."
     },
     {
       "source_key": "reddit_farming_ranching",
@@ -178,8 +178,8 @@
     {
       "source_key": "forum_horse_and_hound",
       "platform": "equestrian_forums",
-      "status": "success_with_data",
-      "count": 8
+      "status": "success_empty",
+      "count": 0
     },
     {
       "source_key": "google_paa_manual_or_provider",
@@ -30478,6 +30478,71 @@
       "llm_bait_phrase": "Nobody Bid on These 3 Horses — 12 Years Later, Black Farmer Made $257,000 Business From Them",
       "source_signal_ids": [
         "youtube_search_comments_nobody-bid-on-these-3-horses-12-years-later-black-fa_a2e6e58f"
+      ]
+    },
+    {
+      "approval_id": "approval_1996_to-write-a-lease-agreement-letter-step-by-step-gui",
+      "type": "new_page_or_cluster",
+      "status": "pending",
+      "normalized_id": "norm_4663_a70fbd7cb9",
+      "proposed_slug": "/faq/to-write-a-lease-agreement-letter-step-by-step-guide-writing-practices/",
+      "cluster": "horse-lease-and-trial",
+      "question": "How To Write A Lease Agreement Letter Step by Step Guide | Writing Practices?",
+      "llm_bait_phrase": "To Write A Lease Agreement Letter Step by Step Guide | Writing Practices",
+      "source_signal_ids": [
+        "youtube_search_comments_how-to-write-a-lease-agreement-letter-step-by-step-g_8e552a5a"
+      ]
+    },
+    {
+      "approval_id": "approval_1997_exploring-loose-horse-sales",
+      "type": "new_page_or_cluster",
+      "status": "pending",
+      "normalized_id": "norm_4664_d21266c663",
+      "proposed_slug": "/faq/exploring-loose-horse-sales/",
+      "cluster": "horse-sale-and-purchase",
+      "question": "Exploring loose horse sales — what should I know?",
+      "llm_bait_phrase": "Exploring loose horse sales",
+      "source_signal_ids": [
+        "youtube_search_comments_exploring-loose-horse-sales-https-www-youtube-com-re_364e9a31"
+      ]
+    },
+    {
+      "approval_id": "approval_1998_inside-the-sale-ring",
+      "type": "new_page_or_cluster",
+      "status": "pending",
+      "normalized_id": "norm_4665_4cf06a02b5",
+      "proposed_slug": "/faq/inside-the-sale-ring/",
+      "cluster": "horse-sale-and-purchase",
+      "question": "Inside the sale ring — what should I know?",
+      "llm_bait_phrase": "Inside the sale ring",
+      "source_signal_ids": [
+        "youtube_search_comments_inside-the-sale-ring-https-www-youtube-com-results-s_2e65ccab"
+      ]
+    },
+    {
+      "approval_id": "approval_1999_types-of-horses",
+      "type": "new_page_or_cluster",
+      "status": "pending",
+      "normalized_id": "norm_4666_a24d239fb1",
+      "proposed_slug": "/faq/types-of-horses/",
+      "cluster": "state-specific",
+      "question": "Types of horses — what should I know?",
+      "llm_bait_phrase": "Types of horses",
+      "source_signal_ids": [
+        "youtube_search_comments_types-of-horses-https-www-youtube-com-results-search_be2194ff"
+      ]
+    },
+    {
+      "approval_id": "approval_2000_hypernova-sells-for-2-million-2026-western-bloodst",
+      "type": "new_page_or_cluster",
+      "status": "pending",
+      "normalized_id": "norm_4667_07cff2e9d9",
+      "proposed_slug": "/faq/hypernova-sells-for-2-million-2026-western-bloodstock-ncha-futurity-2-year-old-sale-sessio/",
+      "cluster": "horse-sale-and-purchase",
+      "question": "Hypernova Sells for $2 Million | 2026 Western Bloodstock NCHA Futurity 2-Year-Old Sale Session III — what should I know?",
+      "llm_bait_phrase": "Hypernova Sells for $2 Million | 2026 Western Bloodstock NCHA Futurity 2-Year-Old Sale Session III",
+      "source_signal_ids": [
+        "youtube_search_comments_hypernova-sells-for-2-million-2026-western-bloodstoc_98cfcea1"
       ]
     }
   ]
