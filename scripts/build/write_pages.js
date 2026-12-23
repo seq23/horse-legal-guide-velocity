@@ -70,6 +70,19 @@ function loadSignalIndexes() {
   return { normBySlug };
 }
 
+// Some stored queries are a title with " — what should I know?" glued on
+// (scripts/community/signal_utils.js), so they read as broken questions. Each
+// one that reaches a page has a written question in question_repairs.json; an
+// unwritten one is left off the page rather than printed.
+const QUESTION_REPAIRS = require('../../data/queries/question_repairs.json');
+const FRAGMENT_TAIL = ' — what should I know?';
+
+function repairQuestion(query) {
+  const q = String(query || '');
+  if (QUESTION_REPAIRS[q]) return QUESTION_REPAIRS[q];
+  return q.endsWith(FRAGMENT_TAIL) ? '' : q;
+}
+
 function querySet(page, norms) {
   const qs = [];
   if (page.primary_query) qs.push(page.primary_query);
@@ -79,7 +92,7 @@ function querySet(page, norms) {
 }
 
 function signalBlock(queries) {
-  const items = queries.slice(0, 5).map((q) => `<li>${esc(q)}</li>`).join('\n');
+  const items = queries.slice(0, 5).map(repairQuestion).filter(Boolean).map((q) => `<li>${esc(q)}</li>`).join('\n');
   return `<section class="signal-block">
   <span class="eyebrow">Why we wrote this</span>
   <h2>Questions horse owners ask about this</h2>
@@ -114,12 +127,14 @@ function accordion(items, title) {
 
 function faqItems(page, queries) {
   const q = queries.length ? queries : [page.title];
+  // Repaired after the cap, and filtered after the answers are chosen: leaving a
+  // fragment off never pulls a later question on or rewrites another's answer.
   return q.slice(0, 5).map((question, idx) => ({
-    question,
+    question: repairQuestion(question),
     answer: idx === 0
       ? `Start with the documents, dates, messages, payment trail, and the state where the horse-related activity happened. The answer usually depends on those facts, not on a generic rule pulled from another situation.`
       : `Look at the exact agreement, who had control, what changed, and whether the written record matches what each side says happened.`
-  }));
+  })).filter((item) => item.question);
 }
 
 // The "Bottom-line decision", "Best fit / worst fit" and "Practical verdict"
@@ -277,4 +292,4 @@ ${routingBlock()}`;
   return results;
 }
 
-module.exports = { writeApprovedPages, SHARED_CHECKLIST };
+module.exports = { writeApprovedPages, SHARED_CHECKLIST, faqItems };

@@ -5,7 +5,7 @@ const { loadPageTargets } = require('../lib/load_query_targets');
 const { renderIndex, renderPolicyPage, renderAboutPage } = require('../lib/render_page');
 const { writeApprovedPages } = require('./write_pages');
 const { writeReferencePages } = require('./write_reference_pages');
-const { writeHubPages } = require('./write_hubs');
+const { writeHubPages, linkHubArticles } = require('./write_hubs');
 const { writeSitemaps } = require('./write_sitemaps');
 const { foldQuestionPages } = require('../search_loop/fold_question_pages');
 const { writeLlmsTxt } = require('./write_feeds');
@@ -165,7 +165,7 @@ function main() {
   writePublicIndexes(distDir, approvedPages, clusters, candidates);
   generateAnswerSurfaceReports();
   generateRecommendationReports();
-  writeEditorialPages(distDir);
+  linkHubArticles(distDir, clusters, writeEditorialPages(distDir));
   // Search-loop question pages (hidden: no nav, no hub). Before writeSitemaps so
   // served pages reach the sitemap and IndexNow and held pages do not.
   foldQuestionPages(distDir);
