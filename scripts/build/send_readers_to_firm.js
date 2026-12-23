@@ -29,10 +29,12 @@ const BOX = `<aside class="${BOX_CLASS}" aria-label="Attorney advertising"><p cl
 
 const INTERNAL = new Set(['admin', 'agency']);
 
-/** 'article', 'hub' or null. `rel` is the path under dist, with / separators. */
+/** 'article', 'hub', 'list' or null. `rel` is the path under dist, with / separators. */
 function pageKind(rel, html) {
   const parts = rel.split('/');
   if (INTERNAL.has(parts[0]) || parts[parts.length - 1] !== 'index.html') return null;
+  // The one topic list page that has no short answer of its own.
+  if (rel === 'authority/index.html') return 'list';
   if (/<[^>]+data-answer-summary="true"/.test(html)) return parts[0] === 'hubs' ? 'hub' : 'article';
   if ((parts[0] === 'questions' || parts[0] === 'guides') && parts.length === 3) return 'article';
   return null;

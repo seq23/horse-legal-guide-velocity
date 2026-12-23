@@ -6,6 +6,44 @@ const { fitDescription } = require('../lib/meta_text');
 function clean(v) { return String(v || '').replace(/\s+/g, ' ').trim(); }
 const { breadcrumbNav, pickSiblings, rotate, siblingBlock, wayfindingNav } = require('../lib/site_navigation');
 const { plainQuestion } = require('../lib/answer_shape');
+// The six topic hubs people search for: their description, opening answer,
+// the sentence that leads into the consultation box, and the related topics.
+// Every answer sentence is taken from a page already published on this site.
+const HUB_COPY = require('../../data/queries/hub_copy.json');
+const ARTICLES_SLOT = '<!--published-articles-->';
+
+/**
+ * Runs after the editorial writer, which alone decides what is published: each
+ * hub lists the published articles filed under its topic, or nothing.
+ */
+function linkHubArticles(distDir, clusters, live) {
+  for (const cluster of clusters) {
+    const file = path.join(distDir, cluster.slug.replace(/^\//, ''), 'index.html');
+    const mine = HUB_COPY[cluster.cluster] ? live.filter((e) => e.source_cluster === cluster.cluster) : [];
+    const block = mine.length
+      ? `<section class="hub-articles">\n  <h2>Published articles</h2>\n  <ul>${mine.map((e) => `<li><a href="${e.live_slug}">${escapeHtml(e.title)}</a></li>`).join('\n')}</ul>\n</section>`
+      : '';
+    fs.writeFileSync(file, fs.readFileSync(file, 'utf8').replace(ARTICLES_SLOT, () => block));
+  }
+}
+
+function escapeHtml(v) {
+  return String(v).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+}
+
+function openingAnswer(cluster, clusterPages) {
+  const copy = HUB_COPY[cluster.cluster];
+  if (!copy) return renderQuickAnswer(hubDescription(cluster, clusterPages));
+  return renderQuickAnswer(copy.answer).replace('</section>', `<p class="firm-lead">${escapeHtml(copy.lead)}</p></section>`);
+}
+
+function relatedTopics(cluster, clusters) {
+  const items = ((HUB_COPY[cluster.cluster] || {}).related || [])
+    .map((id) => clusters.find((c) => c.cluster === id))
+    .filter(Boolean)
+    .map((c) => `<li><a href="${c.slug}">${escapeHtml(c.title || titleize(c.cluster))}</a></li>`);
+  return items.length ? `<section class="hub-related">\n  <h2>Related topics</h2>\n  <ul>${items.join('\n')}</ul>\n</section>` : '';
+}
 
 function ensureDir(dirPath) {
   fs.mkdirSync(dirPath, { recursive: true });
@@ -54,18 +92,19 @@ function writeHubPages(distDir, clusters, approvedPages) {
     const targetDir = path.join(distDir, cluster.slug.replace(/^\//, ''));
     ensureDir(targetDir);
     const list = clusterPages.map((page) => `<li><a href="${page.slug}">${page.title}</a></li>`).join('\n');
+    const copy = HUB_COPY[cluster.cluster] || {};
     let body = `
 ${breadcrumbNav(cluster.slug, cluster.title || titleize(cluster.cluster))}
 <header class="content-header">
   <h1>${cluster.title || titleize(cluster.cluster)}</h1>
   <p class="muted">The main guides on ${cluster.title || titleize(cluster.cluster)}, from broad questions to more specific ones.</p>
 </header>
-${renderQuickAnswer(hubDescription(cluster, clusterPages))}
+${openingAnswer(cluster, clusterPages)}
 <section>
   <h2>Guides in this section</h2>
   <ul>${list}</ul>
 </section>
-<section>
+${HUB_COPY[cluster.cluster] ? `${ARTICLES_SLOT}\n${relatedTopics(cluster, clusters)}\n` : ''}<section>
   <h2>Why these pages sit together</h2>
   <p>Horse Legal Guide groups common horse questions by topic so people can understand the landscape before a problem gets more expensive or more personal. <strong>Wise Covington</strong> approaches these issues as a law firm built for the horse world, not as a generic legal brand.</p>
   <p>People rarely arrive with the whole legal map in mind. They arrive with one urgent question. Reading the questions that tend to travel together shows what else may belong nearby.</p>
@@ -92,10 +131,10 @@ ${referralNote()}`;
       ? `${body.slice(0, routingIdx)}${wayfinding}\n${block}\n${body.slice(routingIdx)}`
       : `${body}${wayfinding}\n${block}`;
     const html = renderLayout({
-      title: `${cluster.title || titleize(cluster.cluster)}: Equine Legal Questions`,
+      title: copy.title || `${cluster.title || titleize(cluster.cluster)}: Equine Legal Questions`,
       // Was "Hub page for <title> questions." (41-60 characters). Built from
       // this hub's own pages so each hub describes what it actually holds.
-      description: hubDescription(cluster, clusterPages),
+      description: copy.description || hubDescription(cluster, clusterPages),
       url: cluster.slug,
       body,
       schemaType: 'Article'
@@ -104,4 +143,4 @@ ${referralNote()}`;
   }
 }
 
-module.exports = { writeHubPages };
+module.exports = { writeHubPages, linkHubArticles, HUB_COPY };
