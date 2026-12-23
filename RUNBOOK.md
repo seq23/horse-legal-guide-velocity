@@ -174,11 +174,19 @@ address (`<hash>.horse-legal-guide-velocity.pages.dev`), which is not redirected
 - **Sitemap `<lastmod>`** hashes only each page's `<main>` content (`pageContentHash` in `scripts/lib/lastmod_ledger.js`), so a site-wide head/metadata change does not re-date every URL.
 - **IndexNow:** the key in `indexnow.txt` is served at `/<key>.txt` and `/indexnow.txt`. On every push to `main`, `validate.yml`'s `indexnow-after-deploy` job waits for the Cloudflare Pages check on that commit, confirms the live key file, and posts every live sitemap URL to `https://api.indexnow.org/indexnow` (`scripts/indexing/ping_indexnow_after_deploy.mjs`; `--dry-run` skips the wait and the POST). A 429 prints `NAMED_STOP: INDEXNOW_RATE_LIMITED`.
 
+## What needs client approval (owner's rule, 23 Dec 2026)
+
+Her words: "horse articles must be approved by the clients before they go on the site. i created a lane for hidden things not in the NAV for seo aeo geo". Then: "if its already been out then feel free to make small adj".
+
+- **New articles:** never go on the site until the clients approve them through `/admin/`.
+- **Articles already on the site:** small adjustments and fixes may ship without asking. A rewrite, or a change to what an article advises, goes back to the clients.
+- **Hidden lane:** search pages under `/questions/`, kept out of the nav, hubs and section indexes, publish and improve without client approval.
+
 ## Search loop: hidden question pages (added 2026-11-01)
 
 The shared search growth engine (`seq23/search-loop@v1`, config `search-loop.config.json`, caller `.github/workflows/search-loop.yml`, daily) finds easy equine-law searches and publishes one gated page per search under `/questions/<slug>/`. Owner rulings, 1 Nov 2026:
 
-- **Hidden pages.** Question pages are never in the nav, a hub or a section index. They are reached only through a "Related questions" block placed on up to two relevant existing pages, the sitemap and IndexNow. Menu pages need client approval and are never edited (`menu_pages_need_approval`).
+- **Hidden pages.** Question pages are never in the nav, a hub or a section index. They are reached only through a "Related questions" block placed on up to two relevant existing pages, the sitemap and IndexNow. New menu pages need client approval, and the search loop never edits a menu page (`menu_pages_need_approval`); small fixes by a person or builder follow the section above.
 - **Off-menu pages publish without client approval**; the old "frozen until the query has a Search Console number" rule is off (`data/system/config.json` `search_publishing_freeze: false`).
 - **Legal gate.** `scripts/search_loop/fold_question_pages.js` serves a question page only if the engine ledger (`data/search-loop/pages.json`) lists it live, it carries the site footer disclaimer, and it has none of `data/system/compliance_rules.json`'s forbidden phrases and no best/top/expert wording. A page that fails is held (not served, never linked) and listed in `data/search-loop/legal-holds.json`.
 - **How it fits this generated site:** the run builds the site and mirrors the built pages to their routes (`scripts/search_loop/mirror_site.js`, temporary, protected) so the engine sees the whole site; the fold step copies the pages into `dist/` during `npm run build`; `.github/scripts/search_loop_commit.sh` commits the engine's files, rebuilds `dist/` on the newest `main` and pushes.
