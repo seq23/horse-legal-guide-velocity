@@ -69,11 +69,12 @@ test('every link to the firm is tagged with the page it was on', () => {
       if (href.startsWith('mailto:')) continue;
       links += 1;
       const url = new URL(href.replace(/&amp;/g, '&'));
+      const page = rel.replace(/(index)?\.html$/, '').split('/').filter(Boolean).pop() || 'home';
       // wisecovington.com without www redirects and drops the tag, so it must be www.
       if (url.hostname !== 'www.wisecovington.com'
         || url.searchParams.get('utm_source') !== 'horselegalguide'
         || url.searchParams.get('utm_medium') !== 'referral'
-        || url.searchParams.get('utm_campaign') !== firm.campaignFor(rel)) wrong.push(`${rel} ${href}`);
+        || url.searchParams.get('utm_campaign') !== page) wrong.push(`${rel} ${href}`);
     }
   }
   assert.ok(links >= 1500, `only ${links} links to the firm found`);
@@ -112,4 +113,9 @@ test('the box does not stand in for the link that ends the page', () => {
   assert.equal(boxes(noEndLink).length, 1);
   const out = run(noEndLink);
   assert.notEqual(out.status, 0, 'a page whose only contact link is the box must fail');
+});
+
+test('question pages keep a side gutter on a phone', () => {
+  // They have no .page-shell wrapper; without this rule their text touched the screen edge.
+  assert.match(fs.readFileSync(path.join(DIST, 'assets/questions.css'), 'utf8'), /body>main\{[^}]*padding-left:16px;padding-right:16px\}/);
 });
