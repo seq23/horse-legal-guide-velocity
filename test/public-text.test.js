@@ -39,6 +39,42 @@ test('no built page shows garbled text', () => {
 
 test('a wrapped or bare question reads as one question', () => {
   const page = { page_type: 'state', title: 'Do I Need Warning Signs in North Carolina?', primary_query: 'What equine legal issues should someone consider in Do I Need Warning Signs in North Carolina?' };
-  assert.match(quickAnswerForPage(page), /^Short answer: Do I Need Warning Signs in North Carolina\? Vibe or horse-world custom alone rarely answers that\. Start with/);
+  assert.match(quickAnswerForPage(page), /^Short answer: Do I Need Warning Signs in North Carolina\? Custom or a verbal understanding alone usually does not settle this\. /);
   assert.equal(plainQuestion('What equine legal issues should someone consider in boarding contracts?'), 'What equine legal issues should someone consider in boarding contracts?');
+});
+
+// Words written about the site that reached the people reading it. Read with the
+// tags taken out: a tag in the middle of a phrase hides it from a raw search.
+const BUILDER_TALK = [
+  [/Short answer: This (?:question|topic)/i, 'the title swapped for "This question"'],
+  [/\bthis topic\b/i, 'the title swapped for "this topic"', /^questions\//],
+  [/\bvibe or\b/i, 'the "Vibe or" sentence'],
+  [/reference (?:surface|index)/i, '"reference surface"'],
+  [/published (?:surfaces|pages filed)/i, '"published surfaces"'],
+  [/rest of this cluster|belongs to the [^.]{0,200}cluster/i, '"cluster"'],
+  [/fan[- ]out/i, '"fan-out"'],
+  [/ingestion queue|approved for content|pages strengthened/i, 'the build queue summary'],
+  [/\bState Specific\b/, 'a folder name used as a label'],
+  [/signal[- ](?:driven|reference|backed|mix|source)|traceability|query universe|source lane|clean extraction/i, 'notes about how the page was built'],
+  [/(?:citation|editorial) surface|useful insight should/i, 'house phrases for the site itself'],
+  [/the clusters|pages in this cluster|broader cluster/i, '"cluster"'],
+  [/publishing mode|draft for manual review|publish here only|owner approval and on|canonical firm site/i, 'the publishing rules'],
+];
+const readerText = (s) => visible(s).replace(/<style[\s\S]*?<\/style>/g, ' ').replace(/\s+/g, ' ');
+
+test('the builder-talk check sees a phrase that tags split', () => {
+  const split = '<p>Short answer: <strong>This</strong>\n <em>question</em> Apparel Business?</p><p>rest of <a href="/x/">this cluster</a></p>';
+  assert.equal(BUILDER_TALK.filter(([rx]) => rx.test(readerText(split))).length, 2);
+});
+
+test('no built page shows builder talk or a stand-in for its title', () => {
+  const files = builtFiles(DIST).filter((f) => f.endsWith('.html') && !/^(?:admin|agency)\//.test(path.relative(DIST, f)));
+  assert.ok(files.length >= 300, `only ${files.length} public pages read; run npm run build first`);
+  const bad = new Map();
+  for (const f of files) {
+    const text = readerText(fs.readFileSync(f, 'utf8'));
+    const rel = path.relative(DIST, f);
+    for (const [rx, why, skip] of BUILDER_TALK) if (!skip?.test(rel) && rx.test(text)) bad.set(why, [...(bad.get(why) || []), rel]);
+  }
+  assert.deepStrictEqual([...bad].map(([why, list]) => `${list.length} pages: ${why}, e.g. ${list[0]}`), []);
 });

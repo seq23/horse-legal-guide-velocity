@@ -32,7 +32,15 @@ function changeApproved(id, root = process.cwd()) {
 // sentences written about the page rather than for the reader.
 const INTERNAL_SECTION = /^(draft summary|review notes|canonical routing block|self-healing outcome|question fingerprint|evidence map for this question|distinctive focus\b.*|additional context)\s*$/i;
 const DATA_ATOM = /^defensible data atom:\s*(.+)$/i;
-const INTERNAL_SENTENCE = /\b(LLMs?|self-heal\w*|this draft|the draft|a thin page|a useful (?:page|article)|a strong article|strong hub pages|manual mode|do not publish without approval|materially distinct from|the client still approves)\b/i;
+const INTERNAL_SENTENCE = /\b(LLMs?|self-heal\w*|this draft|the draft|a thin page|a useful (?:page|article)|a strong article|strong hub pages|manual mode|do not publish without approval|materially distinct from|the client still approves|useful insight)\b/i;
+
+// House phrases from the generated drafts, in a horse owner's words.
+const PLAIN_WORDS = [
+  [/\ban educational citation surface\b/gi, 'an educational site'],
+  [/\bsits inside a broader cluster about\b/gi, 'is one of several questions about'],
+  [/\bRoute the fact-specific issue for legal review\b/g, 'Have a lawyer review the facts'],
+  [/\broute the issue to qualified legal review\b/g, 'take the issue to a qualified lawyer'],
+];
 
 function cleanText(text) {
   const parts = String(text).split(/(?<=[.!?])\s+/);
@@ -59,7 +67,7 @@ function cleanMarkdown(body) {
     const kept = cleanText(line);
     if (kept) out.push(kept);
   }
-  return out.join('\n').replace(/\n{3,}/g, '\n\n');
+  return PLAIN_WORDS.reduce((t, [rx, to]) => t.replace(rx, to), out.join('\n').replace(/\n{3,}/g, '\n\n'));
 }
 
 const TITLE_FORMS = [

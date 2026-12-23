@@ -102,6 +102,7 @@ test('the box does not stand in for the link that ends the page', () => {
     fs.mkdirSync(path.join(tmp, 'dist/x'), { recursive: true });
     fs.mkdirSync(path.join(tmp, 'data/site_changes'), { recursive: true });
     fs.copyFileSync(path.join(ROOT, 'data/site_changes/queue.json'), path.join(tmp, 'data/site_changes/queue.json'));
+    fs.copyFileSync(path.join(ROOT, 'search-loop.config.json'), path.join(tmp, 'search-loop.config.json'));
     fs.writeFileSync(path.join(tmp, 'dist/x/index.html'), html);
     const out = spawnSync(process.execPath, [path.join(ROOT, '_ops/validators/validate_footer_links.js')], { cwd: tmp, encoding: 'utf8' });
     fs.rmSync(tmp, { recursive: true, force: true });
@@ -113,6 +114,7 @@ test('the box does not stand in for the link that ends the page', () => {
   assert.equal(boxes(noEndLink).length, 1);
   const out = run(noEndLink);
   assert.notEqual(out.status, 0, 'a page whose only contact link is the box must fail');
+  assert.match(out.stdout + out.stderr, /x\/index\.html/, 'it must fail for that page, not for a missing file');
 });
 
 test('question pages keep a side gutter on a phone', () => {

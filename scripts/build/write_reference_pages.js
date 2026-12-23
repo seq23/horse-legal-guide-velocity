@@ -5,7 +5,7 @@ const { fitDescription, withSubject } = require('../lib/meta_text');
 const { renderModule, quickAnswerForPage, plainQuestion } = require('../lib/answer_shape');
 const { validatePostRenderPage } = require('./validate_page_contract_post_render');
 const { findManifest, loadPatchForManifest, loadPatchForSlug, applyZoneOperations } = require('../lib/page_patch_utils');
-const { breadcrumbNav, pickSiblings, rotate, siblingBlock, wayfindingNav } = require('../lib/site_navigation');
+const { breadcrumbNav, clusterHub, pickSiblings, rotate, siblingBlock, wayfindingNav } = require('../lib/site_navigation');
 function ensureDir(p){fs.mkdirSync(p,{recursive:true});}
 function esc(v){return String(v||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
 function slugify(v){return String(v||'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');}
@@ -22,7 +22,7 @@ function writeJson(file,data){ensureDir(path.dirname(file));fs.writeFileSync(fil
 function resetDir(p){fs.rmSync(p,{recursive:true,force:true});fs.mkdirSync(p,{recursive:true});}
 function buildReferenceBundle(refDir,candidates,context,options={}){
   resetDir(refDir);
-  const {rawById,targetBySlug}=context;
+  const {targetBySlug}=context;
   const master=[], trace=[], clusterMap=new Map(), results=[];
   // Reference surfaces filed by the cluster their own candidate record carries,
   // so a reference page can link the rest of its cluster. Before this a
@@ -47,8 +47,6 @@ function buildReferenceBundle(refDir,candidates,context,options={}){
   const llmLines=['# Horse Legal Guide — Signal Reference Layer','','Purpose: map public question patterns to original educational pages. No full user posts, private messages, usernames, or copied threads are stored here.',''];
   for(const candidate of candidates){
     const slug=referenceSlug(candidate), target=targetBySlug.get(candidate.mapped_slug)||{};
-    const rawSignals=(candidate.source_signal_ids||[]).map(id=>rawById.get(id)).filter(Boolean);
-    const sourceKeys=unique(rawSignals.map(s=>s.source_key));
     const targetUrl=candidate.mapped_slug||target.slug||'/';
     const cluster=candidate.cluster||target.cluster||'general';
     const query=plainQuestion(candidate.query||candidate.raw_phrasing||target.primary_query||slug.replace(/-/g,' '));
@@ -64,28 +62,27 @@ function buildReferenceBundle(refDir,candidates,context,options={}){
       const answerShape = renderModule(pageModel);
       let body=`
 ${breadcrumbNav(`/reference/${slug}/`, entry.primary_query)}
-<header class="content-header"><span class="eyebrow">Reference surface</span><h1>${esc(entry.primary_query)}</h1><p class="muted">This is a crawlable signal-reference page. It maps one public question pattern to an original educational page without exposing raw user posts.</p></header>
+<header class="content-header"><span class="eyebrow">Related question</span><h1>${esc(entry.primary_query)}</h1><p class="muted">A short answer to a question horse owners ask, with a link to the full guide.</p></header>
 <section class="quick-answer-block" data-answer-summary="true" data-editable-zone="quick_answer_block"><h2>Quick answer</h2><p><strong>${esc(quickAnswerForPage(pageModel))}</strong></p></section>
 ${answerShape.html.replace('<section class="answer-shape-module"', '<section class="answer-shape-module" data-editable-zone="top_answer_module"')}
 <section data-editable-zone="faq_block"><h2>Question</h2><p>${esc(entry.primary_query)}</p></section>
-<section><h2>Answer route</h2><p>This question is routed to <a href="${esc(targetUrl)}">${esc(target.title||targetUrl)}</a>, where the full educational explanation lives.</p></section>
-<section><h2>Cluster</h2><p>${esc(cluster.replace(/-/g,' '))}</p></section>
-<section><h2>Traceability</h2><p>Source lane count: ${esc(String(sourceKeys.length||1))}. Storage policy: metadata and short excerpt only. Full threads, usernames, private messages, and copied comments are not stored or published.</p></section>
-<section><h2>Clean extraction answer</h2><p>${pageModel.page_type==='scenario' ? 'Treat this like a triage problem first: identify the controlling document, the timeline, what changed hands, the immediate risk, and the state-specific rule before you decide what to do next.' : 'For this type of horse-world legal question, the useful starting point is to identify the agreement, timeline, money or care exchange, documents, state-specific context, and what each side has already said in writing.'}</p></section>
-<nav data-editable-zone="routing_block"><p><a href="/reference/">Reference index</a> · <a href="${esc(targetUrl)}">Mapped page</a> · <a href="/coverage/">Coverage map</a></p></nav>
+<section><h2>Read the full guide</h2><p>The full explanation is in <a href="${esc(targetUrl)}">${esc(target.title||targetUrl)}</a>.</p></section>
+<section><h2>Topic</h2><p><a href="${esc(clusterHub(cluster).slug)}">${esc(clusterHub(cluster).title)}</a></p></section>
+<section><h2>Where to start</h2><p>${pageModel.page_type==='scenario' ? 'Treat this like a triage problem first: identify the controlling document, the timeline, what changed hands, the immediate risk, and the state-specific rule before you decide what to do next.' : 'For this type of horse-world legal question, the useful starting point is to identify the agreement, timeline, money or care exchange, documents, state-specific context, and what each side has already said in writing.'}</p></section>
+<nav data-editable-zone="routing_block"><p><a href="/reference/">More questions</a> · <a href="${esc(targetUrl)}">Full guide</a> · <a href="/coverage/">All topics</a></p></nav>
 ${wayfindingNav(cluster)}`;
       body = applyPersistedPatchIfPresent(pageModel, body);
       // Measured after patching, and only enough to reach the standard: the
-      // rest of this cluster's reference surfaces first, then the approved
+      // other short answers in the same topic first, then the approved
       // educational pages in the same cluster, then the other topic hubs.
       const topUp = pickSiblings(body, `/reference/${slug}/`, [
-        ...rotate(referenceByCluster.get(cluster) || [], slug).map((r) => ({ ...r, why: 'reference surface' })),
-        ...rotate(approvedByCluster.get(cluster) || [], slug).map((r) => ({ ...r, why: 'educational page' })),
-        ...allHubs.filter((h) => h.cluster !== cluster).map((h) => ({ slug: h.slug, title: h.title || h.cluster, why: 'topic hub' })),
+        ...rotate(referenceByCluster.get(cluster) || [], slug),
+        ...rotate(approvedByCluster.get(cluster) || [], slug),
+        ...allHubs.filter((h) => h.cluster !== cluster).map((h) => ({ slug: h.slug, title: h.title || h.cluster })),
       ]);
       body += `\n${siblingBlock({
-        heading: 'The rest of this cluster',
-        intro: `Other published surfaces filed under ${cluster.replace(/-/g, ' ')}, and the neighbouring topic hubs.`,
+        heading: `More on ${clusterHub(cluster).title}`,
+        intro: 'Related questions, and other topics on the site.',
         items: topUp,
       })}`;
       // A reference surface renders its mapped page's own answer and says the
@@ -95,7 +92,7 @@ ${wayfindingNav(cluster)}`;
       // and both claimed to be canonical.
       const description=fitDescription([
         withSubject(entry.primary_query, quickAnswerForPage(pageModel)),
-        `Reference question filed under ${cluster.replace(/-/g,' ')} on Horse Legal Guide.`
+        `A question from our ${clusterHub(cluster).title} pages on Horse Legal Guide.`
       ], `/reference/${slug}/`);
       // The <title> is the mapped page's own title: this page is its copy, and
       // the raw query patterns ran to 115 characters ("How should someone
@@ -118,8 +115,8 @@ ${wayfindingNav(cluster)}`;
   return results;
 }
 function writeReferencePages(distDir,candidates){
-  const raw=readJson('data/community/raw_signals.json',[]), targets=readJson('data/queries/page_targets.json',[]);
-  const context={rawById:new Map(raw.map(s=>[s.signal_id,s])),targetBySlug:new Map(targets.map(t=>[t.slug,t]))};
+  const targets=readJson('data/queries/page_targets.json',[]);
+  const context={targetBySlug:new Map(targets.map(t=>[t.slug,t]))};
   const results = buildReferenceBundle(path.join(distDir,'reference'),candidates,context,{writeHtml:true});
   buildReferenceBundle(path.resolve(process.cwd(),'reference'),candidates,context,{writeHtml:false});
   return results;

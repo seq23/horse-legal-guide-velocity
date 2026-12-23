@@ -7,7 +7,7 @@ const { loadPageContent } = require('../lib/content_loader');
 const { renderModule, comparisonSides, quickAnswerForPage, plainQuestion } = require('../lib/answer_shape');
 const { validatePostRenderPage } = require('./validate_page_contract_post_render');
 const { findManifest, loadPatchForManifest, loadPatchForSlug, applyZoneOperations } = require('../lib/page_patch_utils');
-const { breadcrumbNav, pickSiblings, rotate, siblingBlock, wayfindingNav } = require('../lib/site_navigation');
+const { breadcrumbNav, clusterHub, pickSiblings, rotate, siblingBlock, wayfindingNav } = require('../lib/site_navigation');
 
 function ensureDir(dirPath) { fs.mkdirSync(dirPath, { recursive: true }); }
 function esc(value) { return String(value || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
@@ -32,7 +32,7 @@ function formatRelatedLinks(relatedPages = [], fallbackPages = []) {
     if (!alt) return `<li>${esc(item)}</li>`;
     return `<li><a href="${esc(alt[2])}">${esc(alt[1])}</a></li>`;
   }).join('\n');
-  return `<section data-editable-zone="related_links_block"><h2>Related pages in this cluster</h2><ul>${items}</ul></section>`;
+  return `<section data-editable-zone="related_links_block"><h2>Related pages</h2><ul>${items}</ul></section>`;
 }
 
 function clusterContext(cluster) {
@@ -60,16 +60,14 @@ function applyPersistedPatchIfPresent(page, html) {
 }
 
 function loadSignalIndexes() {
-  const raw = readJson('data/community/raw_signals.json', []);
   const normalized = readJson('data/community/normalized_signals.json', []);
-  const rawById = new Map(raw.map((s) => [s.signal_id, s]));
   const normBySlug = new Map();
   for (const n of normalized) {
     if (!n.mapped_slug) continue;
     if (!normBySlug.has(n.mapped_slug)) normBySlug.set(n.mapped_slug, []);
     normBySlug.get(n.mapped_slug).push(n);
   }
-  return { rawById, normBySlug };
+  return { normBySlug };
 }
 
 function querySet(page, norms) {
@@ -80,15 +78,13 @@ function querySet(page, norms) {
   return unique(qs).slice(0, 7);
 }
 
-function signalBlock(page, queries, rawSignals) {
-  const sourceCount = unique(rawSignals.map((s) => s.source_key)).length;
+function signalBlock(queries) {
   const items = queries.slice(0, 5).map((q) => `<li>${esc(q)}</li>`).join('\n');
   return `<section class="signal-block">
-  <span class="eyebrow">Signal-driven page</span>
-  <h2>Real question patterns this page is built around</h2>
-  <p>This page is mapped to ${esc(page.cluster || 'general')} and is written around public question-pattern metadata, not copied posts or private messages.</p>
+  <span class="eyebrow">Why we wrote this</span>
+  <h2>Questions horse owners ask about this</h2>
+  <p>We wrote this page around questions horse owners ask in public. We do not copy anyone's post or private message.</p>
   <ul>${items}</ul>
-  <p class="muted">Traceability: ${esc(String(rawSignals.length))} source signal${rawSignals.length === 1 ? '' : 's'} across ${esc(String(sourceCount || 1))} approved source lane${sourceCount === 1 ? '' : 's'}.</p>
 </section>`;
 }
 
@@ -116,13 +112,13 @@ function accordion(items, title) {
   return `<section class="accordion-section faq-accordion" data-accordion="true" data-accordion-purpose="faq-only" data-editable-zone="faq_block"><h2>${esc(title)}</h2>${details}</section>`;
 }
 
-function faqItems(page, queries, clusterPhrase) {
+function faqItems(page, queries) {
   const q = queries.length ? queries : [page.title];
   return q.slice(0, 5).map((question, idx) => ({
     question,
     answer: idx === 0
       ? `Start with the documents, dates, messages, payment trail, and the state where the horse-related activity happened. The answer usually depends on those facts, not on a generic rule pulled from another situation.`
-      : `This question belongs to the ${clusterPhrase} cluster. The useful move is to identify the exact agreement, who had control, what changed, and whether the written record matches what each side says happened.`
+      : `Look at the exact agreement, who had control, what changed, and whether the written record matches what each side says happened.`
   }));
 }
 
@@ -181,7 +177,7 @@ function otherHubs(cluster) {
 
 function writeApprovedPages(distDir, approvedPages) {
   const referenceByCluster = loadReferenceByCluster();
-  const { rawById, normBySlug } = loadSignalIndexes();
+  const { normBySlug } = loadSignalIndexes();
   const byCluster = approvedPages.reduce((acc, p) => { (acc[p.cluster] ||= []).push(p); return acc; }, {});
   const results = [];
   approvedPages.forEach((page) => {
@@ -189,7 +185,6 @@ function writeApprovedPages(distDir, approvedPages) {
     ensureDir(finalDir);
     const content = loadPageContent(page.slug) || {};
     const norms = normBySlug.get(page.slug) || [];
-    const signals = unique([...(page.source_signal_ids || []), ...norms.flatMap((n) => n.source_signal_ids || [])]).map((id) => rawById.get(id)).filter(Boolean);
     const queries = querySet(page, norms);
     const clusterPhrase = clusterContext(page.cluster);
     const clusterPeers = (byCluster[page.cluster] || []).filter((p) => p.slug !== page.slug && p.review_status === 'approved');
@@ -221,13 +216,13 @@ ${breadcrumbNav(page.slug, page.title)}
   <p><strong>Short answer:</strong> ${esc(quick.replace(/^short answer:\s*/i, ''))}</p>
 </section>
 ${answerShape.html.replace('<section class="answer-shape-module"', '<section class="answer-shape-module" data-editable-zone="top_answer_module"')}
-${signalBlock(page, queries, signals)}
+${signalBlock(queries)}
 ${defaultBody(page, queries, clusterPhrase)}
 ${COMMON_MISTAKES}
 ${WHAT_NEXT}
-${accordion(faqItems(page, queries, clusterPhrase), 'Signal-backed FAQ')}
+${accordion(faqItems(page, queries), 'Common questions')}
 ${formatRelatedLinks(content.related_pages, related)}
-<nav><p><a href="/">Home</a> · <a href="/hubs/${esc(page.cluster)}/">Back to ${esc(titleCase(page.cluster))}</a> · <a href="/reference/">Reference index</a></p></nav>
+<nav><p><a href="/">Home</a> · <a href="/hubs/${esc(page.cluster)}/">Back to ${esc(clusterHub(page.cluster).title)}</a> · <a href="/reference/">More questions</a></p></nav>
 ${wayfindingNav(page.cluster)}
 ${routingBlock()}`;
     body = applyPersistedPatchIfPresent(page, body);
@@ -237,14 +232,14 @@ ${routingBlock()}`;
     // cluster and then the other topic hubs are the next-nearest real pages,
     // both already published and both filed under the taxonomy this repo keeps.
     const topUp = pickSiblings(body, page.slug, [
-      ...rotate(clusterPeers, `${page.slug}-topup`).map((p) => ({ slug: p.slug, title: p.title, why: titleCase(p.page_type) })),
+      ...rotate(clusterPeers, `${page.slug}-topup`).map((p) => ({ slug: p.slug, title: p.title })),
       ...rotate(referenceByCluster.get(page.cluster) || [], page.slug)
-        .map((r) => ({ slug: r.slug, title: r.title, why: 'reference surface' })),
-      ...otherHubs(page.cluster).map((h) => ({ slug: h.slug, title: h.title, why: 'topic hub' })),
+        .map((r) => ({ slug: r.slug, title: r.title })),
+      ...otherHubs(page.cluster).map((h) => ({ slug: h.slug, title: h.title })),
     ]);
     const topUpHtml = siblingBlock({
-      heading: 'More in this topic',
-      intro: 'Other published pages filed under the same cluster, and the neighbouring topic hubs.',
+      heading: `More on ${clusterHub(page.cluster).title}`,
+      intro: 'Related questions, and other topics on the site.',
       items: topUp,
     });
     if (topUpHtml) {
@@ -262,7 +257,7 @@ ${routingBlock()}`;
       // description; leading with the page's own title makes each one its own.
       description: fitDescription([
         withSubject(page.title, quick),
-        `A general guide to ${titleCase(page.cluster).toLowerCase()} questions for horse owners, barns and equine businesses.`
+        `A general guide for horse owners, barns and equine businesses, from our ${clusterHub(page.cluster).title} pages.`
       ], page.slug),
       url: page.slug,
       body,
