@@ -71,7 +71,7 @@ test('every generated query page gets the template repair once approved, and non
 <details><summary>Barn Keep a Horse for Unpaid Board</summary><p>${answer}</p></details>
 <details><summary>What Is a Stable Lien?</summary><p>${answer}</p></details>
 <details><summary>Who Owns the Horse During a Dispute?</summary><p>${answer}</p></details></section>
-<nav><a href="/hubs/boarding-training-and-barn-operations/">Back to Boarding Training And Barn Operations</a> <a href="/reference/what-equine-legal-issues-should-someone-consider-in-x/">What equine legal issues should someone consider in X?</a></nav>`;
+<nav><a href="/hubs/boarding-training-and-barn-operations/">Back to Boarding, Training &amp; Barn Operations</a> <a href="/reference/what-equine-legal-issues-should-someone-consider-in-x/">What equine legal issues should someone consider in X?</a></nav>`;
     const input = {body, title:'Can a barn keep a horse for unpaid board?', url:'/scenario/any-generated-page/'};
     assert.equal(q.improveBody(input).body, body, 'pending: byte-identical');
     const after = q.improveBody({...input, preview:true});
@@ -79,6 +79,7 @@ test('every generated query page gets the template repair once approved, and non
     assert.ok(out.includes('class="signal-block"') && !/signal-block[\s\S]*?<ul>/.test(out.split('faq-accordion')[0]), 'provenance note stays, the query-variant list is gone');
     const def = out.match(/<p class="site-definition">([^<]*)<\/p>/)?.[1];
     assert.ok(def, 'a definition sits under the H1');
+    assert.ok(def.includes('a situation in boarding, training &amp; barn operations') && !def.includes('&amp;amp;'), `the hub name is escaped once, so no reader sees its code: ${def}`);
     const n = def.split(/\s+/).length;
     assert.ok(n >= 40 && n <= 60 && /\bis\b/.test(def), `definition is 40-60 words and defines (${n})`);
     assert.ok(!def.toLowerCase().includes('unpaid board'), 'the definition does not restate the H1');

@@ -148,7 +148,8 @@ ${moduleOpen || '<section class="answer-shape-module">'}<h2>Which facts need to 
 const norm = s => text(s).toLowerCase().replace(/^(?:what should someone know about|what happens if)\s+/, '').replace(/[^a-z0-9]+/g, ' ').trim();
 function definitionFor(body) {
   const kind = (text(body.match(/<span class="eyebrow">([\s\S]*?)<\/span>/i)?.[1] || '').replace(/\s*page$/i, '') || 'guide').toLowerCase();
-  const hub = text(body.match(/<a href="\/hubs\/[^"]+\/">Back to ([\s\S]*?)<\/a>/i)?.[1] || 'horse-world legal questions').toLowerCase();
+  // The link text arrives HTML-escaped and the caller escapes again: decode it here.
+  const hub = text(body.match(/<a href="\/hubs\/[^"]+\/">Back to ([\s\S]*?)<\/a>/i)?.[1] || 'horse-world legal questions').replace(/&amp;/g, '&').toLowerCase();
   const what = {scenario: 'a situation', comparison: 'a choice between two arrangements', faq: 'a common question'}[kind] || 'a question';
   // The H1 is not repeated here: restating it is what made these pages filler.
   // A comparison or scenario page names its own checks (topic_lenses.js via the
@@ -160,7 +161,7 @@ function definitionFor(body) {
     'state specific': `${what} where state law matters`,
     'emotional am i screwed': `${what} where someone is worried they are already in trouble`,
   }[hub] || `${what} in ${hub}`;
-  const parts = [`This ${kind} page is about ${about}.`,
+  const parts = [`This ${kind === 'faq' ? 'FAQ' : kind} page is about ${about}.`,
     listed ? `It usually turns on ${listed}.` : 'It sets out which documents, dates and roles usually decide the answer, what to gather before acting and what to avoid.',
     'It is general education for horse owners, trainers and equine businesses.',
     'It is not advice on a specific horse, agreement or dispute.'];

@@ -46,6 +46,7 @@ test('a wrapped or bare question reads as one question', () => {
 // Words written about the site that reached the people reading it. Read with the
 // tags taken out: a tag in the middle of a phrase hides it from a raw search.
 const BUILDER_TALK = [
+  [/&amp;(?:amp|lt|gt|quot|#\d+|#x[0-9a-f]+);/i, 'a character escaped twice, so readers see its code'],
   [/Short answer: This (?:question|topic)/i, 'the title swapped for "This question"'],
   [/\bthis topic\b/i, 'the title swapped for "this topic"', /^questions\//],
   [/\bvibe or\b/i, 'the "Vibe or" sentence'],
@@ -65,6 +66,13 @@ const readerText = (s) => visible(s).replace(/<style[\s\S]*?<\/style>/g, ' ').re
 test('the builder-talk check sees a phrase that tags split', () => {
   const split = '<p>Short answer: <strong>This</strong>\n <em>question</em> Apparel Business?</p><p>rest of <a href="/x/">this cluster</a></p>';
   assert.equal(BUILDER_TALK.filter(([rx]) => rx.test(readerText(split))).length, 2);
+});
+
+test('house phrases in a generated draft are put in plain words', () => {
+  const { cleanMarkdown } = require('../scripts/lib/site_changes');
+  const draft = 'Horse Legal Guide is an educational citation surface, not legal advice.\n\n'
+    + 'A useful insight should therefore answer the surface question. Ask who had the horse.';
+  assert.strictEqual(cleanMarkdown(draft).trim(), 'Horse Legal Guide is an educational site, not legal advice.\n\nAsk who had the horse.');
 });
 
 test('no built page shows builder talk or a stand-in for its title', () => {
