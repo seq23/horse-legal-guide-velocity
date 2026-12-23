@@ -39,6 +39,20 @@ test('www redirects to the apex in one hop, path and query kept; canonical is th
   assert.match(fs.readFileSync(path.join(ROOT, 'dist/index.html'), 'utf8'), /<link rel="canonical" href="https:\/\/horselegalguide\.com\/"/);
 });
 
+test('the pages.dev copy redirects to the same path on the domain; preview hosts do not', async () => {
+  const m = await loadEsm('functions/_shared/edge_cache.js');
+  for (const p of ['/', '/boarding/x/', '/sitemap.xml', '/admin/', '/faq/x/?utm_source=a']) {
+    const ctx = makeContext(`https://horse-legal-guide-velocity.pages.dev${p}`);
+    const r = await m.edgeCache(ctx);
+    assert.equal(r.status, 301, p);
+    assert.equal(r.headers.get('location'), `https://horselegalguide.com${p}`);
+    assert.equal(ctx.calls, 0);
+  }
+  for (const host of ['ab12cd34.horse-legal-guide-velocity.pages.dev', 'fix-branch.horse-legal-guide-velocity.pages.dev']) {
+    assert.equal(m.canonicalRedirect(new Request(`https://${host}/boarding/x/`)), null, host);
+  }
+});
+
 test('public static 200s get s-maxage; browsers still revalidate', async () => {
   const m = await loadEsm('functions/_shared/edge_cache.js');
   for (const p of ['/', '/articles/', '/insights/2026-01-01/x/', '/privacy-policy/', '/favicon.ico', '/sitemap.xml']) {
