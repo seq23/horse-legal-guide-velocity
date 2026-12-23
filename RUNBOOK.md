@@ -174,13 +174,13 @@ address (`<hash>.horse-legal-guide-velocity.pages.dev`), which is not redirected
 - **Sitemap `<lastmod>`** hashes only each page's `<main>` content (`pageContentHash` in `scripts/lib/lastmod_ledger.js`), so a site-wide head/metadata change does not re-date every URL.
 - **IndexNow:** the key in `indexnow.txt` is served at `/<key>.txt` and `/indexnow.txt`. On every push to `main`, `validate.yml`'s `indexnow-after-deploy` job waits for the Cloudflare Pages check on that commit, confirms the live key file, and posts every live sitemap URL to `https://api.indexnow.org/indexnow` (`scripts/indexing/ping_indexnow_after_deploy.mjs`; `--dry-run` skips the wait and the POST). A 429 prints `NAMED_STOP: INDEXNOW_RATE_LIMITED`.
 
-## What needs client approval (owner's rule, 23 Dec 2026)
+## Two lanes: the clients' and ours (owner's rule, 23 Dec 2026)
 
-Her words: "horse articles must be approved by the clients before they go on the site. i created a lane for hidden things not in the NAV for seo aeo geo". Then: "if its already been out then feel free to make small adj".
+Her words: "horse articles must be approved by the clients before they go on the site. i created a lane for hidden things not in the NAV for seo aeo geo". "if its already been out then feel free to make small adj". "anything else needs to be in the hidden lane if we are pushing it ....there is a set of things for the client to push and set of things for ust o push silently hidden for growth".
 
-- **New articles:** never go on the site until the clients approve them through `/admin/`.
-- **Articles already on the site:** small adjustments and fixes may ship without asking. A rewrite, or a change to what an article advises, goes back to the clients.
-- **Hidden lane:** search pages under `/questions/`, kept out of the nav, hubs and section indexes, publish and improve without client approval.
+- **The clients' lane:** every new article or menu page. It goes on the site only after they approve it through `/admin/`.
+- **Our lane:** anything new that we push for growth. It goes only in the hidden lane (`/questions/`): never in the nav, a hub, a section index or a topic list. No client approval needed.
+- **Already on the site:** small adjustments may ship without asking. A rewrite, or a change to what an article advises, goes back to the clients.
 
 ## Search loop: hidden question pages (added 2026-11-01)
 
