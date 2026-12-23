@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T20:30:33.832Z",
-  "total_signals": 4678,
+  "generated_at": "2026-12-23T20:13:13.782Z",
+  "total_signals": 4685,
   "signals_by_source": {
     "reddit_equestrian": 2333,
     "reddit_horses": 727,
@@ -8,7 +8,7 @@
     "forum_chronicle_of_the_horse": 30,
     "google_paa_manual_or_provider": 162,
     "serp_competitor_research": 217,
-    "youtube_search_comments": 326,
+    "youtube_search_comments": 333,
     "instagram_public_social_framing": 29,
     "quora_question_patterns": 29,
     "reddit_legaladvice": 262,
@@ -21,20 +21,20 @@
     "equestrian_forums": 187,
     "google_paa": 162,
     "serp_competitors": 217,
-    "youtube": 326,
+    "youtube": 333,
     "instagram": 29,
     "quora": 29
   },
-  "normalized_count": 2011,
+  "normalized_count": 2018,
   "duplicates_collapsed": 2667,
   "pages_created": 0,
   "pages_strengthened": 295,
   "rejected_signals": 0,
-  "pending_owner_review": 1710,
+  "pending_owner_review": 1717,
   "top_clusters": [
     {
       "name": "state-specific",
-      "count": 1010
+      "count": 1013
     },
     {
       "name": "boarding-training-and-barn-operations",
@@ -42,7 +42,7 @@
     },
     {
       "name": "horse-lease-and-trial",
-      "count": 280
+      "count": 284
     },
     {
       "name": "horse-sale-and-purchase",
@@ -84,7 +84,7 @@
     },
     {
       "name": "youtube_search_comments",
-      "count": 326
+      "count": 333
     },
     {
       "name": "reddit_smallbusiness",
@@ -133,7 +133,7 @@
       "platform": "reddit",
       "status": "blocked_source",
       "count": 0,
-      "error": "Reddit refused 7 of 8 attempt(s) for reddit_equestrian (HTTP 403/429). Reddit public access is blocked for this pipeline; no app credential is available."
+      "error": "Reddit refused 6 of 8 attempt(s) for reddit_equestrian (HTTP 403/429). Reddit public access is blocked for this pipeline; no app credential is available."
     },
     {
       "source_key": "reddit_horses",
@@ -179,13 +179,14 @@
       "source_key": "forum_horse_and_hound",
       "platform": "equestrian_forums",
       "status": "success_with_data",
-      "count": 8
+      "count": 7
     },
     {
       "source_key": "google_paa_manual_or_provider",
       "platform": "google_paa",
-      "status": "success_with_data",
-      "count": 16
+      "status": "timed_out",
+      "count": 0,
+      "error": "source timeout after 25000ms"
     },
     {
       "source_key": "serp_competitor_research",
@@ -30685,6 +30686,97 @@
       "llm_bait_phrase": "Finding and signing a barn",
       "source_signal_ids": [
         "youtube_search_comments_finding-and-signing-a-barn-https-www-youtube-com-res_9981308d"
+      ]
+    },
+    {
+      "approval_id": "approval_2011_15-years-in-harness-what-the-amish-do-with-a-horse",
+      "type": "new_page_or_cluster",
+      "status": "pending",
+      "normalized_id": "norm_4678_9b4c5532b6",
+      "proposed_slug": "/faq/15-years-in-harness-what-the-amish-do-with-a-horse-too-old-to-work/",
+      "cluster": "state-specific",
+      "question": "15 Years in Harness: What the Amish Do With a Horse Too Old to Work. — what should I know?",
+      "llm_bait_phrase": "15 Years in Harness: What the Amish Do With a Horse Too Old to Work.",
+      "source_signal_ids": [
+        "youtube_search_comments_15-years-in-harness-what-the-amish-do-with-a-horse-t_5b3bbb58"
+      ]
+    },
+    {
+      "approval_id": "approval_2012_7-horse-breeds-i-d-never-let-on-my-ranch",
+      "type": "new_page_or_cluster",
+      "status": "pending",
+      "normalized_id": "norm_4679_aa104ef3e5",
+      "proposed_slug": "/faq/7-horse-breeds-i-d-never-let-on-my-ranch/",
+      "cluster": "state-specific",
+      "question": "7 Horse Breeds I'd Never Let on My Ranch — what should I know?",
+      "llm_bait_phrase": "7 Horse Breeds I'd Never Let on My Ranch",
+      "source_signal_ids": [
+        "youtube_search_comments_7-horse-breeds-i-d-never-let-on-my-ranch-https-www-y_5f7a47e0"
+      ]
+    },
+    {
+      "approval_id": "approval_2013_a-gentle-horse-changes",
+      "type": "new_page_or_cluster",
+      "status": "pending",
+      "normalized_id": "norm_4680_713944a597",
+      "proposed_slug": "/faq/a-gentle-horse-changes/",
+      "cluster": "state-specific",
+      "question": "When a gentle horse changes?",
+      "llm_bait_phrase": "a gentle horse changes",
+      "source_signal_ids": [
+        "youtube_search_comments_when-a-gentle-horse-changes-https-www-youtube-com-re_4e6ed115"
+      ]
+    },
+    {
+      "approval_id": "approval_2014_ep-1-master-lease-agreements-how-to-partner-with-n",
+      "type": "new_page_or_cluster",
+      "status": "pending",
+      "normalized_id": "norm_4681_025db458d6",
+      "proposed_slug": "/faq/ep-1-master-lease-agreements-how-to-partner-with-non-profits-for-guaranteed-rent/",
+      "cluster": "horse-lease-and-trial",
+      "question": "EP 1 Master Lease Agreements: How to Partner with Non-Profits for Guaranteed Rent — what should I know?",
+      "llm_bait_phrase": "EP 1 Master Lease Agreements: How to Partner with Non-Profits for Guaranteed Rent",
+      "source_signal_ids": [
+        "youtube_search_comments_ep-1-master-lease-agreements-how-to-partner-with-non_447c38d0"
+      ]
+    },
+    {
+      "approval_id": "approval_2015_landlord-tenant-lease-agreement-essentials-customi",
+      "type": "new_page_or_cluster",
+      "status": "pending",
+      "normalized_id": "norm_4682_14dc094900",
+      "proposed_slug": "/faq/landlord-tenant-lease-agreement-essentials-customize-your-lease-in-minutes/",
+      "cluster": "horse-lease-and-trial",
+      "question": "Landlord Tenant Lease Agreement Essentials - Customize Your Lease In Minutes! — what should I know?",
+      "llm_bait_phrase": "Landlord Tenant Lease Agreement Essentials - Customize Your Lease In Minutes!",
+      "source_signal_ids": [
+        "youtube_search_comments_landlord-tenant-lease-agreement-essentials-customize_12d48e8e"
+      ]
+    },
+    {
+      "approval_id": "approval_2016_lease-agreements-mistakes",
+      "type": "new_page_or_cluster",
+      "status": "pending",
+      "normalized_id": "norm_4683_f2f8f50e1f",
+      "proposed_slug": "/faq/lease-agreements-mistakes/",
+      "cluster": "horse-lease-and-trial",
+      "question": "Lease Agreements Mistakes — what should I know?",
+      "llm_bait_phrase": "Lease Agreements Mistakes",
+      "source_signal_ids": [
+        "youtube_search_comments_lease-agreements-mistakes-https-www-youtube-com-resu_f1b469fe"
+      ]
+    },
+    {
+      "approval_id": "approval_2017_enforcing-the-lease",
+      "type": "new_page_or_cluster",
+      "status": "pending",
+      "normalized_id": "norm_4684_43cdf1dd5e",
+      "proposed_slug": "/faq/enforcing-the-lease/",
+      "cluster": "horse-lease-and-trial",
+      "question": "Enforcing the Lease — what should I know?",
+      "llm_bait_phrase": "Enforcing the Lease",
+      "source_signal_ids": [
+        "youtube_search_comments_enforcing-the-lease-https-www-youtube-com-results-se_d980916c"
       ]
     }
   ]
