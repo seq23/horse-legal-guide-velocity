@@ -155,7 +155,12 @@ function definitionFor(body) {
   // module's data-checks); the stock sentence was the same on all 183 of them.
   const checks = String(body.match(/data-checks="([^"]*)"/)?.[1] || '').split('|').map(s => s.replace(/&amp;/g, '&')).filter(Boolean);
   const listed = checks.length > 1 ? `${checks.slice(0, -1).join(', ')} and ${checks[checks.length - 1]}` : checks[0];
-  const parts = [`This ${kind} page is about ${what} in ${hub}.`,
+  // Two hub names are labels, not places a situation can be "in".
+  const about = {
+    'state specific': `${what} where state law matters`,
+    'emotional am i screwed': `${what} where someone is worried they are already in trouble`,
+  }[hub] || `${what} in ${hub}`;
+  const parts = [`This ${kind} page is about ${about}.`,
     listed ? `It usually turns on ${listed}.` : 'It sets out which documents, dates and roles usually decide the answer, what to gather before acting and what to avoid.',
     'It is general education for horse owners, trainers and equine businesses.',
     'It is not advice on a specific horse, agreement or dispute.'];

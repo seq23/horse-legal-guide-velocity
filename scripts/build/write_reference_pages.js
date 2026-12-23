@@ -2,7 +2,7 @@ const fs = require('fs');
 const path = require('path');
 const { renderLayout } = require('../lib/render_page');
 const { fitDescription, withSubject } = require('../lib/meta_text');
-const { renderModule, quickAnswerForPage } = require('../lib/answer_shape');
+const { renderModule, quickAnswerForPage, plainQuestion } = require('../lib/answer_shape');
 const { validatePostRenderPage } = require('./validate_page_contract_post_render');
 const { findManifest, loadPatchForManifest, loadPatchForSlug, applyZoneOperations } = require('../lib/page_patch_utils');
 const { breadcrumbNav, pickSiblings, rotate, siblingBlock, wayfindingNav } = require('../lib/site_navigation');
@@ -51,7 +51,7 @@ function buildReferenceBundle(refDir,candidates,context,options={}){
     const sourceKeys=unique(rawSignals.map(s=>s.source_key));
     const targetUrl=candidate.mapped_slug||target.slug||'/';
     const cluster=candidate.cluster||target.cluster||'general';
-    const query=candidate.query||candidate.raw_phrasing||target.primary_query||slug.replace(/-/g,' ');
+    const query=plainQuestion(candidate.query||candidate.raw_phrasing||target.primary_query||slug.replace(/-/g,' '));
     const type=candidate.intent||target.page_type||'answer';
     const pageModel={...target, slug:`/reference/${slug}/`, title:query, page_type:type, cluster, primary_query:query, supporting_queries:unique([query,candidate.raw_phrasing,...(target.supporting_queries||[])]).slice(0,8)};
     const entry={slug:targetUrl,reference_slug:`/reference/${slug}/`,type,cluster,primary_query:query,supporting_queries:pageModel.supporting_queries,source_signal_ids:candidate.source_signal_ids||[],fanout_ready:true,public_raw_excerpt_exposed:false};

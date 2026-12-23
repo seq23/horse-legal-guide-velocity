@@ -143,6 +143,13 @@ function scriptRows(page) {
   ];
 }
 
+// Some stored queries wrap a page's own question in a second one ("What equine
+// legal issues should someone consider in Do I Need ...?"). Readers get the
+// question itself.
+function plainQuestion(query) {
+  return String(query || '').replace(/^what equine legal issues should someone consider in\s+(?=(?:do|does|can|what|is|are|should|how|who|when|am|will)\b.*\?\s*$)/i, '');
+}
+
 function quickAnswerForPage(page) {
   const pageType = String(page.page_type || '').toLowerCase();
   if (pageType === 'comparison') {
@@ -152,8 +159,10 @@ function quickAnswerForPage(page) {
   if (pageType === 'scenario') {
     return `Short answer: Do not guess; start from the record. ${lensesFor(page)[0].check}`;
   }
-  const stem = sentenceCase(page.primary_query || page.title);
-  return `Short answer: ${stem} is rarely answered by vibe or horse-world custom alone. Start with the controlling document, the real timeline, what changed hands, and the state-specific rule that actually governs the relationship, then answer from there.`;
+  const stem = sentenceCase(plainQuestion(page.primary_query || page.title));
+  // A question cannot be the subject of the next sentence.
+  const opening = stem.endsWith('?') ? `${stem} Vibe or horse-world custom alone rarely answers that.` : `${stem} is rarely answered by vibe or horse-world custom alone.`;
+  return `Short answer: ${opening} Start with the controlling document, the real timeline, what changed hands, and the state-specific rule that actually governs the relationship, then answer from there.`;
 }
 
 function verdictText(page) {
@@ -204,4 +213,4 @@ function renderModule(page) {
   };
 }
 
-module.exports = { detectQueryFamily, requiredTopModuleForFamily, renderModule, comparisonSides, quickAnswerForPage };
+module.exports = { detectQueryFamily, requiredTopModuleForFamily, renderModule, comparisonSides, quickAnswerForPage, plainQuestion };
