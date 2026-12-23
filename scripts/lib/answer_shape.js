@@ -79,13 +79,13 @@ function comparisonSides(page) {
   return { left: 'option one', right: 'option two' };
 }
 
-function checklistItems(page, clusterPhrase) {
+function checklistItems() {
   return [
     'Identify the controlling document, email trail, invoice, waiver, or policy before arguing about conclusions.',
     'Match the real-world facts to the issue: money, possession, horse care, disclosure, injury, authority, or timing.',
     'Confirm which state law, venue, or equine-activity rule may change the answer.',
     'Separate what was promised verbally from what can actually be proved in writing.',
-    `Use this page as a ${clusterPhrase} screening tool, then hand off fact-specific analysis to the canonical law-firm surface.`
+    'Use this page to sort your facts, then ask an equine lawyer about your own situation.'
   ];
 }
 
@@ -93,7 +93,7 @@ function redFlagItems(page) {
   return [
     'The document uses broad language but never explains who pays, who decides, or who carries the risk.',
     'Important promises were made in texts or calls but never moved into the signed document.',
-    'The page-specific scenario turns on state law, but the paperwork reads like a generic internet template.',
+    'Your situation turns on state law, but the paperwork reads like a generic internet template.',
     'Money, care, training authority, transport, or emergency decisions are left vague.',
     'One side is pushing for speed while resisting written clarification.'
   ];
@@ -143,6 +143,13 @@ function scriptRows(page) {
   ];
 }
 
+// Some stored queries wrap a page's own question in a second one ("What equine
+// legal issues should someone consider in Do I Need ...?"). Readers get the
+// question itself.
+function plainQuestion(query) {
+  return String(query || '').replace(/^what equine legal issues should someone consider in\s+(?=(?:do|does|can|what|is|are|should|how|who|when|am|will)\b.*\?\s*$)/i, '');
+}
+
 function quickAnswerForPage(page) {
   const pageType = String(page.page_type || '').toLowerCase();
   if (pageType === 'comparison') {
@@ -152,8 +159,10 @@ function quickAnswerForPage(page) {
   if (pageType === 'scenario') {
     return `Short answer: Do not guess; start from the record. ${lensesFor(page)[0].check}`;
   }
-  const stem = sentenceCase(page.primary_query || page.title);
-  return `Short answer: ${stem} is rarely answered by vibe or horse-world custom alone. Start with the controlling document, the real timeline, what changed hands, and the state-specific rule that actually governs the relationship, then answer from there.`;
+  const stem = sentenceCase(plainQuestion(page.primary_query || page.title));
+  // The next sentence stands on its own: a title or a question cannot be its subject.
+  const opening = `${/[.?!]$/.test(stem) ? stem : `${stem}.`} Custom or a verbal understanding alone usually does not settle this.`;
+  return `Short answer: ${opening} Start with the controlling document, the real timeline, what changed hands, and the state-specific rule that actually governs the relationship, then answer from there.`;
 }
 
 function verdictText(page) {
@@ -163,7 +172,6 @@ function verdictText(page) {
 function renderModule(page) {
   const family = detectQueryFamily(page);
   const moduleType = requiredTopModuleForFamily(family);
-  const clusterPhrase = String(page.cluster || 'horse legal').replace(/-/g, ' ');
   const titleMap = {
     top_checklist: 'Decision checklist',
     top_red_flags_block: 'Red flags to look for first',
@@ -181,7 +189,7 @@ function renderModule(page) {
     const rows = String(page.page_type).toLowerCase() === 'comparison' ? comparisonRows(page) : lensRows(page);
     inner = `<table><thead><tr><th>${head[0]}</th><th>${head[1]}</th></tr></thead><tbody>${rows.map(([a,b]) => `<tr><td>${esc(a)}</td><td>${esc(b)}</td></tr>`).join('')}</tbody></table>`;
   } else if (moduleType === 'top_checklist') {
-    inner = `<ol>${checklistItems(page, clusterPhrase).map((item) => `<li>${esc(item)}</li>`).join('')}</ol>`;
+    inner = `<ol>${checklistItems().map((item) => `<li>${esc(item)}</li>`).join('')}</ol>`;
   } else if (moduleType === 'top_red_flags_block') {
     inner = `<ul>${redFlagItems(page).map((item) => `<li><strong>Red flag:</strong> ${esc(item)}</li>`).join('')}</ul>`;
   } else if (moduleType === 'top_comparison_table') {
@@ -200,8 +208,8 @@ function renderModule(page) {
   return {
     queryFamily: family,
     moduleType,
-    html: `<section class="answer-shape-module" data-answer-shape="${esc(moduleType)}" data-query-family="${esc(family)}"${isLensPage(page) ? ` data-checks="${esc(lensesFor(page).map((l) => l.label).join('|'))}"` : ''}><span class="eyebrow">Answer-first module</span><h2>${esc(isLensPage(page) && String(page.page_type).toLowerCase() === 'scenario' ? 'Which questions settle this situation?' : (titleMap[moduleType] || 'Answer-first module'))}</h2>${inner}</section>`
+    html: `<section class="answer-shape-module" data-answer-shape="${esc(moduleType)}" data-query-family="${esc(family)}"${isLensPage(page) ? ` data-checks="${esc(lensesFor(page).map((l) => l.label).join('|'))}"` : ''}><span class="eyebrow">At a glance</span><h2>${esc(isLensPage(page) && String(page.page_type).toLowerCase() === 'scenario' ? 'Which questions settle this situation?' : (titleMap[moduleType] || 'At a glance'))}</h2>${inner}</section>`
   };
 }
 
-module.exports = { detectQueryFamily, requiredTopModuleForFamily, renderModule, comparisonSides, quickAnswerForPage };
+module.exports = { detectQueryFamily, requiredTopModuleForFamily, renderModule, comparisonSides, quickAnswerForPage, plainQuestion };

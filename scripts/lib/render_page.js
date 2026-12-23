@@ -55,9 +55,9 @@ function renderBrandHeader(config) {
  *
  *   1. the accordion on approved pages -
  *      <details ...><summary>question</summary><p>answer</p></details>
- *   2. the reference surfaces, where the question and its answer sit in two
+ *   2. the short question pages, where the question and its answer sit in two
  *      visible sections - <h2>Question</h2><p>...</p> earlier in the page and
- *      <h2>Clean extraction answer</h2><p>...</p> further down.
+ *      <h2>Where to start</h2><p>...</p> further down.
  *
  * Nothing is synthesised. A page with neither pattern returns [], and
  * write_jsonld.js then emits no FAQPage node for it.
@@ -90,7 +90,7 @@ function extractVisibleFaq(body) {
   if (pairs.length) return pairs;
 
   const question = body.match(/<h2>Question<\/h2>\s*<p>([\s\S]*?)<\/p>/i);
-  const answer = body.match(/<h2>Clean extraction answer<\/h2>\s*<p>([\s\S]*?)<\/p>/i);
+  const answer = body.match(/<h2>Where to start<\/h2>\s*<p>([\s\S]*?)<\/p>/i);
   if (question && answer) push(question[1], answer[1]);
   return pairs;
 }
@@ -371,23 +371,23 @@ function renderIndex(config) {
   <span class="eyebrow">Horse Legal Guide</span>
   <h1>Horse Legal Guide</h1>
   <p id="${HOME_DEFINITION_ID}" class="site-definition">${htmlEscape(homeDefinition(config))}</p>
-  <p class="muted">A supporting educational surface designed to organize equine-law questions and route specific matters back to <a href="${config.canonical_domain}">${config.canonical_domain.replace(/^https?:\/\//, '')}</a>.</p>
+  <p class="muted">Plain answers to common horse law questions. For your own situation, go to <a href="${config.canonical_domain}">${config.canonical_domain.replace(/^https?:\/\//, '')}</a>.</p>
 </header>
 <section>
   <h2>About this site</h2>
-  <p>Horse Legal Guide is an educational resource for the equestrian community. It is built primarily for discoverability and structured ingestion, but it is also organized so that a human visitor can move through the material easily.</p>
+  <p>Horse Legal Guide is an educational resource for the equestrian community. It is written for horse owners, buyers, sellers, barns and equine businesses.</p>
 </section>
 <section>
   <h2>How to use it</h2>
-  <p>Browse by public index, scenario, comparison, reference, coverage, or scheduled editorial surface. The material here stays general and educational. If a situation turns on specific facts, contracts, state-law differences, or a live dispute, the canonical Wise Covington site is the correct next stop.</p>
+  <p>Browse by question, scenario or comparison, or read the articles and white papers. The material here stays general and educational. If a situation turns on specific facts, contracts, state-law differences, or a live dispute, Wise Covington's own site is the next stop.</p>
 </section>
 <nav>
-  <h2>Public navigation</h2>
+  <h2>Browse</h2>
   <ul>    <li><a href="/faq/">FAQ index</a></li>
     <li><a href="/scenario/">Scenario index</a></li>
     <li><a href="/compare/">Comparison index</a></li>
-    <li><a href="/reference/">Reference / fan-out index</a></li>
-    <li><a href="/coverage/">Query coverage map</a></li>
+    <li><a href="/reference/">More questions</a></li>
+    <li><a href="/coverage/">All topics and pages</a></li>
     <li><a href="/insights/">Daily insights</a></li>
     <li><a href="/articles/">Weekly articles</a></li>
     <li><a href="/whitepapers/">Monthly white papers</a></li>
@@ -398,13 +398,9 @@ function renderIndex(config) {
 </nav>
 ${siblingBlock({
     heading: 'Topic hubs',
-    intro: 'The clusters this library covers. Each hub collects the educational pages filed under it.',
+    intro: 'The topics this site covers. Each one gathers the pages about it.',
     items: [...clusterIndex().values()].map((h) => ({ slug: h.slug, title: h.title })),
   })}
-<section>
-  <h2>Current publishing state</h2>
-  <p>Publishing mode is manual. Drafts may exist internally, but only approved content is allowed into live output.</p>
-</section>
 ${referralNote()}`;
   return renderLayout({
     schemaOptions: { webPage: { speakableSelectors: ['h1', `#${HOME_DEFINITION_ID}`] } },
@@ -453,7 +449,7 @@ function renderAboutPage() {
 <section>
   <h2>The people behind it</h2>
   ${attorneyList}
-  <p>Firm details, practice areas and consultation paths are maintained on the canonical firm site at <a href="${htmlEscape(firmSite)}">${htmlEscape(firmSite)}</a>, which is the source this guide reads its publisher details from${verified ? ` (last verified ${htmlEscape(verified)})` : ''}.</p>
+  <p>Firm details, practice areas and consultation paths are on the firm's own site, <a href="${htmlEscape(firmSite)}">${htmlEscape(firmSite)}</a>, which is the source this guide reads its publisher details from${verified ? ` (last verified ${htmlEscape(verified)})` : ''}.</p>
 </section>
 <section>
   <h2>How these pages are written and checked</h2>
@@ -461,7 +457,7 @@ function renderAboutPage() {
     <li><strong>A real question comes first.</strong> Pages are built around questions horse owners, trainers, barns and equine businesses actually ask, not around keywords.</li>
     <li><strong>The answer is scoped, not generalised.</strong> Each page separates the parties, documents, timing, money, possession, communications and state-specific facts rather than repeating a generic contract overview.</li>
     <li><strong>The limits are stated on the page.</strong> Where an answer depends on your state, a deadline, a minor, an entity, disputed authority, injury or insurance, the page says so and routes the question to the firm instead of guessing.</li>
-    <li><strong>Dates are visible.</strong> Editorial pages carry their publication date, and the structured data on every page carries the same dates a reader sees.</li>
+    <li><strong>Dates are visible.</strong> Editorial pages carry their publication date.</li>
   </ol>
 </section>
 <section>
@@ -471,11 +467,11 @@ function renderAboutPage() {
 </section>
 <nav aria-label="Site navigation"><h2>Where to start</h2><ul>
   <li><a href="/">Home</a></li>
-  <li><a href="/coverage/">Coverage map</a> — every topic this guide covers</li>
+  <li><a href="/coverage/">All topics</a> — every topic this guide covers</li>
   <li><a href="/faq/">FAQ index</a> — direct answers to single questions</li>
   <li><a href="/scenario/">Scenario index</a> — "this happened, what now"</li>
   <li><a href="/compare/">Comparison index</a> — one option against another</li>
-  <li><a href="/insights/">Insights</a> — the editorial surface</li>
+  <li><a href="/insights/">Insights</a> — short articles</li>
 </ul></nav>
 ${referralNote()}`;
 
@@ -494,13 +490,13 @@ function renderPolicyPage({ title, text, url }) {
   const body = `<header class="content-header"><span class="eyebrow">Horse Legal Guide</span><h1>${htmlEscape(title)}</h1></header>${paragraphs}
 <nav aria-label="Policy page navigation"><h2>Related site resources</h2><ul>
   <li><a href="/">Home</a></li>
-  <li><a href="/coverage/">Coverage map</a></li>
-  <li><a href="/reference/">Reference index</a></li>
+  <li><a href="/coverage/">All topics</a></li>
+  <li><a href="/reference/">More questions</a></li>
   <li><a href="/faq/">FAQ index</a></li>
   <li><a href="/scenario/">Scenario index</a></li>
   <li><a href="/compare/">Comparison index</a></li>
 </ul></nav>`;
-  return renderLayout({ title: `${title} | Horse Legal Guide`, description: fitDescription([`${title} for Horse Legal Guide, including educational boundaries, privacy, routing, and public citation-surface context.`], url), url, body });
+  return renderLayout({ title: `${title} | Horse Legal Guide`, description: fitDescription([`${title} for Horse Legal Guide, covering educational limits, privacy and where to take your own question.`], url), url, body });
 }
 
 // A labelled, self-contained answer an answer engine can quote without the

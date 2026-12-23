@@ -74,9 +74,9 @@ const SECTION_LABEL = {
   compare: 'Comparisons',
   scenario: 'Scenarios',
   faq: 'Questions',
-  reference: 'Reference index',
+  reference: 'More questions',
   hubs: 'Topic hubs',
-  coverage: 'Coverage map',
+  coverage: 'All topics',
 };
 function sectionOf(url) {
   const seg = String(url || '/').replace(/^\//, '').split('/')[0];
@@ -106,8 +106,8 @@ function wayfindingNav(cluster, extraLinks = []) {
     `<a href="/">Home</a>`,
     `<a href="${hub.slug}">${esc(hub.title)}</a>`,
     `<a href="/hubs/">All topic hubs</a>`,
-    `<a href="/reference/">Reference index</a>`,
-    `<a href="/coverage/">Coverage map</a>`,
+    `<a href="/reference/">More questions</a>`,
+    `<a href="/coverage/">All topics</a>`,
     ...extraLinks,
   ];
   return `<nav class="wayfinding-nav" aria-label="Site sections"><p>${links.join(' <span aria-hidden="true">·</span> ')}</p></nav>`;
@@ -140,7 +140,7 @@ function uniqueInternalRoutes(html) {
 
 /**
  * Pick siblings until the page reaches LINK_TARGET unique internal links.
- * `candidates` is [{ slug, title, why }], nearest lane first.
+ * `candidates` is [{ slug, title }], nearest lane first.
  */
 function pickSiblings(bodyHtml, selfSlug, candidates) {
   const have = uniqueInternalRoutes(bodyHtml);
@@ -178,7 +178,7 @@ function rotate(list, seedSlug) {
 
 function siblingBlock({ heading, intro, items }) {
   if (!items.length) return '';
-  const lis = items.map((i) => `<li><a href="${esc(i.slug)}">${esc(i.title)}</a>${i.why ? ` <span class="muted">— ${esc(i.why)}</span>` : ''}</li>`).join('\n');
+  const lis = items.map((i) => `<li><a href="${esc(i.slug)}">${esc(i.title)}</a></li>`).join('\n');
   return `<section class="cluster-links" data-cluster-links="true"><h2>${esc(heading)}</h2><p class="muted">${esc(intro)}</p><ul>${lis}</ul></section>`;
 }
 

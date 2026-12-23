@@ -65,13 +65,13 @@ test('every generated query page gets the template repair once approved, and non
   try {
     const answer = 'This question belongs to the boarding cluster. The useful move is to identify the agreement.';
     const body = `<header class="content-header"><span class="eyebrow">Scenario page</span><h1>Can a barn keep a horse for unpaid board?</h1><p class="muted">General educational information for equestrians.</p></header>
-<section class="signal-block"><h2>Real question patterns this page is built around</h2><ul><li>can a barn keep a horse for unpaid board</li></ul></section>
+<section class="signal-block"><h2>Questions horse owners ask about this</h2><ul><li>can a barn keep a horse for unpaid board</li></ul></section>
 <section class="accordion-section faq-accordion" data-editable-zone="faq_block"><h2>Signal-backed FAQ</h2><details open><summary>What should someone know about can a barn keep a horse for unpaid board?</summary><p>Start with the documents.</p></details>
 <details><summary>a barn keep a horse for unpaid board</summary><p>${answer}</p></details>
 <details><summary>Barn Keep a Horse for Unpaid Board</summary><p>${answer}</p></details>
 <details><summary>What Is a Stable Lien?</summary><p>${answer}</p></details>
 <details><summary>Who Owns the Horse During a Dispute?</summary><p>${answer}</p></details></section>
-<nav><a href="/hubs/boarding-training-and-barn-operations/">Back to Boarding Training And Barn Operations</a> <a href="/reference/what-equine-legal-issues-should-someone-consider-in-x/">What equine legal issues should someone consider in X?</a></nav>`;
+<nav><a href="/hubs/boarding-training-and-barn-operations/">Back to Boarding, Training &amp; Barn Operations</a> <a href="/reference/what-equine-legal-issues-should-someone-consider-in-x/">What equine legal issues should someone consider in X?</a></nav>`;
     const input = {body, title:'Can a barn keep a horse for unpaid board?', url:'/scenario/any-generated-page/'};
     assert.equal(q.improveBody(input).body, body, 'pending: byte-identical');
     const after = q.improveBody({...input, preview:true});
@@ -79,6 +79,7 @@ test('every generated query page gets the template repair once approved, and non
     assert.ok(out.includes('class="signal-block"') && !/signal-block[\s\S]*?<ul>/.test(out.split('faq-accordion')[0]), 'provenance note stays, the query-variant list is gone');
     const def = out.match(/<p class="site-definition">([^<]*)<\/p>/)?.[1];
     assert.ok(def, 'a definition sits under the H1');
+    assert.ok(def.includes('a situation in boarding, training &amp; barn operations') && !def.includes('&amp;amp;'), `the hub name is escaped once, so no reader sees its code: ${def}`);
     const n = def.split(/\s+/).length;
     assert.ok(n >= 40 && n <= 60 && /\bis\b/.test(def), `definition is 40-60 words and defines (${n})`);
     assert.ok(!def.toLowerCase().includes('unpaid board'), 'the definition does not restate the H1');
@@ -92,7 +93,7 @@ test('every generated query page gets the template repair once approved, and non
   } finally { if (forced === undefined) delete process.env.PREVIEW_SITE_CHANGES; else process.env.PREVIEW_SITE_CHANGES = forced; process.chdir(cwd); fs.rmSync(root,{recursive:true,force:true}); }
 });
 
-test('editorial, hub and section pages get the publisher line and lose the topic slotted into every sentence, only once approved', () => {
+test('editorial, hub and section pages get the publisher line and keep the real title in every sentence, only once approved', () => {
   const root = fs.mkdtempSync(path.join(os.tmpdir(), 'hlg-quality-ed-'));
   const cwd = process.cwd();
   const forced = process.env.PREVIEW_SITE_CHANGES;
@@ -111,18 +112,16 @@ test('editorial, hub and section pages get the publisher line and lose the topic
     assert.equal(q.improveBody(input).body, body, 'pending: byte-identical');
     const out = q.improveBody({...input, preview: true});
     const visible = out.body.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ');
-    assert.ok((visible.match(new RegExp(t, 'gi')) || []).length <= 3, 'the topic is named at most three times');
+    assert.equal((visible.match(new RegExp(t, 'gi')) || []).length, (body.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').match(new RegExp(t, 'gi')) || []).length, 'the real title stays everywhere it was');
+    assert.doesNotMatch(visible, /\bthis (topic|question)\b/i, 'no stand-in replaces the title');
     assert.match(out.body, /<h1>Money, possession, and risk transfer for What Happens If a Horse Sale Goes Wrong<\/h1>/, 'the H1 is kept');
     assert.match(out.body, /<a href="\/insights\/x\/">What Happens If a Horse Sale Goes Wrong<\/a>/, 'link labels are kept');
-    assert.match(out.body, /The practical question here is not answered/);
-    assert.match(out.body, /tied to <strong>this topic<\/strong>/);
     assert.match(out.body, /rel="author">Wise Covington PLLC<\/a> · Updated <time datetime="2026-11-03">/);
     assert.ok(!out.body.includes('UNIQUE_SELF_HEAL'), 'the leaked marker is gone');
     assert.equal(out.dateModified, '2026-11-03');
-    // Negative: a page outside the content sections, and a page that names its topic three times, are untouched.
+    // Negative: a page outside the content sections is untouched.
     assert.equal(q.improveBody({...input, url: '/about/', preview: true}).body.includes('rel="author"'), false);
-    const calm = `<h1>${t}</h1><p>${t} is a question.</p><p>About ${t}.</p><p class="x">rel="author"</p>`;
-    assert.equal(q.dedupeTopic(calm), calm);
+    assert.equal(q.dedupeTopic, undefined, "the repeat trimmer is gone");
   } finally { if (forced === undefined) delete process.env.PREVIEW_SITE_CHANGES; else process.env.PREVIEW_SITE_CHANGES = forced; process.chdir(cwd); fs.rmSync(root,{recursive:true,force:true}); }
 });
 
@@ -140,11 +139,11 @@ test('the reshape goes live on its own; the new topic writing waits for the owne
     const title = 'A leased horse became unsound. Who pays?';
     const lease = q.intents.find(p => p.id === 'lease-unsoundness');
     const body = `<header class="content-header"><span class="eyebrow">Scenario page</span><h1>${title}</h1><p class="muted">General educational information for equestrians.</p></header>
-<section class="signal-block"><h2>Real question patterns this page is built around</h2><ul><li>leased horse unsound who pays</li></ul></section>`;
+<section class="signal-block"><h2>Questions horse owners ask about this</h2><ul><li>leased horse unsound who pays</li></ul></section>`;
     const live = q.improveBody({body, title, url:'/scenario/a-leased-horse-became-unsound-who-pays/'});
     assert.match(live.body, /<p class="site-definition">/, 'the reshape is live');
     assert.match(live.body, /rel="author">Wise Covington PLLC<\/a> · Updated <time datetime="2026-11-07">/, 'dated the day it went live');
-    assert.ok(!/Real question patterns/.test(live.body));
+    assert.ok(!/Questions horse owners ask about this/.test(live.body));
     assert.equal(live.dateModified, '2026-11-07');
     for (const p of q.intents) {
       assert.ok(!live.body.includes(p.lead), 'no new topic writing while the owners have not approved it');
@@ -193,7 +192,7 @@ test('the shared checklist leaves every query page for one page once the reshape
     const shared = Object.values(SHARED_CHECKLIST).join('\n');
     const body = `<header class="content-header"><span class="eyebrow">Scenario page</span><h1>Can a barn keep a horse for unpaid board?</h1><p class="muted">x</p></header>
 <section class="quick-answer-block"><h2>Quick answer</h2><p>Own answer.</p></section>${own}
-<section class="signal-block"><h2>Real question patterns this page is built around</h2><ul><li>q</li></ul></section>
+<section class="signal-block"><h2>Questions horse owners ask about this</h2><ul><li>q</li></ul></section>
 <section><h2>What matters first</h2><p>This is a boarding scenario.</p></section>
 ${shared}`;
     const input = {body, title:'Can a barn keep a horse for unpaid board?', url:'/scenario/any/'};

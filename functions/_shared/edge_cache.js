@@ -27,7 +27,10 @@
  */
 
 export const CANONICAL_HOST = 'horselegalguide.com';
-export const REDIRECT_HOSTS = new Set(['www.horselegalguide.com']);
+// The project's own pages.dev address served a full public copy of the site, and searches for
+// the firm returned it. Only this exact host moves; branch preview hosts
+// (<hash>.horse-legal-guide-velocity.pages.dev) stay reachable and are noindex by Pages.
+export const REDIRECT_HOSTS = new Set(['www.horselegalguide.com', 'horse-legal-guide-velocity.pages.dev']);
 export const BYPASS_PREFIXES = ['/api/', '/admin', '/agency', '/data/'];
 export const EDGE_TTL_SECONDS = 86400;
 export const CACHEABLE_CACHE_CONTROL = `public, max-age=0, s-maxage=${EDGE_TTL_SECONDS}`;

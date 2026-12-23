@@ -193,7 +193,7 @@ function foldQuestionPages(distDir, { root = process.cwd(), log = console.log } 
   const about = path.join(distDir, 'about', 'index.html');
   const style = fs.existsSync(about) ? ((fs.readFileSync(about, 'utf8').match(/<style>([\s\S]*?)<\/style>/i) || [])[1] || '') : '';
   fs.mkdirSync(path.join(distDir, 'assets'), { recursive: true });
-  fs.writeFileSync(path.join(distDir, 'assets', 'questions.css'), `${style.trim()}\n.site-header{padding:18px 0}.direct-answer{font-size:1.1rem}.site-action .button{display:inline-block;padding:10px 16px;border-radius:10px;background:var(--accent);color:#fff;text-decoration:none}\n`);
+  fs.writeFileSync(path.join(distDir, 'assets', 'questions.css'), `${style.trim()}\n.site-header{padding:18px 0}.direct-answer{font-size:1.1rem}.site-action .button{display:inline-block;padding:10px 16px;border-radius:10px;background:var(--accent);color:#fff;text-decoration:none}body>.site-header,body>main{max-width:892px;margin:0 auto;padding-left:16px;padding-right:16px}body>.site-footer{max-width:860px;margin:24px auto;width:calc(100% - 32px)}\n`);
 
   for (const p of live) {
     const out = path.join(distDir, 'questions', p.slug, 'index.html');

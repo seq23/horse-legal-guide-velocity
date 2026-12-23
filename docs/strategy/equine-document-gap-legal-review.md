@@ -59,7 +59,7 @@ refused for three independent reasons, any one of which is sufficient:
    and `fan-out-coverage.md` both establish that 156 of 564 pages here already carry a duplicate
    title *and* h1 while self-canonicalising. Producing 50 state documents from one template with the
    state name swapped would add a second, larger, and legally dangerous mirror layer.
-3. **This repository is frozen.** See §3.
+3. **New posts wait for the client's approval.** Repairs to published pages do not (see §3).
 
 ### 2.2 No new page and no new draft was created
 
@@ -74,7 +74,8 @@ while it is 4.3× over ceiling makes the maintainable fraction smaller, not the 
 
 ### 2.3 Nothing in `dist/` was touched
 
-`dist/` is published client-approved output under a content freeze.
+`dist/` is published client-approved output. Since the owner ruling of 9 Nov 2026, fixes to it ship
+without client approval; only new posts wait for the client. This study itself changed nothing there.
 `dist/editorial-publishing-state.json` reports `live_count: 0` with an empty `live_entries` array,
 and all 300 records in `data/admin/editorial_manifest.json` are `status: "pending"` with
 `publish_date: null`, `live_slug: null` and `public_url: null`. `dist/insights/` contains only an
@@ -84,10 +85,10 @@ proposals awaiting client approval. Neither set was modified.
 
 ---
 
-## 3. Two defects on published pages that this freeze prevents fixing
+## 3. Two defects found on published pages
 
-Recorded here so they are not lost. **Both are on frozen, client-approved output and were not
-touched.** Both need client agreement before repair.
+Recorded here so they are not lost. They were not touched by this study. Both are repairs, so they
+ship without client approval (owner ruling, 9 Nov 2026: only new posts wait for the client).
 
 1. **The FAQPage schema on the highest-value bill-of-sale page is malformed.** On
    `dist/faq/what-should-be-included-in-a-horse-bill-of-sale/`, three of four FAQ answers share one
@@ -166,7 +167,7 @@ source, quoted, linked, and dated. For each state the client wants to cover:
 
 ## 5. Recommendation
 
-**Do not build equine pages. Repair the ones that exist, once the client lifts the freeze.**
+**Do not build equine pages. Repair the ones that exist.**
 
 In priority order:
 
