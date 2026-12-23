@@ -5,6 +5,7 @@ const { fitDescription } = require('../lib/meta_text');
 const { clusterIndex, siblingBlock } = require('../lib/site_navigation');
 const { changeApproved } = require('../lib/site_changes');
 const { toAbsoluteUrl } = require('../lib/write_canonical_tag');
+const { plainQuestion } = require('../lib/answer_shape');
 function dir(p) { fs.mkdirSync(p, { recursive: true }); }
 function esc(s) { return String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/\"/g, '&quot;'); }
 function tit(s) { return String(s || '').replace(/-/g, ' ').replace(/\b\w/g, (m) => m.toUpperCase()); }
@@ -48,7 +49,7 @@ function coveragePage(dist, targets, clusters, cands) {
   }).join('\n');
   const clusterItems = clusters.map((c) => '<li><a href="' + c.slug + '">' + esc(c.title || tit(c.cluster)) + '</a> <span class="muted">— mapped coverage area · fan-out JSON: <code>/reference/fanout/' + esc(c.cluster) + '.json</code></span></li>').join('\n');
   const targetItems = targets.sort((a,b) => (a.cluster || '').localeCompare(b.cluster || '') || (a.page_type || '').localeCompare(b.page_type || '') || (a.title || '').localeCompare(b.title || '')).map((p) => '<li><a href="' + p.slug + '">' + esc(p.title) + '</a> <span class="muted">— ' + esc(p.page_type) + ' · ' + esc(tit(p.cluster)) + '</span></li>').join('\n');
-  const referenceItems = cands.slice(0, 300).map((c) => '<li><a href="' + rslug(c) + '">' + esc(c.query || c.raw_phrasing || c.candidate_id) + '</a> <span class="muted">— ' + esc(tit(c.cluster)) + '</span></li>').join('\n');
+  const referenceItems = cands.slice(0, 300).map((c) => '<li><a href="' + rslug(c) + '">' + esc(plainQuestion(c.query || c.raw_phrasing || c.candidate_id)) + '</a> <span class="muted">— ' + esc(tit(c.cluster)) + '</span></li>').join('\n');
   const sourceItems = Object.entries(bySource).sort().map(([k,v]) => '<li>' + esc(k) + ': ' + esc(v) + '</li>').join('\n');
   const clusterSignalItems = Object.entries(byCluster).sort().map(([k,v]) => '<li>' + esc(tit(k)) + ': ' + esc(v) + '</li>').join('\n');
   const body = '<header class="content-header"><span class="eyebrow">Query coverage map</span><h1>Coverage Map</h1><p class="muted">Public resource map showing the query universe, cluster routing, approved public page targets, and intentional reference/fan-out surfaces. Raw user posts are not published here.</p></header>' +
@@ -98,7 +99,7 @@ function writePublicIndexes(dist, targets, clusters, cands) {
   idx(dist, { slug: '/compare/', title: 'Comparison Index', metaTitle: 'Equine Law Comparisons Side by Side | Horse Legal Guide', description: `${comp.length} side-by-side comparisons of equine legal options, such as a horse lease versus a purchase or a demand letter versus a lawsuit, and when each fits.`, items: comp });
   idx(dist, { slug: '/state/', title: 'State Index', metaTitle: 'State-Specific Equine Law Questions | Horse Legal Guide', description: `${state.length} state-specific equine law pages covering how equine activity liability acts, warning signs and state rules change the answer for horse owners and barns.`, items: state });
   idx(dist, { slug: '/hubs/', title: 'Topic Hub Index', metaTitle: 'Equine Law Topic Hubs | Horse Legal Guide', description: `Browse ${clusters.length} equine law topic hubs: horse sales, leases, boarding and barn operations, liability waivers, business formation, brands, disputes and therapy.`, items: clusters.map((c) => ({ slug: c.slug, title: c.title || tit(c.cluster), cluster: c.cluster })) });
-  idx(dist, { slug: '/reference/', title: 'Reference / Fan-Out Index', metaTitle: 'Equine Law Question Reference Index | Horse Legal Guide', description: `${cands.length} public equine law question patterns, each mapped to the Horse Legal Guide page that answers it and filed by topic cluster for fan-out.`, items: cands.map((c) => ({ slug: rslug(c), title: c.query || c.raw_phrasing || c.candidate_id, cluster: c.cluster })) });
+  idx(dist, { slug: '/reference/', title: 'Reference / Fan-Out Index', metaTitle: 'Equine Law Question Reference Index | Horse Legal Guide', description: `${cands.length} public equine law question patterns, each mapped to the Horse Legal Guide page that answers it and filed by topic cluster for fan-out.`, items: cands.map((c) => ({ slug: rslug(c), title: plainQuestion(c.query || c.raw_phrasing || c.candidate_id), cluster: c.cluster })) });
   coveragePage(dist, a, clusters, cands);
   writeExports(dist, a, clusters, cands);
 }

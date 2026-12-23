@@ -34,7 +34,7 @@ function buildReferenceBundle(refDir,candidates,context,options={}){
     const slug = referenceSlug(c);
     const cl = c.cluster || (targetBySlug.get(c.mapped_slug) || {}).cluster || 'general';
     if (!referenceByCluster.has(cl)) referenceByCluster.set(cl, []);
-    referenceByCluster.get(cl).push({ slug: `/reference/${slug}/`, title: c.query || c.raw_phrasing || slug });
+    referenceByCluster.get(cl).push({ slug: `/reference/${slug}/`, title: plainQuestion(c.query || c.raw_phrasing || slug) });
   }
   const approvedByCluster = new Map();
   for (const t of targetBySlug.values()) {

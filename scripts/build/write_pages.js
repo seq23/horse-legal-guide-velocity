@@ -4,7 +4,7 @@ const { renderLayout } = require('../lib/render_page');
 const { referralNote } = require('../lib/referral_note');
 const { fitDescription, withSubject } = require('../lib/meta_text');
 const { loadPageContent } = require('../lib/content_loader');
-const { renderModule, comparisonSides, quickAnswerForPage } = require('../lib/answer_shape');
+const { renderModule, comparisonSides, quickAnswerForPage, plainQuestion } = require('../lib/answer_shape');
 const { validatePostRenderPage } = require('./validate_page_contract_post_render');
 const { findManifest, loadPatchForManifest, loadPatchForSlug, applyZoneOperations } = require('../lib/page_patch_utils');
 const { breadcrumbNav, pickSiblings, rotate, siblingBlock, wayfindingNav } = require('../lib/site_navigation');
@@ -168,7 +168,7 @@ function loadReferenceByCluster() {
     if (!slug) continue;
     const cluster = c.cluster || 'general';
     if (!bySlug.has(cluster)) bySlug.set(cluster, []);
-    bySlug.get(cluster).push({ slug: `/reference/${slug}/`, title: c.query || c.raw_phrasing || slug });
+    bySlug.get(cluster).push({ slug: `/reference/${slug}/`, title: plainQuestion(c.query || c.raw_phrasing || slug) });
   }
   return bySlug;
 }

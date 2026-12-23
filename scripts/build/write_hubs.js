@@ -5,6 +5,7 @@ const { referralNote } = require('../lib/referral_note');
 const { fitDescription } = require('../lib/meta_text');
 function clean(v) { return String(v || '').replace(/\s+/g, ' ').trim(); }
 const { breadcrumbNav, pickSiblings, rotate, siblingBlock, wayfindingNav } = require('../lib/site_navigation');
+const { plainQuestion } = require('../lib/answer_shape');
 
 function ensureDir(dirPath) {
   fs.mkdirSync(dirPath, { recursive: true });
@@ -27,7 +28,7 @@ function referenceSurfacesByCluster() {
     if (!slug) continue;
     const key = c.cluster || 'general';
     if (!out.has(key)) out.set(key, []);
-    out.get(key).push({ slug: `/reference/${slug}/`, title: c.query || c.raw_phrasing || slug });
+    out.get(key).push({ slug: `/reference/${slug}/`, title: plainQuestion(c.query || c.raw_phrasing || slug) });
   }
   return out;
 }
