@@ -146,7 +146,7 @@ function writePreviews(dist) {
       const body = html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/i)?.[1];
       if (!body) throw new Error(`Missing main in site-change preview: ${url}`);
       const q = require('../lib/search_quality_draft');
-      if (c.id !== q.CHANGE) throw new Error('Unknown site-change preview renderer');
+      if (![q.CHANGE, require('../lib/state_statute_intents').CHANGE].includes(c.id)) throw new Error('Unknown site-change preview renderer');
       const after = q.improveBody({ body, url, preview: true });
       const previewDir = path.join(dir, 'examples', String(i + 1));
       fs.mkdirSync(previewDir, { recursive: true });

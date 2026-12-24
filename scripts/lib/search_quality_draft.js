@@ -14,6 +14,7 @@
  * No URL allowlist, sampled-page patch, invented reviewer or rolling date.
  */
 const { changeApproved, readQueue } = require('./site_changes');
+const stateStatutes = require('./state_statute_intents');
 const CHANGE = 'search-quality-2026w45';
 const SHAPE = 'search-shape-2026w45';
 const esc = s => String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -102,7 +103,7 @@ const formatVariants = {
     answer: 'Identify the original agreement, the condition being addressed, the permitted activity during recovery, the next veterinary update and any agreed change to payment or return arrangements. Record who accepted the change. An educational checklist cannot establish whether a particular amendment is effective under the governing law.'
   }
 };
-function profileFor(title) { return intents.find(p => p.match.test(title)); }
+function profileFor(title) { return [...intents, ...stateStatutes.intents].find(p => p.match.test(title)); }
 function updatedDate(id = SHAPE) {
   const c = readQueue().changes.find(c => c.id === id);
   const d = c?.decided_at || c?.queued_at;
@@ -255,8 +256,9 @@ function improveBody(input) {
   const queued = new Set(readQueue().changes.map(c => c.id));
   // A preview override cannot create a change absent from this site's queue.
   const live = id => queued.has(id) && (preview || changeApproved(id));
-  const on = {topics: live(CHANGE), shape: live(SHAPE)};
-  if (!on.topics && !on.shape) return {body};
+  // Each new-writing intent belongs to one queued change (default CHANGE).
+  const on = {topic: live, shape: live(SHAPE)};
+  if (!live(CHANGE) && !live(stateStatutes.CHANGE) && !on.shape) return {body};
   const result = improveQueryBody(input, on);
   if (!on.shape) return result;
   const done = finishContent(result, url);
@@ -269,7 +271,8 @@ function improveQueryBody({body, title, url}, on) {
   // sampled URL. Every generator rendering that intent uses the same slots.
   const heading = text(body.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i)?.[1] || title);
   const p = !String(url).startsWith('/reference/') && profileFor(heading);
-  if (p && on.topics) return {body: renderIntent(p, body, updatedDate(CHANGE), url), dateModified: updatedDate(CHANGE)};
+  const change = p && (p.change || CHANGE);
+  if (p && on.topic(change)) return {body: renderIntent(p, body, updatedDate(change), url), dateModified: updatedDate(change)};
   if (!on.shape) return {body};
   if (/<section class="signal-block"/.test(body)) return {body: repairQueryPage(body), dateModified: updatedDate()};
   if (url === '/authority/') {
