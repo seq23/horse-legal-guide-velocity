@@ -18,6 +18,11 @@ test('the FAQ holds at least three questions and the top module lists them witho
   }
 });
 
+test('a page with only two checks of its own still answers three', () => {
+  const two = lensFaq({ page_type: 'scenario', title: 'A minor was involved', slug: '/scenario/y/', cluster: 'boarding-training-and-barn-operations' });
+  assert.strictEqual(two.length, 3);
+});
+
 test('a caller that prints no FAQ keeps the answers in the module', () => {
   assert.ok(renderModule(page).html.includes(lensFaq(page)[0].answer));
 });
