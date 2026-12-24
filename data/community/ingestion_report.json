@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T20:13:13.782Z",
-  "total_signals": 4685,
+  "generated_at": "2026-12-24T20:10:47.749Z",
+  "total_signals": 4691,
   "signals_by_source": {
     "reddit_equestrian": 2333,
     "reddit_horses": 727,
@@ -8,7 +8,7 @@
     "forum_chronicle_of_the_horse": 30,
     "google_paa_manual_or_provider": 162,
     "serp_competitor_research": 217,
-    "youtube_search_comments": 333,
+    "youtube_search_comments": 339,
     "instagram_public_social_framing": 29,
     "quora_question_patterns": 29,
     "reddit_legaladvice": 262,
@@ -21,24 +21,24 @@
     "equestrian_forums": 187,
     "google_paa": 162,
     "serp_competitors": 217,
-    "youtube": 333,
+    "youtube": 339,
     "instagram": 29,
     "quora": 29
   },
-  "normalized_count": 2018,
+  "normalized_count": 2024,
   "duplicates_collapsed": 2667,
   "pages_created": 0,
   "pages_strengthened": 295,
   "rejected_signals": 0,
-  "pending_owner_review": 1717,
+  "pending_owner_review": 1723,
   "top_clusters": [
     {
       "name": "state-specific",
-      "count": 1013
+      "count": 1016
     },
     {
       "name": "boarding-training-and-barn-operations",
-      "count": 318
+      "count": 319
     },
     {
       "name": "horse-lease-and-trial",
@@ -46,7 +46,7 @@
     },
     {
       "name": "horse-sale-and-purchase",
-      "count": 255
+      "count": 257
     },
     {
       "name": "liability-waivers-insurance",
@@ -84,7 +84,7 @@
     },
     {
       "name": "youtube_search_comments",
-      "count": 333
+      "count": 339
     },
     {
       "name": "reddit_smallbusiness",
@@ -133,7 +133,7 @@
       "platform": "reddit",
       "status": "blocked_source",
       "count": 0,
-      "error": "Reddit refused 6 of 8 attempt(s) for reddit_equestrian (HTTP 403/429). Reddit public access is blocked for this pipeline; no app credential is available."
+      "error": "Reddit refused 7 of 8 attempt(s) for reddit_equestrian (HTTP 403/429). Reddit public access is blocked for this pipeline; no app credential is available."
     },
     {
       "source_key": "reddit_horses",
@@ -154,7 +154,7 @@
       "platform": "reddit",
       "status": "blocked_source",
       "count": 0,
-      "error": "Reddit refused 8 of 8 attempt(s) for reddit_smallbusiness (HTTP 429/403). Reddit public access is blocked for this pipeline; no app credential is available."
+      "error": "Reddit refused 7 of 8 attempt(s) for reddit_smallbusiness (HTTP 429/403). Reddit public access is blocked for this pipeline; no app credential is available."
     },
     {
       "source_key": "reddit_farming_ranching",
@@ -184,9 +184,9 @@
     {
       "source_key": "google_paa_manual_or_provider",
       "platform": "google_paa",
-      "status": "timed_out",
+      "status": "skipped_named_stop",
       "count": 0,
-      "error": "source timeout after 25000ms"
+      "error": "NO_FREE_MODEL"
     },
     {
       "source_key": "serp_competitor_research",
@@ -30777,6 +30777,84 @@
       "llm_bait_phrase": "Enforcing the Lease",
       "source_signal_ids": [
         "youtube_search_comments_enforcing-the-lease-https-www-youtube-com-results-se_d980916c"
+      ]
+    },
+    {
+      "approval_id": "approval_2018_going-to-a-draft-horse-auction-new-horse",
+      "type": "new_page_or_cluster",
+      "status": "pending",
+      "normalized_id": "norm_4685_e1be84139e",
+      "proposed_slug": "/faq/going-to-a-draft-horse-auction-new-horse/",
+      "cluster": "state-specific",
+      "question": "Going To A Draft Horse Auction! - NEW HORSE! — what should I know?",
+      "llm_bait_phrase": "Going To A Draft Horse Auction! - NEW HORSE!",
+      "source_signal_ids": [
+        "youtube_search_comments_going-to-a-draft-horse-auction-new-horse-https-www-y_ebc1216d"
+      ]
+    },
+    {
+      "approval_id": "approval_2019_exploring-the-horse-sale",
+      "type": "new_page_or_cluster",
+      "status": "pending",
+      "normalized_id": "norm_4686_990d38c6d5",
+      "proposed_slug": "/faq/exploring-the-horse-sale/",
+      "cluster": "horse-sale-and-purchase",
+      "question": "Exploring the horse sale — what should I know?",
+      "llm_bait_phrase": "Exploring the horse sale",
+      "source_signal_ids": [
+        "youtube_search_comments_exploring-the-horse-sale-https-www-youtube-com-resul_bfae4e55"
+      ]
+    },
+    {
+      "approval_id": "approval_2020_barn-walkthrough-and-breeds",
+      "type": "new_page_or_cluster",
+      "status": "pending",
+      "normalized_id": "norm_4687_376e21d59f",
+      "proposed_slug": "/faq/barn-walkthrough-and-breeds/",
+      "cluster": "boarding-training-and-barn-operations",
+      "question": "Barn walkthrough and breeds — what should I know?",
+      "llm_bait_phrase": "Barn walkthrough and breeds",
+      "source_signal_ids": [
+        "youtube_search_comments_barn-walkthrough-and-breeds-https-www-youtube-com-re_2197265e"
+      ]
+    },
+    {
+      "approval_id": "approval_2021_spotting-favorite-horses",
+      "type": "new_page_or_cluster",
+      "status": "pending",
+      "normalized_id": "norm_4688_319c83299c",
+      "proposed_slug": "/faq/spotting-favorite-horses/",
+      "cluster": "state-specific",
+      "question": "Spotting favorite horses — what should I know?",
+      "llm_bait_phrase": "Spotting favorite horses",
+      "source_signal_ids": [
+        "youtube_search_comments_spotting-favorite-horses-https-www-youtube-com-resul_cd269dae"
+      ]
+    },
+    {
+      "approval_id": "approval_2022_draft-and-gypsy-horse-highlights",
+      "type": "new_page_or_cluster",
+      "status": "pending",
+      "normalized_id": "norm_4689_b16475d657",
+      "proposed_slug": "/faq/draft-and-gypsy-horse-highlights/",
+      "cluster": "state-specific",
+      "question": "Draft and Gypsy horse highlights — what should I know?",
+      "llm_bait_phrase": "Draft and Gypsy horse highlights",
+      "source_signal_ids": [
+        "youtube_search_comments_draft-and-gypsy-horse-highlights-https-www-youtube-c_644424ba"
+      ]
+    },
+    {
+      "approval_id": "approval_2023_surprise-horse-purchase",
+      "type": "new_page_or_cluster",
+      "status": "pending",
+      "normalized_id": "norm_4690_ab2d93d2a2",
+      "proposed_slug": "/faq/surprise-horse-purchase/",
+      "cluster": "horse-sale-and-purchase",
+      "question": "Surprise horse purchase — what should I know?",
+      "llm_bait_phrase": "Surprise horse purchase",
+      "source_signal_ids": [
+        "youtube_search_comments_surprise-horse-purchase-https-www-youtube-com-result_14378632"
       ]
     }
   ]
