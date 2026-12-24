@@ -99,7 +99,7 @@ if (automation.legal_review_required !== true) fail('legal_review_required must 
 const admin = read('dist/admin/index.html');
 // The server-side admin capability above is unchanged and still fully asserted.
 // What changed is that it is no longer advertised on the client reviewer's page:
-// /api/admin/github/login returns Cloudflare Error 1101 and
+// /api/admin/github/login has no settings (it answers 503) and
 // /api/admin/github/session reports provider_configured:false, so those six
 // buttons and the two /agency/ links were dead controls in front of a lawyer.
 // The former presence checks are inverted rather than dropped, so the dead

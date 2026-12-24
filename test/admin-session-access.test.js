@@ -36,3 +36,36 @@ test('only ids in the current editorial manifest can be dispatched', async () =>
   assert.equal((await admin.validateSelectedIds(ctx, 'approve_selected', ['draft-fixture'])).length, 1);
   await assert.rejects(() => admin.validateSelectedIds(ctx, 'approve_selected', ['draft-stale']));
 });
+
+// 23 Dec 2026: the live sign-in answered a raw Cloudflare 500 (Error 1101).
+// The route handlers are async, so an error only reaches handleAdminRoute's
+// catch when they are awaited there.
+test('an admin route that fails answers a readable error, never a crash', async () => {
+  const admin = await load();
+  const call = (segments, env = {}, init = {}) => admin.handleAdminRoute(
+    { request: new Request(`https://horselegalguide.com/api/admin/${segments.join('/')}`, init), env }, segments);
+
+  for (const route of ['login', 'callback']) {
+    const response = await call(['github', route]);
+    assert.equal(response.status, 503, `${route} without its settings`);
+    assert.equal((await response.json()).ok, false);
+  }
+
+  const secret = 'fixture-secret';
+  const signed = await admin.signPayload(secret, { login: 'fixture-owner', csrf: 'fixture-csrf', exp: Math.floor(Date.now() / 1000) + 60 });
+  const headers = { cookie: `hlg_github_admin_session=${signed}`, 'x-hlg-admin-csrf': 'fixture-csrf', 'content-type': 'application/json' };
+  const refused = await call(['action'], { ADMIN_SESSION_SECRET: secret, GITHUB_ADMIN_LOGINS: 'fixture-owner' },
+    { method: 'POST', headers, body: JSON.stringify({ action: 'not_a_real_action' }) });
+  assert.equal(refused.status, 400);
+  assert.match((await refused.json()).error, /Unknown admin action/);
+});
+
+test('a configured sign-in still sends the visitor to GitHub', async () => {
+  const admin = await load();
+  const response = await admin.handleAdminRoute({
+    request: new Request('https://horselegalguide.com/api/admin/github/login?return_to=/agency/'),
+    env: { GITHUB_OAUTH_CLIENT_ID: 'fixture-id', GITHUB_OAUTH_CLIENT_SECRET: 'fixture', ADMIN_SESSION_SECRET: 'fixture-secret' },
+  }, ['github', 'login']);
+  assert.equal(response.status, 302);
+  assert.equal(new URL(response.headers.get('location')).host, 'github.com');
+});
