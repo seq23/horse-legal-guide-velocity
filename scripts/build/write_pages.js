@@ -137,6 +137,14 @@ function faqItems(page, queries) {
   })).filter((item) => item.question);
 }
 
+// A comparison or scenario page answers its own checks; a written repair of a
+// reader's search question (question_repairs.json) stays on the page after them.
+function pageFaq(page, queries) {
+  if (!['comparison', 'scenario'].includes(page.page_type)) return faqItems(page, queries);
+  const written = new Set(Object.values(QUESTION_REPAIRS));
+  return [...lensFaq(page), ...faqItems(page, queries).filter((item) => written.has(item.question))];
+}
+
 // The "Bottom-line decision", "Best fit / worst fit" and "Practical verdict"
 // sections were the same sentences on all 78 comparison pages with two names
 // slotted in; the page's own checks now sit in the quick answer and the top
@@ -235,7 +243,7 @@ ${signalBlock(queries)}
 ${defaultBody(page, queries, clusterPhrase)}
 ${COMMON_MISTAKES}
 ${WHAT_NEXT}
-${accordion(['comparison', 'scenario'].includes(page.page_type) ? lensFaq(page) : faqItems(page, queries), 'What else should you check?')}
+${accordion(pageFaq(page, queries), 'What else should you check?')}
 ${formatRelatedLinks(content.related_pages, related)}
 <nav><p><a href="/">Home</a> · <a href="/hubs/${esc(page.cluster)}/">Back to ${esc(clusterHub(page.cluster).title)}</a> · <a href="/reference/">More questions</a></p></nav>
 ${wayfindingNav(page.cluster)}
