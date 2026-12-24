@@ -10,7 +10,7 @@ function readJson(rel, fallback) {
 }
 
 const familyMap = readJson('data/system/query_family_to_shape_map.json', {});
-const { lensesFor, joinLabels } = require('./topic_lenses');
+const { lensesFor, CLUSTER_LENS, DEFAULT_LENS } = require('./topic_lenses');
 
 // Comparison and scenario pages: the rows come from the page's own lenses
 // (scripts/lib/topic_lenses.js), so no two pages share one paragraph set with
@@ -104,8 +104,21 @@ function comparisonRows(page) {
   const lenses = lensesFor(page);
   return [
     ...lenses.map((l) => [l.ask, l.check]),
-    ['Before choosing', `Check whether ${sides.left} or ${sides.right}, as written, answers each question above for the real arrangement.`]
+    ['What should you check before choosing?', `Check whether ${sides.left} or ${sides.right}, as written, answers each of these questions for the real arrangement.`]
   ];
+}
+
+// The visible FAQ of a comparison or scenario page: the page's own checks, each
+// asked as a question. The module at the top lists the questions; the answers
+// are printed once, here (Search Readiness q1, 24 Dec 2026).
+function lensFaq(page) {
+  const comparison = String(page.page_type).toLowerCase() === 'comparison';
+  const rows = comparison ? comparisonRows(page) : lensRows(page);
+  const cluster = CLUSTER_LENS[page.cluster] || DEFAULT_LENS;
+  for (const extra of [cluster, DEFAULT_LENS]) {
+    if (rows.length < 3 && !rows.some(([ask]) => ask === extra.ask)) rows.push([extra.ask, extra.check]);
+  }
+  return rows.map(([question, answer]) => ({ question, answer }));
 }
 
 function costRows(page) {
@@ -169,21 +182,25 @@ function verdictText(page) {
   return quickAnswerForPage(page);
 }
 
-function renderModule(page) {
+// questionsOnly: the caller prints the answers itself, as the page's FAQ.
+function renderModule(page, { questionsOnly = false } = {}) {
   const family = detectQueryFamily(page);
   const moduleType = requiredTopModuleForFamily(family);
   const titleMap = {
-    top_checklist: 'Decision checklist',
-    top_red_flags_block: 'Red flags to look for first',
-    top_comparison_table: 'Fast comparison table',
-    top_cost_table: 'Cost and value drivers',
-    top_timeline: 'Timeline and process map',
-    top_decision_tree: 'Yes / no / depends',
-    top_question_script: 'Questions to ask before acting',
-    top_verdict_block: 'Bottom-line verdict'
+    top_checklist: 'What should you check before deciding?',
+    top_red_flags_block: 'Which red flags should you look for first?',
+    top_comparison_table: 'How do the two compare?',
+    top_cost_table: 'What drives the cost and value?',
+    top_timeline: 'What happens, and in what order?',
+    top_decision_tree: 'Is the answer yes, no or it depends?',
+    top_question_script: 'What should you ask before acting?',
+    top_verdict_block: 'What is the bottom line?'
   };
   let inner = '';
-  if (isLensPage(page)) {
+  if (isLensPage(page) && questionsOnly) {
+    // The marker stays the family's module type; the questions are the page's own.
+    inner = `<ol>${lensFaq(page).map((f) => `<li>${esc(f.question)}</li>`).join('')}</ol>`;
+  } else if (isLensPage(page)) {
     // The marker stays the family's module type; the rows are the page's own.
     const head = String(page.page_type).toLowerCase() === 'comparison' ? ['Decision lens', 'What to check'] : ['Question to settle', 'What to check'];
     const rows = String(page.page_type).toLowerCase() === 'comparison' ? comparisonRows(page) : lensRows(page);
@@ -208,8 +225,8 @@ function renderModule(page) {
   return {
     queryFamily: family,
     moduleType,
-    html: `<section class="answer-shape-module" data-answer-shape="${esc(moduleType)}" data-query-family="${esc(family)}"${isLensPage(page) ? ` data-checks="${esc(lensesFor(page).map((l) => l.label).join('|'))}"` : ''}><span class="eyebrow">At a glance</span><h2>${esc(isLensPage(page) && String(page.page_type).toLowerCase() === 'scenario' ? 'Which questions settle this situation?' : (titleMap[moduleType] || 'At a glance'))}</h2>${inner}</section>`
+    html: `<section class="answer-shape-module" data-answer-shape="${esc(moduleType)}" data-query-family="${esc(family)}"${isLensPage(page) ? ` data-checks="${esc(lensesFor(page).map((l) => l.label).join('|'))}"` : ''}><span class="eyebrow">At a glance</span><h2>${esc(isLensPage(page) && String(page.page_type).toLowerCase() === 'scenario' ? 'Which questions settle this situation?' : (titleMap[moduleType] || 'What matters most here?'))}</h2>${inner}</section>`
   };
 }
 
-module.exports = { detectQueryFamily, requiredTopModuleForFamily, renderModule, comparisonSides, quickAnswerForPage, plainQuestion };
+module.exports = { detectQueryFamily, requiredTopModuleForFamily, renderModule, comparisonSides, quickAnswerForPage, plainQuestion, lensFaq };
