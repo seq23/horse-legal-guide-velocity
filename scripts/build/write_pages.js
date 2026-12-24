@@ -4,7 +4,7 @@ const { renderLayout } = require('../lib/render_page');
 const { referralNote } = require('../lib/referral_note');
 const { fitDescription, withSubject } = require('../lib/meta_text');
 const { loadPageContent } = require('../lib/content_loader');
-const { renderModule, comparisonSides, quickAnswerForPage, plainQuestion } = require('../lib/answer_shape');
+const { renderModule, comparisonSides, quickAnswerForPage, plainQuestion, lensFaq } = require('../lib/answer_shape');
 const { validatePostRenderPage } = require('./validate_page_contract_post_render');
 const { findManifest, loadPatchForManifest, loadPatchForSlug, applyZoneOperations } = require('../lib/page_patch_utils');
 const { breadcrumbNav, clusterHub, pickSiblings, rotate, siblingBlock, wayfindingNav } = require('../lib/site_navigation');
@@ -32,7 +32,7 @@ function formatRelatedLinks(relatedPages = [], fallbackPages = []) {
     if (!alt) return `<li>${esc(item)}</li>`;
     return `<li><a href="${esc(alt[2])}">${esc(alt[1])}</a></li>`;
   }).join('\n');
-  return `<section data-editable-zone="related_links_block"><h2>Related pages</h2><ul>${items}</ul></section>`;
+  return `<section data-editable-zone="related_links_block"><h2>Which pages are related?</h2><ul>${items}</ul></section>`;
 }
 
 function clusterContext(cluster) {
@@ -210,7 +210,7 @@ function writeApprovedPages(distDir, approvedPages) {
     const related = [...clusterPeers.slice(0, 5), ...rotate(clusterPeers, page.slug)]
       .filter((p, i, arr) => arr.findIndex((q) => q.slug === p.slug) === i)
       .slice(0, RELATED_LINK_CAP);
-    const answerShape = renderModule(page);
+    const answerShape = renderModule(page, { questionsOnly: true });
     const rawQuick = String(content.quick_answer || page.quick_answer || '').trim();
     const normalizedQuick = rawQuick.replace(/^short answer:\s*/i, '');
     const hedgedQuick = /^(generally|usually|it depends|depends|often)\b/i.test(normalizedQuick);
@@ -235,7 +235,7 @@ ${signalBlock(queries)}
 ${defaultBody(page, queries, clusterPhrase)}
 ${COMMON_MISTAKES}
 ${WHAT_NEXT}
-${accordion(faqItems(page, queries), 'Common questions')}
+${accordion(['comparison', 'scenario'].includes(page.page_type) ? lensFaq(page) : faqItems(page, queries), 'What else should you check?')}
 ${formatRelatedLinks(content.related_pages, related)}
 <nav><p><a href="/">Home</a> · <a href="/hubs/${esc(page.cluster)}/">Back to ${esc(clusterHub(page.cluster).title)}</a> · <a href="/reference/">More questions</a></p></nav>
 ${wayfindingNav(page.cluster)}
@@ -253,7 +253,7 @@ ${routingBlock()}`;
       ...otherHubs(page.cluster).map((h) => ({ slug: h.slug, title: h.title })),
     ]);
     const topUpHtml = siblingBlock({
-      heading: `More on ${clusterHub(page.cluster).title}`,
+      heading: `What else covers ${clusterHub(page.cluster).title}?`,
       intro: 'Related questions, and other topics on the site.',
       items: topUp,
     });

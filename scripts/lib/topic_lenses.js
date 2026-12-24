@@ -208,4 +208,4 @@ function joinLabels(labels) {
   return `${labels.slice(0, -1).join(', ')} and ${labels[labels.length - 1]}`;
 }
 
-module.exports = { LENSES, CLUSTER_LENS, lensesFor, joinLabels, MAX_LENSES };
+module.exports = { LENSES, CLUSTER_LENS, DEFAULT_LENS, lensesFor, joinLabels, MAX_LENSES };
