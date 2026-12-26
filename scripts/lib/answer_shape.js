@@ -12,14 +12,14 @@ function readJson(rel, fallback) {
 const familyMap = readJson('data/system/query_family_to_shape_map.json', {});
 const { lensesFor, CLUSTER_LENS, DEFAULT_LENS } = require('./topic_lenses');
 
-// Comparison and scenario pages: the rows come from the page's own lenses
-// (scripts/lib/topic_lenses.js), so no two pages share one paragraph set with
-// only the names swapped in (Search Readiness q1, 17 Nov 2026).
-function isLensPage(page) {
-  return ['comparison', 'scenario'].includes(String(page.page_type || '').toLowerCase());
-}
+// Every query page's rows come from its own lenses (scripts/lib/topic_lenses.js),
+// so no two pages share one paragraph set with only the names swapped in (Search
+// Readiness q1: comparison and scenario pages 17 Nov 2026, the rest 26 Dec 2026).
 function lensRows(page) {
   return lensesFor(page).map((l) => [l.ask, l.check]);
+}
+function isComparison(page) {
+  return String(page.page_type || '').toLowerCase() === 'comparison';
 }
 
 function esc(value) {
@@ -79,26 +79,6 @@ function comparisonSides(page) {
   return { left: 'option one', right: 'option two' };
 }
 
-function checklistItems() {
-  return [
-    'Identify the controlling document, email trail, invoice, waiver, or policy before arguing about conclusions.',
-    'Match the real-world facts to the issue: money, possession, horse care, disclosure, injury, authority, or timing.',
-    'Confirm which state law, venue, or equine-activity rule may change the answer.',
-    'Separate what was promised verbally from what can actually be proved in writing.',
-    'Use this page to sort your facts, then ask an equine lawyer about your own situation.'
-  ];
-}
-
-function redFlagItems(page) {
-  return [
-    'The document uses broad language but never explains who pays, who decides, or who carries the risk.',
-    'Important promises were made in texts or calls but never moved into the signed document.',
-    'Your situation turns on state law, but the paperwork reads like a generic internet template.',
-    'Money, care, training authority, transport, or emergency decisions are left vague.',
-    'One side is pushing for speed while resisting written clarification.'
-  ];
-}
-
 function comparisonRows(page) {
   const sides = comparisonSides(page);
   const lenses = lensesFor(page);
@@ -108,52 +88,16 @@ function comparisonRows(page) {
   ];
 }
 
-// The visible FAQ of a comparison or scenario page: the page's own checks, each
-// asked as a question. The module at the top lists the questions; the answers
-// are printed once, here (Search Readiness q1, 24 Dec 2026).
+// The visible FAQ of a query page: the page's own checks, each asked as a
+// question. The module at the top lists the questions; the answers are printed
+// once, here (Search Readiness q1, 24 Dec 2026).
 function lensFaq(page) {
-  const comparison = String(page.page_type).toLowerCase() === 'comparison';
-  const rows = comparison ? comparisonRows(page) : lensRows(page);
+  const rows = isComparison(page) ? comparisonRows(page) : lensRows(page);
   const cluster = CLUSTER_LENS[page.cluster] || DEFAULT_LENS;
   for (const extra of [cluster, DEFAULT_LENS]) {
     if (rows.length < 3 && !rows.some(([ask]) => ask === extra.ask)) rows.push([extra.ask, extra.check]);
   }
   return rows.map(([question, answer]) => ({ question, answer }));
-}
-
-function costRows(page) {
-  return [
-    ['Base issue', 'What payment, refund, boarding charge, sale price, care cost, or damages number is actually in dispute?'],
-    ['What drives variance?', 'Contract terms, emergency decisions, timing, mitigation, proof, and state-law remedies can all move the number.'],
-    ['What people forget', 'Extra costs often come from transport, vet care, delay, replacement decisions, storage, or escalation costs.'],
-    ['What to document', 'Invoices, texts, vet records, photos, boarding logs, and timeline notes usually matter more than opinions.']
-  ];
-}
-
-function timelineRows(page) {
-  return [
-    ['Phase 1 — stabilize facts', 'Identify the horse, people, date, documents, payments, and any immediate care or possession problem.'],
-    ['Phase 2 — preserve the record', 'Save texts, emails, invoices, photos, contracts, waivers, and any public statements.'],
-    ['Phase 3 — frame the issue', 'Decide whether the conflict is about sale, boarding, lease, liability, payment, care, or business authority.'],
-    ['Phase 4 — choose the next move', 'That may mean clarifying in writing, sending a formal notice, negotiating, or escalating to counsel.']
-  ];
-}
-
-function decisionRows(page) {
-  return [
-    ['Yes', 'You may have a real issue if the facts, documents, and written promises line up clearly in your favor.'],
-    ['No', 'You may not have a strong path if the key promise was never documented or the risk was clearly assigned against you.'],
-    ['It depends', 'Most horse-world disputes hinge on the exact agreement, the written record, and the state-specific rule set.']
-  ];
-}
-
-function scriptRows(page) {
-  return [
-    ['What document actually controls this situation?', 'A strong answer points to a specific signed document, clause, or written policy.'],
-    ['What happens if the facts change fast?', 'A strong answer explains notice, emergency authority, payment, and decision rights.'],
-    ['Where does the risk sit if something goes wrong?', 'A strong answer allocates responsibility instead of staying vague.'],
-    ['What would you want preserved in writing right now?', 'A strong answer focuses on the paper trail, not verbal assumptions.']
-  ];
 }
 
 // Some stored queries wrap a page's own question in a second one ("What equine
@@ -174,12 +118,12 @@ function quickAnswerForPage(page) {
   }
   const stem = sentenceCase(plainQuestion(page.primary_query || page.title));
   // The next sentence stands on its own: a title or a question cannot be its subject.
+  // It ends on the page's own check; the which-state check is the last resort,
+  // because it opens every state page the same way.
+  const lenses = lensesFor(page);
+  const own = lenses.find((l) => l.id !== 'state') || lenses[0];
   const opening = `${/[.?!]$/.test(stem) ? stem : `${stem}.`} Custom or a verbal understanding alone usually does not settle this.`;
-  return `Short answer: ${opening} Start with the controlling document, the real timeline, what changed hands, and the state-specific rule that actually governs the relationship, then answer from there.`;
-}
-
-function verdictText(page) {
-  return quickAnswerForPage(page);
+  return `Short answer: ${opening} ${own.check}`;
 }
 
 // questionsOnly: the caller prints the answers itself, as the page's FAQ.
@@ -196,36 +140,23 @@ function renderModule(page, { questionsOnly = false } = {}) {
     top_question_script: 'What should you ask before acting?',
     top_verdict_block: 'What is the bottom line?'
   };
-  let inner = '';
-  if (isLensPage(page) && questionsOnly) {
-    // The marker stays the family's module type; the questions are the page's own.
+  // The marker stays the family's module type; the rows are the page's own, so
+  // only a comparison keeps the family's heading.
+  const scenario = String(page.page_type || '').toLowerCase() === 'scenario';
+  const heading = isComparison(page) ? (titleMap[moduleType] || 'How do the two compare?')
+    : scenario ? 'Which questions settle this situation?' : 'Which questions settle this?';
+  let inner;
+  if (questionsOnly) {
     inner = `<ol>${lensFaq(page).map((f) => `<li>${esc(f.question)}</li>`).join('')}</ol>`;
-  } else if (isLensPage(page)) {
-    // The marker stays the family's module type; the rows are the page's own.
-    const head = String(page.page_type).toLowerCase() === 'comparison' ? ['Decision lens', 'What to check'] : ['Question to settle', 'What to check'];
-    const rows = String(page.page_type).toLowerCase() === 'comparison' ? comparisonRows(page) : lensRows(page);
-    inner = `<table><thead><tr><th>${head[0]}</th><th>${head[1]}</th></tr></thead><tbody>${rows.map(([a,b]) => `<tr><td>${esc(a)}</td><td>${esc(b)}</td></tr>`).join('')}</tbody></table>`;
-  } else if (moduleType === 'top_checklist') {
-    inner = `<ol>${checklistItems().map((item) => `<li>${esc(item)}</li>`).join('')}</ol>`;
-  } else if (moduleType === 'top_red_flags_block') {
-    inner = `<ul>${redFlagItems(page).map((item) => `<li><strong>Red flag:</strong> ${esc(item)}</li>`).join('')}</ul>`;
-  } else if (moduleType === 'top_comparison_table') {
-    inner = `<table><thead><tr><th>Decision lens</th><th>What matters</th></tr></thead><tbody>${comparisonRows(page).map(([a,b]) => `<tr><td>${esc(a)}</td><td>${esc(b)}</td></tr>`).join('')}</tbody></table>`;
-  } else if (moduleType === 'top_cost_table') {
-    inner = `<table><thead><tr><th>Cost lens</th><th>What matters</th></tr></thead><tbody>${costRows(page).map(([a,b]) => `<tr><td>${esc(a)}</td><td>${esc(b)}</td></tr>`).join('')}</tbody></table>`;
-  } else if (moduleType === 'top_timeline') {
-    inner = `<table><thead><tr><th>Phase</th><th>What happens</th></tr></thead><tbody>${timelineRows(page).map(([a,b]) => `<tr><td>${esc(a)}</td><td>${esc(b)}</td></tr>`).join('')}</tbody></table>`;
-  } else if (moduleType === 'top_decision_tree') {
-    inner = `<table><thead><tr><th>Answer path</th><th>How to think about it</th></tr></thead><tbody>${decisionRows(page).map(([a,b]) => `<tr><td>${esc(a)}</td><td>${esc(b)}</td></tr>`).join('')}</tbody></table>`;
-  } else if (moduleType === 'top_question_script') {
-    inner = `<table><thead><tr><th>Question to ask</th><th>What a strong answer sounds like</th></tr></thead><tbody>${scriptRows(page).map(([a,b]) => `<tr><td>${esc(a)}</td><td>${esc(b)}</td></tr>`).join('')}</tbody></table>`;
   } else {
-    inner = `<p>${esc(verdictText(page))}</p>`;
+    const head = isComparison(page) ? ['Decision lens', 'What to check'] : ['Question to settle', 'What to check'];
+    const rows = isComparison(page) ? comparisonRows(page) : lensRows(page);
+    inner = `<table><thead><tr><th>${head[0]}</th><th>${head[1]}</th></tr></thead><tbody>${rows.map(([a,b]) => `<tr><td>${esc(a)}</td><td>${esc(b)}</td></tr>`).join('')}</tbody></table>`;
   }
   return {
     queryFamily: family,
     moduleType,
-    html: `<section class="answer-shape-module" data-answer-shape="${esc(moduleType)}" data-query-family="${esc(family)}"${isLensPage(page) ? ` data-checks="${esc(lensesFor(page).map((l) => l.label).join('|'))}"` : ''}><span class="eyebrow">At a glance</span><h2>${esc(isLensPage(page) && String(page.page_type).toLowerCase() === 'scenario' ? 'Which questions settle this situation?' : (titleMap[moduleType] || 'What matters most here?'))}</h2>${inner}</section>`
+    html: `<section class="answer-shape-module" data-answer-shape="${esc(moduleType)}" data-query-family="${esc(family)}" data-checks="${esc(lensesFor(page).map((l) => l.label).join('|'))}"><span class="eyebrow">At a glance</span><h2>${esc(heading)}</h2>${inner}</section>`
   };
 }
 

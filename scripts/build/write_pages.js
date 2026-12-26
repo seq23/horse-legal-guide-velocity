@@ -137,12 +137,14 @@ function faqItems(page, queries) {
   })).filter((item) => item.question);
 }
 
-// A comparison or scenario page answers its own checks; a written repair of a
-// reader's search question (question_repairs.json) stays on the page after them.
+// A query page answers its own checks. A written repair of a reader's search
+// question (question_repairs.json) stays on the page after them; a comparison or
+// scenario page takes no other stored query.
 function pageFaq(page, queries) {
-  if (!['comparison', 'scenario'].includes(page.page_type)) return faqItems(page, queries);
+  const asked = faqItems(page, queries);
+  if (!['comparison', 'scenario'].includes(page.page_type)) return [...lensFaq(page), ...asked];
   const written = new Set(Object.values(QUESTION_REPAIRS));
-  return [...lensFaq(page), ...faqItems(page, queries).filter((item) => written.has(item.question))];
+  return [...lensFaq(page), ...asked.filter((item) => written.has(item.question))];
 }
 
 // The "Bottom-line decision", "Best fit / worst fit" and "Practical verdict"
