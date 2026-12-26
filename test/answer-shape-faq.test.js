@@ -1,9 +1,11 @@
 'use strict';
-// Search Readiness q1 (24 Dec 2026): a comparison or scenario page answers its
+// Search Readiness q1 (24 and 26 Dec 2026): a query page answers its
 // own checks as a visible FAQ, and names that FAQ and its opening as speakable.
 const test = require('node:test');
 const assert = require('node:assert');
-const { renderModule, lensFaq } = require('../scripts/lib/answer_shape');
+const fs = require('fs');
+const path = require('path');
+const { renderModule, lensFaq, quickAnswerForPage } = require('../scripts/lib/answer_shape');
 const { renderLayout } = require('../scripts/lib/render_page');
 
 const page = { page_type: 'scenario', title: 'A boarding agreement does not mention emergency care. What now?', slug: '/scenario/x/', cluster: 'boarding-training-and-barn-operations' };
@@ -32,4 +34,19 @@ test('speakable names only the parts the page has', () => {
   assert.deepStrictEqual(selectors('<h1>T</h1><p class="site-definition">D</p><section class="accordion-section faq-accordion"></section>'), ['.site-definition', '.faq-accordion']);
   assert.deepStrictEqual(selectors('<h1>T</h1><section class="quick-answer-block"><p>A</p></section>'), ['.quick-answer-block p']);
   assert.deepStrictEqual(selectors('<h1>T</h1><p>A</p>'), []);
+});
+
+test('a state page answers its own checks, not the shared red-flag list', () => {
+  const state = { page_type: 'state', title: 'Do I Need Warning Signs in North Carolina?', slug: '/state/north-carolina/do-i-need-warning-signs/', cluster: 'state-specific' };
+  const module_ = renderModule(state, { questionsOnly: true }).html;
+  assert.ok(module_.includes('Does the state have an equine activity statute'), 'the page’s own question is missing');
+  assert.ok(!module_.includes('Red flag'), 'the shared list is back');
+  assert.ok(module_.includes('data-checks="which state’s rules apply|what the state’s equine activity statute asks for"'));
+  const quick = quickAnswerForPage(state);
+  assert.ok(quick.endsWith('use that wording.'), quick);
+});
+
+test('the built state page shows that FAQ', () => {
+  const html = fs.readFileSync(path.join(__dirname, '..', 'dist', 'state', 'north-carolina', 'do-i-need-warning-signs', 'index.html'), 'utf8');
+  assert.match(html, /faq-accordion[\s\S]*<summary>Does the state have an equine activity statute/);
 });
