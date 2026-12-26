@@ -1,11 +1,11 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-25T20:06:09.000Z",
-  "source_fingerprint": "b77094bfa0d8bd8de4fb24e45770754402e97d31e7eac3686b4ee54b5c7b07ff",
+  "generated_at": "2026-12-26T14:08:57.000Z",
+  "source_fingerprint": "0054a62cfff25b6c2c5eacea04398c7ef406d63a844e2c141e7d5b259a8761fc",
   "policy": "Owner approval required before any live-page search control or page patch is applied.",
   "summary": {
-    "total": 26,
-    "pending_owner_approval": 26,
+    "total": 23,
+    "pending_owner_approval": 23,
     "approved": 0,
     "applied": 0,
     "rejected": 0
@@ -53,21 +53,19 @@
       "approved_at": null,
       "applied_at": null,
       "rejected_at": null,
-      "candidate_primary": "/therapeutic/am-i-subject-to-hipaa-in-equine-therapy/",
+      "candidate_primary": "/state/illinois/what-does-illinois-equine-liability-law-cover/",
       "members": [
-        "/therapeutic/am-i-subject-to-hipaa-in-equine-therapy/",
-        "/therapeutic/do-i-need-insurance-for-therapeutic-riding/",
-        "/therapeutic/how-do-i-start-an-equine-assisted-therapy-program-legally/",
-        "/therapeutic/what-legal-requirements-apply-to-therapeutic-riding-programs/",
-        "/therapeutic/what-waivers-are-required-for-equine-therapy-programs/"
+        "/state/illinois/what-does-illinois-equine-liability-law-cover/",
+        "/state/north-carolina/do-i-need-warning-signs/",
+        "/state/north-carolina/what-does-north-carolina-equine-liability-law-cover/"
       ],
       "families": [
-        "therapeutic"
+        "state"
       ],
       "reasons": [
         "high_body_similarity"
       ],
-      "maximum_body_similarity": 0.9558,
+      "maximum_body_similarity": 0.9314,
       "suggested_actions": [
         "differentiate_patch"
       ],
@@ -85,19 +83,21 @@
       "approved_at": null,
       "applied_at": null,
       "rejected_at": null,
-      "candidate_primary": "/leases/what-liability-applies-in-a-horse-property-lease/",
+      "candidate_primary": "/scenario/a-therapeutic-riding-program-collects-health-information-what-should-be-reviewed/",
       "members": [
-        "/leases/what-liability-applies-in-a-horse-property-lease/",
-        "/leases/what-should-be-included-in-a-barn-lease/",
-        "/leases/who-is-responsible-for-repairs-in-a-barn-lease/"
+        "/scenario/a-therapeutic-riding-program-collects-health-information-what-should-be-reviewed/",
+        "/therapeutic/am-i-subject-to-hipaa-in-equine-therapy/",
+        "/therapeutic/how-do-i-start-an-equine-assisted-therapy-program-legally/",
+        "/therapeutic/what-legal-requirements-apply-to-therapeutic-riding-programs/"
       ],
       "families": [
-        "leases"
+        "scenario",
+        "therapeutic"
       ],
       "reasons": [
         "high_body_similarity"
       ],
-      "maximum_body_similarity": 0.9499,
+      "maximum_body_similarity": 0.9228,
       "suggested_actions": [
         "differentiate_patch"
       ],
@@ -109,135 +109,6 @@
     {
       "proposal_id": "remediation-uniqueness-0004",
       "ledger_id": "uniqueness-0004",
-      "status": "pending_owner_approval",
-      "approved_action": null,
-      "approved_by": null,
-      "approved_at": null,
-      "applied_at": null,
-      "rejected_at": null,
-      "candidate_primary": "/business/partnership-agreement-for-horse-business/",
-      "members": [
-        "/business/do-i-need-an-llc-to-start-a-horse-business/",
-        "/business/horse-syndicate-legal-structure/",
-        "/business/how-do-i-legally-start-a-horse-business/",
-        "/business/how-do-i-separate-my-horse-business-from-personal-assets/",
-        "/business/how-to-start-a-boarding-barn-legally/",
-        "/business/how-to-start-a-horse-retail-business/",
-        "/business/how-to-start-a-training-barn-legally/",
-        "/business/how-to-start-an-equine-apparel-business/",
-        "/business/how-to-start-an-equine-assisted-therapy-business/",
-        "/business/joint-venture-agreement-equine-business/",
-        "/business/partnership-agreement-for-horse-business/",
-        "/business/what-legal-documents-do-i-need-for-a-horse-business/"
-      ],
-      "families": [
-        "business"
-      ],
-      "reasons": [
-        "high_body_similarity"
-      ],
-      "maximum_body_similarity": 0.9298,
-      "suggested_actions": [
-        "differentiate_patch"
-      ],
-      "recommendation": "Review substantive differentiation versus consolidation. No route, canonical, robots directive, or redirect change is authorized by this ledger.",
-      "approval_required_for_live_change": true,
-      "automatic_live_change": false,
-      "patch_plan": null
-    },
-    {
-      "proposal_id": "remediation-uniqueness-0005",
-      "ledger_id": "uniqueness-0005",
-      "status": "pending_owner_approval",
-      "approved_action": null,
-      "approved_by": null,
-      "approved_at": null,
-      "applied_at": null,
-      "rejected_at": null,
-      "candidate_primary": "/state/north-carolina/do-i-need-a-horse-sale-contract/",
-      "members": [
-        "/state/illinois/what-does-illinois-equine-liability-law-cover/",
-        "/state/north-carolina/do-i-need-a-horse-sale-contract/",
-        "/state/north-carolina/what-does-north-carolina-equine-liability-law-cover/",
-        "/state/south-carolina/do-i-need-a-liability-waiver/"
-      ],
-      "families": [
-        "state"
-      ],
-      "reasons": [
-        "high_body_similarity"
-      ],
-      "maximum_body_similarity": 0.9253,
-      "suggested_actions": [
-        "differentiate_patch"
-      ],
-      "recommendation": "Review substantive differentiation versus consolidation. No route, canonical, robots directive, or redirect change is authorized by this ledger.",
-      "approval_required_for_live_change": true,
-      "automatic_live_change": false,
-      "patch_plan": null
-    },
-    {
-      "proposal_id": "remediation-uniqueness-0006",
-      "ledger_id": "uniqueness-0006",
-      "status": "pending_owner_approval",
-      "approved_action": null,
-      "approved_by": null,
-      "approved_at": null,
-      "applied_at": null,
-      "rejected_at": null,
-      "candidate_primary": "/liability/what-type-of-insurance-do-horse-owners-need/",
-      "members": [
-        "/liability/what-is-the-equine-activity-liability-act/",
-        "/liability/what-type-of-insurance-do-horse-owners-need/",
-        "/liability/what-type-of-insurance-do-trainers-need/"
-      ],
-      "families": [
-        "liability"
-      ],
-      "reasons": [
-        "high_body_similarity"
-      ],
-      "maximum_body_similarity": 0.9248,
-      "suggested_actions": [
-        "differentiate_patch"
-      ],
-      "recommendation": "Review substantive differentiation versus consolidation. No route, canonical, robots directive, or redirect change is authorized by this ledger.",
-      "approval_required_for_live_change": true,
-      "automatic_live_change": false,
-      "patch_plan": null
-    },
-    {
-      "proposal_id": "remediation-uniqueness-0007",
-      "ledger_id": "uniqueness-0007",
-      "status": "pending_owner_approval",
-      "approved_action": null,
-      "approved_by": null,
-      "approved_at": null,
-      "applied_at": null,
-      "rejected_at": null,
-      "candidate_primary": "/faq/who-is-responsible-after-a-horse-sale-is-completed/",
-      "members": [
-        "/faq/what-should-be-included-in-a-horse-sale-contract/",
-        "/faq/who-is-responsible-after-a-horse-sale-is-completed/"
-      ],
-      "families": [
-        "faq"
-      ],
-      "reasons": [
-        "high_body_similarity"
-      ],
-      "maximum_body_similarity": 0.9186,
-      "suggested_actions": [
-        "differentiate_patch"
-      ],
-      "recommendation": "Review substantive differentiation versus consolidation. No route, canonical, robots directive, or redirect change is authorized by this ledger.",
-      "approval_required_for_live_change": true,
-      "automatic_live_change": false,
-      "patch_plan": null
-    },
-    {
-      "proposal_id": "remediation-uniqueness-0008",
-      "ledger_id": "uniqueness-0008",
       "status": "pending_owner_approval",
       "approved_action": null,
       "approved_by": null,
@@ -267,27 +138,28 @@
       "patch_plan": null
     },
     {
-      "proposal_id": "remediation-uniqueness-0009",
-      "ledger_id": "uniqueness-0009",
+      "proposal_id": "remediation-uniqueness-0005",
+      "ledger_id": "uniqueness-0005",
       "status": "pending_owner_approval",
       "approved_action": null,
       "approved_by": null,
       "approved_at": null,
       "applied_at": null,
       "rejected_at": null,
-      "candidate_primary": "/liability/do-i-need-a-warning-sign-at-my-barn/",
+      "candidate_primary": "/business/can-i-run-a-horse-business-under-another-company/",
       "members": [
-        "/liability/do-i-need-a-liability-waiver-for-my-horse-business/",
-        "/liability/do-i-need-a-warning-sign-at-my-barn/",
-        "/liability/do-i-need-insurance-for-my-horse-business/"
+        "/business/can-i-run-a-horse-business-under-another-company/",
+        "/business/how-do-i-legally-start-a-horse-business/",
+        "/business/how-do-i-separate-my-horse-business-from-personal-assets/",
+        "/business/how-to-start-a-horse-retail-business/"
       ],
       "families": [
-        "liability"
+        "business"
       ],
       "reasons": [
         "high_body_similarity"
       ],
-      "maximum_body_similarity": 0.9158,
+      "maximum_body_similarity": 0.9089,
       "suggested_actions": [
         "differentiate_patch"
       ],
@@ -297,8 +169,8 @@
       "patch_plan": null
     },
     {
-      "proposal_id": "remediation-uniqueness-0010",
-      "ledger_id": "uniqueness-0010",
+      "proposal_id": "remediation-uniqueness-0006",
+      "ledger_id": "uniqueness-0006",
       "status": "pending_owner_approval",
       "approved_action": null,
       "approved_by": null,
@@ -327,22 +199,17 @@
       "patch_plan": null
     },
     {
-      "proposal_id": "remediation-uniqueness-0011",
-      "ledger_id": "uniqueness-0011",
+      "proposal_id": "remediation-uniqueness-0007",
+      "ledger_id": "uniqueness-0007",
       "status": "pending_owner_approval",
       "approved_action": null,
       "approved_by": null,
       "approved_at": null,
       "applied_at": null,
       "rejected_at": null,
-      "candidate_primary": "/ip/how-do-i-protect-my-horse-business-brand/",
+      "candidate_primary": "/ip/do-i-need-a-contract-for-a-sponsorship/",
       "members": [
-        "/ip/can-a-sponsor-use-my-image-without-permission/",
         "/ip/do-i-need-a-contract-for-a-sponsorship/",
-        "/ip/do-i-need-a-trademark-for-an-equestrian-brand/",
-        "/ip/how-do-i-get-a-sponsorship-for-horse-riding/",
-        "/ip/how-do-i-protect-my-horse-business-brand/",
-        "/ip/should-i-trademark-my-barn-name/",
         "/ip/what-should-be-in-an-equestrian-sponsorship-agreement/"
       ],
       "families": [
@@ -351,7 +218,7 @@
       "reasons": [
         "high_body_similarity"
       ],
-      "maximum_body_similarity": 0.9075,
+      "maximum_body_similarity": 0.8962,
       "suggested_actions": [
         "differentiate_patch"
       ],
@@ -361,38 +228,8 @@
       "patch_plan": null
     },
     {
-      "proposal_id": "remediation-uniqueness-0012",
-      "ledger_id": "uniqueness-0012",
-      "status": "pending_owner_approval",
-      "approved_action": null,
-      "approved_by": null,
-      "approved_at": null,
-      "applied_at": null,
-      "rejected_at": null,
-      "candidate_primary": "/disputes/how-serious-is-a-legal-demand-letter/",
-      "members": [
-        "/disputes/can-a-contract-dispute-be-resolved-without-court/",
-        "/disputes/do-i-need-a-lawyer-to-respond-to-a-demand-letter/",
-        "/disputes/how-serious-is-a-legal-demand-letter/"
-      ],
-      "families": [
-        "disputes"
-      ],
-      "reasons": [
-        "high_body_similarity"
-      ],
-      "maximum_body_similarity": 0.9021,
-      "suggested_actions": [
-        "differentiate_patch"
-      ],
-      "recommendation": "Review substantive differentiation versus consolidation. No route, canonical, robots directive, or redirect change is authorized by this ledger.",
-      "approval_required_for_live_change": true,
-      "automatic_live_change": false,
-      "patch_plan": null
-    },
-    {
-      "proposal_id": "remediation-uniqueness-0013",
-      "ledger_id": "uniqueness-0013",
+      "proposal_id": "remediation-uniqueness-0008",
+      "ledger_id": "uniqueness-0008",
       "status": "pending_owner_approval",
       "approved_action": null,
       "approved_by": null,
@@ -420,8 +257,8 @@
       "patch_plan": null
     },
     {
-      "proposal_id": "remediation-uniqueness-0014",
-      "ledger_id": "uniqueness-0014",
+      "proposal_id": "remediation-uniqueness-0009",
+      "ledger_id": "uniqueness-0009",
       "status": "pending_owner_approval",
       "approved_action": null,
       "approved_by": null,
@@ -449,49 +286,18 @@
       "patch_plan": null
     },
     {
-      "proposal_id": "remediation-uniqueness-0015",
-      "ledger_id": "uniqueness-0015",
+      "proposal_id": "remediation-uniqueness-0010",
+      "ledger_id": "uniqueness-0010",
       "status": "pending_owner_approval",
       "approved_action": null,
       "approved_by": null,
       "approved_at": null,
       "applied_at": null,
       "rejected_at": null,
-      "candidate_primary": "/boarding/what-should-be-included-in-a-training-agreement/",
+      "candidate_primary": "/leases/who-is-responsible-for-repairs-in-a-barn-lease/",
       "members": [
-        "/boarding/what-liability-does-a-trainer-have/",
-        "/boarding/what-should-be-included-in-a-training-agreement/",
-        "/boarding/who-is-liable-if-a-horse-is-injured-while-boarded/",
-        "/boarding/who-pays-vet-bills-while-a-horse-is-boarded/"
-      ],
-      "families": [
-        "boarding"
-      ],
-      "reasons": [
-        "high_body_similarity"
-      ],
-      "maximum_body_similarity": 0.8772,
-      "suggested_actions": [
-        "differentiate_patch"
-      ],
-      "recommendation": "Review substantive differentiation versus consolidation. No route, canonical, robots directive, or redirect change is authorized by this ledger.",
-      "approval_required_for_live_change": true,
-      "automatic_live_change": false,
-      "patch_plan": null
-    },
-    {
-      "proposal_id": "remediation-uniqueness-0016",
-      "ledger_id": "uniqueness-0016",
-      "status": "pending_owner_approval",
-      "approved_action": null,
-      "approved_by": null,
-      "approved_at": null,
-      "applied_at": null,
-      "rejected_at": null,
-      "candidate_primary": "/leases/who-pays-vet-bills-in-a-horse-lease/",
-      "members": [
-        "/leases/what-is-a-horse-trial-agreement/",
-        "/leases/who-pays-vet-bills-in-a-horse-lease/"
+        "/leases/what-should-be-included-in-a-barn-lease/",
+        "/leases/who-is-responsible-for-repairs-in-a-barn-lease/"
       ],
       "families": [
         "leases"
@@ -499,7 +305,7 @@
       "reasons": [
         "high_body_similarity"
       ],
-      "maximum_body_similarity": 0.8759,
+      "maximum_body_similarity": 0.8876,
       "suggested_actions": [
         "differentiate_patch"
       ],
@@ -509,8 +315,66 @@
       "patch_plan": null
     },
     {
-      "proposal_id": "remediation-uniqueness-0017",
-      "ledger_id": "uniqueness-0017",
+      "proposal_id": "remediation-uniqueness-0011",
+      "ledger_id": "uniqueness-0011",
+      "status": "pending_owner_approval",
+      "approved_action": null,
+      "approved_by": null,
+      "approved_at": null,
+      "applied_at": null,
+      "rejected_at": null,
+      "candidate_primary": "/faq/what-happens-if-a-horse-becomes-lame-after-sale/",
+      "members": [
+        "/faq/what-happens-if-a-horse-becomes-lame-after-sale/",
+        "/faq/when-does-ownership-legally-transfer-in-a-horse-sale/"
+      ],
+      "families": [
+        "faq"
+      ],
+      "reasons": [
+        "high_body_similarity"
+      ],
+      "maximum_body_similarity": 0.882,
+      "suggested_actions": [
+        "differentiate_patch"
+      ],
+      "recommendation": "Review substantive differentiation versus consolidation. No route, canonical, robots directive, or redirect change is authorized by this ledger.",
+      "approval_required_for_live_change": true,
+      "automatic_live_change": false,
+      "patch_plan": null
+    },
+    {
+      "proposal_id": "remediation-uniqueness-0012",
+      "ledger_id": "uniqueness-0012",
+      "status": "pending_owner_approval",
+      "approved_action": null,
+      "approved_by": null,
+      "approved_at": null,
+      "applied_at": null,
+      "rejected_at": null,
+      "candidate_primary": "/ip/should-i-trademark-my-barn-name/",
+      "members": [
+        "/ip/do-i-need-a-trademark-for-an-equestrian-brand/",
+        "/ip/should-i-trademark-my-barn-name/"
+      ],
+      "families": [
+        "ip"
+      ],
+      "reasons": [
+        "high_body_similarity"
+      ],
+      "maximum_body_similarity": 0.8774,
+      "suggested_actions": [
+        "differentiate_patch"
+      ],
+      "recommendation": "Review substantive differentiation versus consolidation. No route, canonical, robots directive, or redirect change is authorized by this ledger.",
+      "approval_required_for_live_change": true,
+      "automatic_live_change": false,
+      "patch_plan": null
+    },
+    {
+      "proposal_id": "remediation-uniqueness-0013",
+      "ledger_id": "uniqueness-0013",
       "status": "pending_owner_approval",
       "approved_action": null,
       "approved_by": null,
@@ -539,8 +403,37 @@
       "patch_plan": null
     },
     {
-      "proposal_id": "remediation-uniqueness-0018",
-      "ledger_id": "uniqueness-0018",
+      "proposal_id": "remediation-uniqueness-0014",
+      "ledger_id": "uniqueness-0014",
+      "status": "pending_owner_approval",
+      "approved_action": null,
+      "approved_by": null,
+      "approved_at": null,
+      "applied_at": null,
+      "rejected_at": null,
+      "candidate_primary": "/disputes/how-serious-is-a-legal-demand-letter/",
+      "members": [
+        "/disputes/do-i-need-a-lawyer-to-respond-to-a-demand-letter/",
+        "/disputes/how-serious-is-a-legal-demand-letter/"
+      ],
+      "families": [
+        "disputes"
+      ],
+      "reasons": [
+        "high_body_similarity"
+      ],
+      "maximum_body_similarity": 0.8682,
+      "suggested_actions": [
+        "differentiate_patch"
+      ],
+      "recommendation": "Review substantive differentiation versus consolidation. No route, canonical, robots directive, or redirect change is authorized by this ledger.",
+      "approval_required_for_live_change": true,
+      "automatic_live_change": false,
+      "patch_plan": null
+    },
+    {
+      "proposal_id": "remediation-uniqueness-0015",
+      "ledger_id": "uniqueness-0015",
       "status": "pending_owner_approval",
       "approved_action": null,
       "approved_by": null,
@@ -569,8 +462,8 @@
       "patch_plan": null
     },
     {
-      "proposal_id": "remediation-uniqueness-0019",
-      "ledger_id": "uniqueness-0019",
+      "proposal_id": "remediation-uniqueness-0016",
+      "ledger_id": "uniqueness-0016",
       "status": "pending_owner_approval",
       "approved_action": null,
       "approved_by": null,
@@ -601,8 +494,8 @@
       "patch_plan": null
     },
     {
-      "proposal_id": "remediation-uniqueness-0020",
-      "ledger_id": "uniqueness-0020",
+      "proposal_id": "remediation-uniqueness-0017",
+      "ledger_id": "uniqueness-0017",
       "status": "pending_owner_approval",
       "approved_action": null,
       "approved_by": null,
@@ -630,8 +523,8 @@
       "patch_plan": null
     },
     {
-      "proposal_id": "remediation-uniqueness-0021",
-      "ledger_id": "uniqueness-0021",
+      "proposal_id": "remediation-uniqueness-0018",
+      "ledger_id": "uniqueness-0018",
       "status": "pending_owner_approval",
       "approved_action": null,
       "approved_by": null,
@@ -659,8 +552,8 @@
       "patch_plan": null
     },
     {
-      "proposal_id": "remediation-uniqueness-0022",
-      "ledger_id": "uniqueness-0022",
+      "proposal_id": "remediation-uniqueness-0019",
+      "ledger_id": "uniqueness-0019",
       "status": "pending_owner_approval",
       "approved_action": null,
       "approved_by": null,
@@ -688,8 +581,8 @@
       "patch_plan": null
     },
     {
-      "proposal_id": "remediation-uniqueness-0023",
-      "ledger_id": "uniqueness-0023",
+      "proposal_id": "remediation-uniqueness-0020",
+      "ledger_id": "uniqueness-0020",
       "status": "pending_owner_approval",
       "approved_action": null,
       "approved_by": null,
@@ -717,26 +610,26 @@
       "patch_plan": null
     },
     {
-      "proposal_id": "remediation-uniqueness-0024",
-      "ledger_id": "uniqueness-0024",
+      "proposal_id": "remediation-uniqueness-0021",
+      "ledger_id": "uniqueness-0021",
       "status": "pending_owner_approval",
       "approved_action": null,
       "approved_by": null,
       "approved_at": null,
       "applied_at": null,
       "rejected_at": null,
-      "candidate_primary": "/faq/what-happens-if-a-horse-becomes-lame-after-sale/",
+      "candidate_primary": "/leases/what-happens-if-a-leased-horse-is-injured/",
       "members": [
-        "/faq/what-happens-if-a-horse-becomes-lame-after-sale/",
-        "/faq/what-happens-if-there-is-no-written-agreement-in-a-horse-sale/"
+        "/leases/what-happens-if-a-leased-horse-becomes-unsound/",
+        "/leases/what-happens-if-a-leased-horse-is-injured/"
       ],
       "families": [
-        "faq"
+        "leases"
       ],
       "reasons": [
         "high_body_similarity"
       ],
-      "maximum_body_similarity": 0.8519,
+      "maximum_body_similarity": 0.8521,
       "suggested_actions": [
         "differentiate_patch"
       ],
@@ -746,8 +639,8 @@
       "patch_plan": null
     },
     {
-      "proposal_id": "remediation-uniqueness-0025",
-      "ledger_id": "uniqueness-0025",
+      "proposal_id": "remediation-uniqueness-0022",
+      "ledger_id": "uniqueness-0022",
       "status": "pending_owner_approval",
       "approved_action": null,
       "approved_by": null,
@@ -775,8 +668,8 @@
       "patch_plan": null
     },
     {
-      "proposal_id": "remediation-uniqueness-0026",
-      "ledger_id": "uniqueness-0026",
+      "proposal_id": "remediation-uniqueness-0023",
+      "ledger_id": "uniqueness-0023",
       "status": "pending_owner_approval",
       "approved_action": null,
       "approved_by": null,
