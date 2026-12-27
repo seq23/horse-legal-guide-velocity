@@ -4,7 +4,10 @@ const { renderLayout } = require('../lib/render_page');
 const { referralNote } = require('../lib/referral_note');
 const { fitDescription, withSubject } = require('../lib/meta_text');
 const { loadPageContent } = require('../lib/content_loader');
-const { renderModule, comparisonSides, quickAnswerForPage, plainQuestion, lensFaq } = require('../lib/answer_shape');
+const { renderModule, quickAnswerForPage, plainQuestion, lensFaq } = require('../lib/answer_shape');
+const { lensesFor, joinLabels, definitionFor } = require('../lib/topic_lenses');
+const { changeApproved } = require('../lib/site_changes');
+const { SHAPE, SHAPE_REVISED, CHECKLIST_POINTER, credit } = require('../lib/search_quality_draft');
 const { validatePostRenderPage } = require('./validate_page_contract_post_render');
 const { findManifest, loadPatchForManifest, loadPatchForSlug, applyZoneOperations } = require('../lib/page_patch_utils');
 const { breadcrumbNav, clusterHub, pickSiblings, rotate, siblingBlock, wayfindingNav } = require('../lib/site_navigation');
@@ -35,70 +38,11 @@ function formatRelatedLinks(relatedPages = [], fallbackPages = []) {
   return `<section data-editable-zone="related_links_block"><h2>Which pages are related?</h2><ul>${items}</ul></section>`;
 }
 
-function clusterContext(cluster) {
-  const map = {
-    'horse-sale-and-purchase': 'horse sale, purchase, disclosure, deposit, refund, title transfer, and pre-purchase-exam problems',
-    'horse-lease-and-trial': 'lease, trial, lease-to-own, possession, expense, injury, and early-termination questions',
-    'boarding-training-and-barn-operations': 'boarding, training, barn operations, emergency authority, payment, care, and property disputes',
-    'liability-waivers-insurance': 'liability, waivers, insurance, warning signs, injuries, and equine activity statute questions',
-    'equine-business-formation': 'LLCs, business formation, partnership, syndicate, and asset-separation questions',
-    'intellectual-property-and-brand': 'trademarks, sponsorships, image rights, barn names, and equestrian brand questions',
-    'demand-letters-and-disputes': 'demand letters, informal disputes, mediation, litigation, and response strategy questions',
-    'therapeutic-riding-and-hipaa': 'therapeutic riding, equine-assisted services, privacy, consent, and program-risk questions',
-    'real-property-and-leases': 'facility leases, pasture leases, property control, repairs, improvements, and real-estate use questions',
-    'state-specific': 'state-by-state equine law, warning language, waiver, venue, and jurisdiction questions',
-    'emotional-am-i-screwed': 'panic-stage questions where the reader needs to separate fear from documents, facts, and next actions'
-  };
-  return map[cluster] || 'horse-world legal questions where facts, documents, and jurisdiction matter';
-}
-
 function applyPersistedPatchIfPresent(page, html) {
   const manifest = findManifest(page.slug);
   const patch = manifest ? loadPatchForManifest(manifest) : loadPatchForSlug(page.slug, page.slug && page.slug.startsWith('/reference/') ? 'reference' : 'page');
   if (!patch || !Array.isArray(patch.operations) || !patch.operations.length) return html;
   return applyZoneOperations(html, patch.operations);
-}
-
-function loadSignalIndexes() {
-  const normalized = readJson('data/community/normalized_signals.json', []);
-  const normBySlug = new Map();
-  for (const n of normalized) {
-    if (!n.mapped_slug) continue;
-    if (!normBySlug.has(n.mapped_slug)) normBySlug.set(n.mapped_slug, []);
-    normBySlug.get(n.mapped_slug).push(n);
-  }
-  return { normBySlug };
-}
-
-// Some stored queries are a title with " — what should I know?" glued on
-// (scripts/community/signal_utils.js), so they read as broken questions. Each
-// one that reaches a page has a written question in question_repairs.json; an
-// unwritten one is left off the page rather than printed.
-const QUESTION_REPAIRS = require('../../data/queries/question_repairs.json');
-const FRAGMENT_TAIL = ' — what should I know?';
-
-function repairQuestion(query) {
-  const q = String(query || '');
-  if (QUESTION_REPAIRS[q]) return QUESTION_REPAIRS[q];
-  return q.endsWith(FRAGMENT_TAIL) ? '' : q;
-}
-
-function querySet(page, norms) {
-  const qs = [];
-  if (page.primary_query) qs.push(page.primary_query);
-  for (const q of page.supporting_queries || []) qs.push(q);
-  for (const n of norms || []) qs.push(n.normalized_query);
-  return unique(qs).slice(0, 7);
-}
-
-function signalBlock(queries) {
-  const items = queries.slice(0, 5).map(repairQuestion).filter(Boolean).map((q) => `<li>${esc(q)}</li>`).join('\n');
-  return `<section class="signal-block">
-  <span class="eyebrow">Why we wrote this</span>
-  <h2>Questions horse owners ask about this</h2>
-  <p>We wrote this page around questions horse owners ask in public. We do not copy anyone's post or private message.</p>
-  <ul>${items}</ul>
-</section>`;
 }
 
 // The checklist every query page shared word for word. One source: the query
@@ -119,60 +63,46 @@ const WHAT_NEXT = `<section>
 </section>`;
 const SHARED_CHECKLIST = { TRIAGE, GATHER, NOT_TO_DO, NEXT_MOVE, COMMON_MISTAKES, WHAT_NEXT, FAQ_DECIDES };
 
-function accordion(items, title) {
-  if (!items.length) return '';
-  const details = items.map((item, idx) => `<details data-accordion="true" data-accordion-purpose="faq-only" ${idx === 0 ? 'open' : ''}><summary>${esc(item.question)}</summary><p>${esc(item.answer)}</p></details>`).join('\n');
-  return `<section class="accordion-section faq-accordion" data-accordion="true" data-accordion-purpose="faq-only" data-editable-zone="faq_block"><h2>${esc(title)}</h2>${details}</section>`;
+function loadSignalIndexes() {
+  const normBySlug = new Map();
+  for (const n of readJson('data/community/normalized_signals.json', [])) {
+    if (!n.mapped_slug) continue;
+    if (!normBySlug.has(n.mapped_slug)) normBySlug.set(n.mapped_slug, []);
+    normBySlug.get(n.mapped_slug).push(n);
+  }
+  return normBySlug;
 }
 
-function faqItems(page, queries) {
-  const q = queries.length ? queries : [page.title];
-  // Repaired after the cap, and filtered after the answers are chosen: leaving a
-  // fragment off never pulls a later question on or rewrites another's answer.
-  return q.slice(0, 5).map((question, idx) => ({
-    question: repairQuestion(question),
-    answer: idx === 0
-      ? `Start with the documents, dates, messages, payment trail, and the state where the horse-related activity happened. The answer usually depends on those facts, not on a generic rule pulled from another situation.`
-      : `Look at the exact agreement, who had control, what changed, and whether the written record matches what each side says happened.`
-  })).filter((item) => item.question);
+// Some stored queries are a title with " — what should I know?" glued on
+// (scripts/community/signal_utils.js). Each one that reaches a page has a written
+// question and its own answer; an unwritten one is left off.
+const QUESTION_REPAIRS = require('../../data/queries/question_repairs.json');
+const QUESTION_ANSWERS = require('../../data/queries/question_answers.json');
+
+function querySet(page, norms) {
+  return unique([page.primary_query, ...(page.supporting_queries || []), ...(norms || []).map((n) => n.normalized_query)]).slice(0, 7);
 }
 
-// A query page answers its own checks. A written repair of a reader's search
-// question (question_repairs.json) stays on the page after them; a comparison or
-// scenario page takes no other stored query.
-function pageFaq(page, queries) {
-  const asked = faqItems(page, queries);
-  if (!['comparison', 'scenario'].includes(page.page_type)) return [...lensFaq(page), ...asked];
-  const written = new Set(Object.values(QUESTION_REPAIRS));
-  return [...lensFaq(page), ...asked.filter((item) => written.has(item.question))];
+function writtenQuestions(queries) {
+  return queries.slice(0, 5).map((q) => QUESTION_REPAIRS[q]).filter(Boolean)
+    .map((question) => ({ question, answer: QUESTION_ANSWERS[question] }));
 }
 
-// The "Bottom-line decision", "Best fit / worst fit" and "Practical verdict"
-// sections were the same sentences on all 78 comparison pages with two names
-// slotted in; the page's own checks now sit in the quick answer and the top
-// table (answer_shape.js, topic_lenses.js).
-function comparisonBody(page, queries, clusterPhrase) {
-  return `<section><h2>What usually decides the comparison</h2><ul><li>who controls the horse, property, business, or decision rights</li><li>what money changes hands and when</li><li>what happens if the horse is injured, the deal ends early, or the facts change</li><li>which promises are actually written down</li><li>whether state-specific rules change notice, liability, venue, or enforceability</li></ul></section>`;
+// Open <details>, so every answer is on screen; the question is an H3 so it reads
+// as a heading. No accordion marker: nothing here is collapsed.
+function faqSection(items) {
+  const details = items.map((item) => `<details open><summary><h3>${esc(item.question)}</h3></summary><p>${esc(item.answer)}</p></details>`).join('\n');
+  return `<section class="faq-accordion" data-editable-zone="faq_block"><h2>Frequently asked questions: what should you check?</h2>${details}</section>`;
 }
 
-function scenarioBody(page, queries, clusterPhrase) {
-  return `<section><h2>What matters first</h2><p>This is a ${esc(clusterPhrase)} scenario, which means the real work is triage. Before you argue about blame, figure out what lane you are actually in: ownership, payment, care, injury, disclosure, control, authority, or state-specific compliance. Most bad outcomes happen because people respond emotionally before they classify the problem correctly.</p></section>
-${TRIAGE}
-${GATHER}
-${NOT_TO_DO}
-${NEXT_MOVE}`;
-}
-
-function faqBody(page, queries, clusterPhrase) {
-  return `<section><h2>Bottom line</h2><p>This question comes up because horse-world deals often get treated like they can run on trust, memory, or custom. They usually cannot. The useful answer starts with the controlling document, the real timeline, what money, care, possession, or authority changed hands, and which state-specific rule could change the result.</p></section>
-${FAQ_DECIDES}
-<section><h2>Practical answer framework</h2><p>For ${esc(clusterPhrase)}, the wrong move is to treat this like a generic internet FAQ. The right move is to answer from the paper trail first, then the facts on the ground, then the state-specific rule set. That order is what usually separates a useful answer from a misleading one.</p></section>`;
-}
-
-function defaultBody(page, queries, clusterPhrase) {
-  if (page.page_type === 'comparison') return comparisonBody(page, queries, clusterPhrase);
-  if (page.page_type === 'scenario') return scenarioBody(page, queries, clusterPhrase);
-  return faqBody(page, queries, clusterPhrase);
+function pageDefinition(page) {
+  const lenses = lensesFor(page);
+  const kind = { comparison: 'comparison', scenario: 'scenario' }[page.page_type] || 'guide';
+  return definitionFor(lenses, [
+    `This ${kind} page sets out ${joinLabels(lenses.slice(0, 2).map((l) => l.label))}, and which records to gather.`,
+    'It is general education for horse owners and equine businesses.',
+    'It is not advice on a specific matter.',
+  ]);
 }
 
 function routingBlock() {
@@ -202,16 +132,13 @@ function otherHubs(cluster) {
 
 function writeApprovedPages(distDir, approvedPages) {
   const referenceByCluster = loadReferenceByCluster();
-  const { normBySlug } = loadSignalIndexes();
   const byCluster = approvedPages.reduce((acc, p) => { (acc[p.cluster] ||= []).push(p); return acc; }, {});
+  const normBySlug = loadSignalIndexes();
   const results = [];
   approvedPages.forEach((page) => {
     const finalDir = path.join(distDir, page.slug.replace(/^\//, ''));
     ensureDir(finalDir);
     const content = loadPageContent(page.slug) || {};
-    const norms = normBySlug.get(page.slug) || [];
-    const queries = querySet(page, norms);
-    const clusterPhrase = clusterContext(page.cluster);
     const clusterPeers = (byCluster[page.cluster] || []).filter((p) => p.slug !== page.slug && p.review_status === 'approved');
     // The five this page already linked stay first and stay linked: widening a
     // published block must be a superset, never a reshuffle that silently drops
@@ -220,7 +147,7 @@ function writeApprovedPages(distDir, approvedPages) {
     const related = [...clusterPeers.slice(0, 5), ...rotate(clusterPeers, page.slug)]
       .filter((p, i, arr) => arr.findIndex((q) => q.slug === p.slug) === i)
       .slice(0, RELATED_LINK_CAP);
-    const answerShape = renderModule(page, { questionsOnly: true });
+    const answerShape = renderModule(page, { records: true });
     const rawQuick = String(content.quick_answer || page.quick_answer || '').trim();
     const normalizedQuick = rawQuick.replace(/^short answer:\s*/i, '');
     const hedgedQuick = /^(generally|usually|it depends|depends|often)\b/i.test(normalizedQuick);
@@ -234,23 +161,21 @@ ${breadcrumbNav(page.slug, page.title)}
 <header class="content-header">
   <span class="eyebrow">${esc(titleCase(page.page_type))} page</span>
   <h1>${esc(page.title)}</h1>
-  <p class="muted">General educational information for equestrians, horse owners, trainers, investors, and equine businesses. This page is not a substitute for advice on a specific situation.</p>
+  <p class="site-definition">${esc(pageDefinition(page))}</p>
+  ${credit(SHAPE_REVISED)}
 </header>
 <section class="quick-answer-block" data-answer-summary="true" data-editable-zone="quick_answer_block">
   <h2>Quick answer</h2>
   <p><strong>Short answer:</strong> ${esc(quick.replace(/^short answer:\s*/i, ''))}</p>
 </section>
 ${answerShape.html.replace('<section class="answer-shape-module"', '<section class="answer-shape-module" data-editable-zone="top_answer_module"')}
-${signalBlock(queries)}
-${defaultBody(page, queries, clusterPhrase)}
-${COMMON_MISTAKES}
-${WHAT_NEXT}
-${accordion(pageFaq(page, queries), 'What else should you check?')}
+${changeApproved(SHAPE) ? CHECKLIST_POINTER : ''}
+${faqSection([...lensFaq(page), ...writtenQuestions(querySet(page, normBySlug.get(page.slug)))])}
 ${formatRelatedLinks(content.related_pages, related)}
-<nav><p><a href="/">Home</a> · <a href="/hubs/${esc(page.cluster)}/">Back to ${esc(clusterHub(page.cluster).title)}</a> · <a href="/reference/">More questions</a></p></nav>
 ${wayfindingNav(page.cluster)}
 ${routingBlock()}`;
-    body = applyPersistedPatchIfPresent(page, body);
+    // Page patches written for the old accordion still carry its marker.
+    body = applyPersistedPatchIfPresent(page, body).replace(/ data-accordion(?:-purpose)?="[^"]*"/g, '');
     // Patches replace whole zones, related_links_block among them, so the
     // top-up is measured after they run. A cluster of four pages cannot fill a
     // block from its own members; the reference surfaces mapped to the same
@@ -286,6 +211,7 @@ ${routingBlock()}`;
       ], page.slug),
       url: page.slug,
       body,
+      schemaOptions: { dateModified: SHAPE_REVISED },
       schemaType: page.page_type === 'faq' ? 'FAQPage' : 'Article'
     });
     const filePath = path.join(finalDir, 'index.html');
@@ -302,4 +228,4 @@ ${routingBlock()}`;
   return results;
 }
 
-module.exports = { writeApprovedPages, SHARED_CHECKLIST, faqItems };
+module.exports = { writeApprovedPages, SHARED_CHECKLIST, writtenQuestions };

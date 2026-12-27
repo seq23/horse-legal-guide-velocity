@@ -9,7 +9,7 @@ const test = require('node:test');
 const assert = require('node:assert');
 const fs = require('fs');
 const path = require('path');
-const { renderModule, quickAnswerForPage } = require('../scripts/lib/answer_shape');
+const { renderModule, quickAnswerForPage, lensFaq } = require('../scripts/lib/answer_shape');
 const { lensesFor } = require('../scripts/lib/topic_lenses');
 
 function pages(dir, pageType) {
@@ -56,4 +56,25 @@ test('the four pages the sample flagged no longer share an answer module', () =>
     assert.notStrictEqual(renderModule(pa).html, renderModule(pb).html, `${a} and ${b} render the same module`);
     assert.notStrictEqual(quickAnswerForPage(pa), quickAnswerForPage(pb), `${a} and ${b} share a quick answer`);
   }
+});
+
+// Search Readiness b4 and b5 (q1, 27 Dec 2026): every built query page opens on
+// a 40-60 word "... is ..." definition and answers 3-6 questions in 40-60 words.
+const words = (t) => t.split(/\s+/).filter(Boolean).length;
+
+test('every FAQ answer is 40 to 60 words', () => {
+  const bad = all.flatMap((p) => {
+    return lensFaq(p).filter((f) => words(f.answer) < 40 || words(f.answer) > 60).map((f) => `${words(f.answer)} ${f.question}`);
+  });
+  assert.deepStrictEqual([...new Set(bad)].slice(0, 40), []);
+});
+
+test('every built query page opens on its own 40-60 word definition and asks 3 to 6 questions', () => {
+  const bad = all.flatMap((p) => {
+    const html = fs.readFileSync(path.join(__dirname, '..', 'dist', p.slug, 'index.html'), 'utf8');
+    const def = html.match(/<\/h1>\s*<p class="site-definition">([^<]*)<\/p>/)?.[1] || '';
+    const asked = (html.match(/<summary>/g) || []).length;
+    return words(def) < 40 || words(def) > 60 || !/\bis\b/.test(def) || asked < 3 || asked > 6 ? [`${p.slug}: ${words(def)} words, ${asked} questions`] : [];
+  });
+  assert.deepStrictEqual(bad.slice(0, 20), [], `${bad.length} pages`);
 });

@@ -89,15 +89,19 @@ function comparisonRows(page) {
 }
 
 // The visible FAQ of a query page: the page's own checks, each asked as a
-// question. The module at the top lists the questions; the answers are printed
-// once, here (Search Readiness q1, 24 Dec 2026).
+// question and answered in 40 to 60 words (Search Readiness b5).
 function lensFaq(page) {
-  const rows = isComparison(page) ? comparisonRows(page) : lensRows(page);
+  const lenses = [...lensesFor(page)];
   const cluster = CLUSTER_LENS[page.cluster] || DEFAULT_LENS;
   for (const extra of [cluster, DEFAULT_LENS]) {
-    if (rows.length < 3 && !rows.some(([ask]) => ask === extra.ask)) rows.push([extra.ask, extra.check]);
+    if (lenses.length + (isComparison(page) ? 1 : 0) < 3 && !lenses.some((l) => l.ask === extra.ask)) lenses.push(extra);
   }
-  return rows.map(([question, answer]) => ({ question, answer }));
+  const faq = lenses.map((l) => ({ question: l.ask, answer: `${l.check} ${l.more}` }));
+  if (isComparison(page)) {
+    const [question, answer] = comparisonRows(page).at(-1);
+    faq.push({ question, answer: `${answer} Put the two side by side, mark which of the points above each one covers in writing, and list every point that neither one answers before anything is signed or paid.` });
+  }
+  return faq;
 }
 
 // Some stored queries wrap a page's own question in a second one ("What equine
@@ -126,8 +130,9 @@ function quickAnswerForPage(page) {
   return `Short answer: ${opening} ${own.check}`;
 }
 
-// questionsOnly: the caller prints the answers itself, as the page's FAQ.
-function renderModule(page, { questionsOnly = false } = {}) {
+// records: the caller prints the checks itself, as the page's FAQ, so the module
+// lists what to gather for them instead of repeating the questions.
+function renderModule(page, { records = false } = {}) {
   const family = detectQueryFamily(page);
   const moduleType = requiredTopModuleForFamily(family);
   const titleMap = {
@@ -146,17 +151,20 @@ function renderModule(page, { questionsOnly = false } = {}) {
   const heading = isComparison(page) ? (titleMap[moduleType] || 'How do the two compare?')
     : scenario ? 'Which questions settle this situation?' : 'Which questions settle this?';
   let inner;
-  if (questionsOnly) {
-    inner = `<ol>${lensFaq(page).map((f) => `<li>${esc(f.question)}</li>`).join('')}</ol>`;
+  let title = heading;
+  const table = (head, rows) => `<table><thead><tr><th>${head[0]}</th><th>${head[1]}</th></tr></thead><tbody>${rows.map(([a, b]) => `<tr><td>${esc(a)}</td><td>${esc(b)}</td></tr>`).join('')}</tbody></table>`;
+  if (records) {
+    title = isComparison(page) ? 'Which records do you need to compare the two?' : 'Which records should you gather?';
+    const rows = [...new Map(lensesFor(page).flatMap((l) => l.records))];
+    inner = table(['Record to gather', 'What to look for'], rows);
   } else {
-    const head = isComparison(page) ? ['Decision lens', 'What to check'] : ['Question to settle', 'What to check'];
-    const rows = isComparison(page) ? comparisonRows(page) : lensRows(page);
-    inner = `<table><thead><tr><th>${head[0]}</th><th>${head[1]}</th></tr></thead><tbody>${rows.map(([a,b]) => `<tr><td>${esc(a)}</td><td>${esc(b)}</td></tr>`).join('')}</tbody></table>`;
+    inner = table(isComparison(page) ? ['Decision lens', 'What to check'] : ['Question to settle', 'What to check'],
+      isComparison(page) ? comparisonRows(page) : lensRows(page));
   }
   return {
     queryFamily: family,
     moduleType,
-    html: `<section class="answer-shape-module" data-answer-shape="${esc(moduleType)}" data-query-family="${esc(family)}" data-checks="${esc(lensesFor(page).map((l) => l.label).join('|'))}"><span class="eyebrow">At a glance</span><h2>${esc(heading)}</h2>${inner}</section>`
+    html: `<section class="answer-shape-module" data-answer-shape="${esc(moduleType)}" data-query-family="${esc(family)}" data-checks="${esc(lensesFor(page).map((l) => l.label).join('|'))}"><span class="eyebrow">At a glance</span><h2>${esc(title)}</h2>${inner}</section>`
   };
 }
 

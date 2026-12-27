@@ -322,6 +322,11 @@ function renderLayout({ title: rawTitle, description, url, canonicalUrl, body, s
       font-weight: 650;
       color: var(--accent);
     }
+    summary h3 {
+      display: inline;
+      font-size: 1.05rem;
+      color: inherit;
+    }
     table {
       width: 100%;
       border-collapse: collapse;
