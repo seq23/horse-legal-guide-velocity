@@ -8,7 +8,7 @@ const fs = require('fs');
 const os = require('os');
 const path = require('path');
 const { writeHubPages, linkHubArticles, HUB_COPY } = require('../scripts/build/write_hubs.js');
-const { faqItems } = require('../scripts/build/write_pages.js');
+const { writtenQuestions } = require('../scripts/build/write_pages.js');
 const { pageKind, addBox } = require('../scripts/build/send_readers_to_firm.js');
 
 const ROOT = path.resolve(__dirname, '..');
@@ -125,19 +125,18 @@ test('the /authority/ list page takes the consultation box, and other list pages
   assert.equal((read('/authority/').match(/<aside class="firm-consult"/g) || []).length, 1);
 });
 
-test('a stored title fragment is printed as its written question, or not at all', () => {
-  const out = faqItems({}, ['Training fees. — what should I know?', 'Never written up — what should I know?', 'Is a waiver enough?']);
-  assert.deepEqual(out.map((i) => i.question), ['What should I look at if training fees are disputed?', 'Is a waiver enough?']);
+test('a stored title fragment is printed as its written question with its own answer, or not at all', () => {
+  const out = writtenQuestions(['Training fees. — what should I know?', 'Never written up — what should I know?', 'Is a waiver enough?']);
+  assert.deepEqual(out.map((i) => i.question), ['What should I look at if training fees are disputed?']);
 });
 
-test('leaving a fragment off never pulls a later question on or changes another answer', () => {
-  const queries = ['q1?', 'Never written up — what should I know?', 'q3?', 'q4?', 'q5?', 'q6?'];
-  const out = faqItems({}, queries);
-  assert.deepEqual(out.map((i) => i.question), ['q1?', 'q3?', 'q4?', 'q5?']);
-  assert.match(out[0].answer, /^Start with the documents/);
-  assert.match(out[1].answer, /^Look at the exact agreement/);
-  const first = faqItems({}, ['Never written up — what should I know?', 'q2?']);
-  assert.match(first[0].answer, /^Look at the exact agreement/);
+test('every written question has its own 40 to 60 word answer', () => {
+  const answers = json('data/queries/question_answers.json');
+  assert.deepEqual(Object.keys(answers).sort(), Object.values(repairs).sort());
+  for (const [question, answer] of Object.entries(answers)) {
+    const n = answer.split(/\s+/).length;
+    assert.ok(n >= 40 && n <= 60, `${n} words: ${question}`);
+  }
 });
 
 const FRAGMENT_PAGES = {
@@ -155,7 +154,7 @@ test('the seven FAQ fragments are questions, on the page and in its structured d
   for (const [route, stem] of Object.entries(FRAGMENT_PAGES)) {
     const html = read(route);
     const question = repairs[`${stem} — what should I know?`];
-    const shown = [...html.matchAll(/<summary>([\s\S]*?)<\/summary>/g)].map((m) => m[1].replace(/&amp;/g, '&'));
+    const shown = [...html.matchAll(/<summary>([\s\S]*?)<\/summary>/g)].map((m) => m[1].replace(/<\/?h3>/g, '').replace(/&amp;/g, '&'));
     const data = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)]
       .flatMap((m) => { const d = JSON.parse(m[1]); return d['@graph'] || [d]; })
       .filter((n) => n['@type'] === 'FAQPage')
@@ -173,7 +172,7 @@ test('no built page asks a fragment question', () => {
     if (!e.name.endsWith('.html')) return;
     for (const m of fs.readFileSync(full, 'utf8').matchAll(/<summary>([\s\S]*?)<\/summary>/g)) {
       summaries += 1;
-      assert.ok(!m[1].endsWith(' — what should I know?'), `${path.relative(DIST, full)}: ${m[1]}`);
+      assert.ok(!m[1].includes(' — what should I know?'), `${path.relative(DIST, full)}: ${m[1]}`);
     }
   });
   walk(DIST);

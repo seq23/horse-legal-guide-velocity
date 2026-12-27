@@ -39,19 +39,10 @@ function sectionsHtml(entry) {
   return `<section class="search-strengthening" data-search-strengthening="true">\n${blocks}\n${facts}\n</section>\n`;
 }
 
-/**
- * A page that already had an FAQ zone keeps the accordion form (its quick answer
- * and signal block sit above it, as validate_ingestion requires of accordions).
- * A page without one (home, hubs) gets open <details> Q&A without the accordion
- * marker, which render_page's extractVisibleFaq still reads as visible Q&A.
- */
-function faqHtml(entry, accordion) {
-  if (!accordion) {
-    const items = entry.faq.map((f) => `<details class="search-faq-item" open><summary>${esc(f.question)}</summary><p>${esc(f.answer)}</p></details>`).join('\n');
-    return `<section class="search-faq" data-search-faq="true"><h2>Questions people search</h2>\n${items}\n</section>\n`;
-  }
-  const items = entry.faq.map((f, i) => `<details data-accordion="true" data-accordion-purpose="faq-only"${i === 0 ? ' open' : ''}><summary>${esc(f.question)}</summary><p>${esc(f.answer)}</p></details>`).join('\n');
-  return `<section class="accordion-section faq-accordion" data-accordion="true" data-accordion-purpose="faq-only" data-editable-zone="faq_block" data-search-faq="true"><h2>Questions people search</h2>\n${items}\n</section>\n`;
+// Open <details> Q&A, which render_page's extractVisibleFaq reads as visible Q&A.
+function faqHtml(entry) {
+  const items = entry.faq.map((f) => `<details class="search-faq-item" open><summary>${esc(f.question)}</summary><p>${esc(f.answer)}</p></details>`).join('\n');
+  return `<section class="search-faq" data-editable-zone="faq_block" data-search-faq="true"><h2>Questions people search</h2>\n${items}\n</section>\n`;
 }
 
 function faqNode(entry) {
@@ -101,7 +92,7 @@ function applyEntry(html, entry) {
   out = `${out.slice(0, at)}\n${sectionsHtml(entry)}${out.slice(at)}`;
   // Visible FAQ: replace the page's FAQ zone, else add one.
   const faqRe = /<section[^>]*data-editable-zone="faq_block"[^>]*>[\s\S]*?<\/section>\s*/;
-  out = faqRe.test(out) ? out.replace(faqRe, faqHtml(entry, true)) : insertBeforeTail(out, faqHtml(entry, false));
+  out = faqRe.test(out) ? out.replace(faqRe, faqHtml(entry)) : insertBeforeTail(out, faqHtml(entry));
   return setFaqJsonLd(out, entry);
 }
 

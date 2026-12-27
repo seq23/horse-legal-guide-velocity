@@ -11,6 +11,7 @@
 // Every line here is a check to make or a record to gather, never a statement of
 // what the law is or how a dispute ends: no new legal claims (risk brain R-ADV-02;
 // friends brain, Horse, 7 Nov 2026: "keep their voice; no new claims").
+const NOTES = require('./lens_notes');
 const LENSES = [
   { id: 'state', re: /state lines|state law|choice of law|venue|jurisdiction|state-specific|state warning|state equine|south carolina|north carolina|illinois/i,
     label: 'which state’s rules apply',
@@ -194,6 +195,15 @@ const DEFAULT_LENS = { label: 'what the documents say', ask: 'What do the docume
 
 const MAX_LENSES = 4;
 
+// Each lens carries its notes; a lens without them stops the build.
+function withNotes(lens, id) {
+  if (!NOTES[id]) throw new Error(`lens ${id} has no notes in lens_notes.js`);
+  return Object.assign(lens, NOTES[id]);
+}
+LENSES.forEach((l) => withNotes(l, l.id));
+Object.entries(CLUSTER_LENS).forEach(([cluster, l]) => withNotes(l, `cluster:${cluster}`));
+withNotes(DEFAULT_LENS, 'cluster:');
+
 function lensesFor(page) {
   const text = [page.title, page.slug].filter(Boolean).join(' ').replace(/[-/]+/g, ' ');
   const found = LENSES.filter((l) => l.re.test(text));
@@ -208,4 +218,15 @@ function joinLabels(labels) {
   return `${labels.slice(0, -1).join(', ')} and ${labels[labels.length - 1]}`;
 }
 
-module.exports = { LENSES, CLUSTER_LENS, DEFAULT_LENS, lensesFor, joinLabels, MAX_LENSES };
+// The 40-60 word "X is ..." paragraph directly under a page's H1, from the
+// subjects of the page's own lenses (Search Readiness b4). Sentences are added
+// only while the whole stays within 60 words; the second subject goes in last.
+function definitionFor(lenses, scope) {
+  const words = (t) => t.split(/\s+/).filter(Boolean).length;
+  const [first, second] = lenses.map((l) => l.about);
+  const parts = [first, ...scope];
+  if (second && second !== first && words([...parts, second].join(' ')) <= 60) parts.splice(1, 0, second);
+  return parts.filter((_, i) => words(parts.slice(0, i + 1).join(' ')) <= 60).join(' ');
+}
+
+module.exports = { LENSES, CLUSTER_LENS, DEFAULT_LENS, lensesFor, joinLabels, definitionFor, MAX_LENSES };

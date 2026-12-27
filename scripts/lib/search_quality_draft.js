@@ -15,8 +15,11 @@
  */
 const { changeApproved, readQueue } = require('./site_changes');
 const stateStatutes = require('./state_statute_intents');
+const { lensesFor, definitionFor } = require('./topic_lenses');
 const CHANGE = 'search-quality-2026w45';
 const SHAPE = 'search-shape-2026w45';
+// The day the definitions and FAQ answers under SHAPE were last rewritten.
+const SHAPE_REVISED = '2026-12-27';
 const esc = s => String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const text = s => String(s).replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim();
 const NC = 'https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/';
@@ -141,78 +144,10 @@ ${moduleOpen || '<section class="answer-shape-module">'}<h2>Which facts need to 
 <section><h2>Where can the underlying rules be checked?</h2><p><a href="${esc(p.source)}">${esc(p.sourceLabel)}</a>. A state example does not establish the rule in another jurisdiction. Educational only; not legal advice. No endorsements or rankings.</p></section></article>
 <nav><h2>Which related pages may help?</h2><ul>${[...links].map(([href,label]) => `<li><a href="${esc(href)}">${esc(label)}</a></li>`).join('')}</ul></nav>${routing}`;
 }
-// Every query page scripts/build/write_pages.js builds (faq, scenario, comparison)
-// shares one template, so the gaps the weekly sample found are on all of them:
-// no definition under the H1, no visible publisher or date, a block listing the
-// page's own query five ways, and FAQ entries that restate the H1 with the same
-// boilerplate answer. Repaired here once for every such page, never per URL.
-const norm = s => text(s).toLowerCase().replace(/^(?:what should someone know about|what happens if)\s+/, '').replace(/[^a-z0-9]+/g, ' ').trim();
-function definitionFor(body) {
-  const kind = (text(body.match(/<span class="eyebrow">([\s\S]*?)<\/span>/i)?.[1] || '').replace(/\s*page$/i, '') || 'guide').toLowerCase();
-  // The link text arrives HTML-escaped and the caller escapes again: decode it here.
-  const hub = text(body.match(/<a href="\/hubs\/[^"]+\/">Back to ([\s\S]*?)<\/a>/i)?.[1] || 'horse-world legal questions').replace(/&amp;/g, '&').toLowerCase();
-  const what = {scenario: 'a situation', comparison: 'a choice between two arrangements', faq: 'a common question'}[kind] || 'a question';
-  // The H1 is not repeated here: restating it is what made these pages filler.
-  // A comparison or scenario page names its own checks (topic_lenses.js via the
-  // module's data-checks); the stock sentence was the same on all 183 of them.
-  const checks = String(body.match(/data-checks="([^"]*)"/)?.[1] || '').split('|').map(s => s.replace(/&amp;/g, '&')).filter(Boolean);
-  const listed = checks.length > 1 ? `${checks.slice(0, -1).join(', ')} and ${checks[checks.length - 1]}` : checks[0];
-  // Two hub names are labels, not places a situation can be "in".
-  const about = {
-    'state specific': `${what} where state law matters`,
-    'emotional am i screwed': `${what} where someone is worried they are already in trouble`,
-  }[hub] || `${what} in ${hub}`;
-  const parts = [`This ${kind === 'faq' ? 'FAQ' : kind} page is about ${about}.`,
-    listed ? `It usually turns on ${listed}.` : 'It sets out which documents, dates and roles usually decide the answer, what to gather before acting and what to avoid.',
-    'It is general education for horse owners, trainers and equine businesses.',
-    'It is not advice on a specific horse, agreement or dispute.'];
-  const words = t => t.split(/\s+/).filter(Boolean).length;
-  let out = parts[0];
-  for (const part of parts.slice(1)) if (words(`${out} ${part}`) <= 60) out = `${out} ${part}`;
-  return out;
-}
-// The checklist every query page carried word for word (scripts/build/write_pages.js
-// SHARED_CHECKLIST, plus the cluster-worded "What matters first" and the comparison
-// page's generic "What usually decides" list) made any two scenario pages more than
-// half identical. With SHAPE approved it lives once on CHECKLIST_URL and each page
-// keeps only what is its own. Removal and a link only: no new facts.
+// The checklist every query page once carried word for word lives on one page
+// (write_shared_checklist.js); scripts/build/write_pages.js links to it.
 const CHECKLIST_URL = '/guides/before-you-act/';
-const SHARED_HEADINGS = new Set(['What matters first', 'Fast triage framework', 'What to gather before you act', 'What not to do', 'Practical next move', 'Common mistakes', 'What to do next', 'Bottom line', 'What usually decides the answer', 'Practical answer framework', 'What usually decides the comparison']);
 const CHECKLIST_POINTER = `<section><h2>What should be checked before acting?</h2><p>The checklist that applies to every situation on this site (the controlling document, what changed hands, the timeline, state rules, what to gather and what to avoid) is kept on one page: <a href="${CHECKLIST_URL}">Before you act: the shared checklist</a>.</p></section>`;
-function cutSharedChecklist(body) {
-  let placed = false;
-  return body.replace(/<section>\s*<h2>([^<]+)<\/h2>[\s\S]*?<\/section>\s*/g, (m, h) => {
-    if (!SHARED_HEADINGS.has(h.trim())) return m;
-    if (placed) return '';
-    placed = true;
-    return CHECKLIST_POINTER + '\n';
-  });
-}
-function repairQueryPage(body) {
-  const h1 = norm(body.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i)?.[1] || '');
-  let next = body
-    // The provenance note stays (the accordion contract needs it visible before the
-    // FAQ); only the list of the page's own query reworded five ways goes.
-    .replace(/(<section class="signal-block">[\s\S]*?)<h2>Questions horse owners ask about this<\/h2>([\s\S]*?)<ul>[\s\S]*?<\/ul>/i, '$1<h2>Where does this question come from?</h2>$2')
-    // Reference surfaces carry a generated title prefix; as a link label it repeats
-    // the same eight words down the sibling list. The link target is unchanged.
-    .replace(/(<a\b[^>]*href="\/reference\/[^"]*"[^>]*>)What equine legal issues should someone consider in /gi, '$1')
-    .replace(/(<\/h1>)\s*<p class="muted">[\s\S]*?<\/p>/i, (m, close) => `${close}\n  <p class="site-definition">${esc(definitionFor(body))}</p>\n  ${credit(updatedDate())}`);
-  next = cutSharedChecklist(next);
-  next = next.replace(/(<section class="accordion-section faq-accordion"[^>]*>[\s\S]*?<\/h2>)([\s\S]*?)(<\/section>)/i, (m, open, items, close) => {
-    const seenQ = new Set([h1]), seenA = new Set();
-    const kept = [...items.matchAll(/<details\b[\s\S]*?<\/details>/gi)].map(x => x[0]).filter(d => {
-      const q = text(d.match(/<summary>([\s\S]*?)<\/summary>/i)?.[1] || ''), a = norm(d.match(/<p>([\s\S]*?)<\/p>/i)?.[1] || '');
-      // A lower-case fragment is a broken query variant, not a question a reader asked.
-      const nq = norm(q);
-      // A truncated variant ("I back out of…" under "Can I back out of…") restates the H1.
-      if (!/^[A-Z]/.test(q) || !nq || [...seenQ].some(s => s.includes(nq) || nq.includes(s)) || seenA.has(a)) return false;
-      seenQ.add(nq); seenA.add(a); return true;
-    });
-    return kept.length ? `${open}${kept.map((d, i) => d.replace(/^<details\b([^>]*?)\s*(?:\bopen)?\s*>/i, (m, attrs) => `<details${attrs}${i === 0 ? ' open' : ''}>`)).join('\n')}${close}` : '';
-  });
-  return next;
-}
 // The weekly sample reads every content section in the sitemap, not only the query
 // pages: editorial insights, articles and white papers, topic hubs and the section
 // pages (leases, state, therapeutic...) carry the same two template gaps: no visible
@@ -244,12 +179,28 @@ function fullerOpening(body) {
   }
   return out === start ? body : body.replace(qa[0], `${qa[1]}${esc(out)}${qa[3]}`);
 }
+// A dated editorial page opens on its argument, not on what its subject is. It
+// takes the definition of the subject its own title names, and nothing else.
+function withDefinition(body, url) {
+  if (!/^\/(?:insights|articles|whitepapers)\/[^/]+\//.test(url) || /class="site-definition"/.test(body)) return body;
+  const title = text(body.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i)?.[1] || '');
+  const lenses = lensesFor({title}).filter(l => !String(l.id).startsWith('cluster:'));
+  if (!lenses.length) return body;
+  const definition = definitionFor(lenses, [
+    'This article is general education for horse owners, trainers and equine businesses.',
+    'It is not advice on a specific horse, agreement or dispute.',
+  ]);
+  return body.replace(/<\/h1>/i, `</h1><p class="site-definition">${esc(definition)}</p>`)
+    .replace(/(rel="author">[^<]*<\/a> · Updated <time datetime=")[^"]*(">)[^<]*/, `$1${SHAPE_REVISED}$2${SHAPE_REVISED}`);
+}
 function finishContent(result, url) {
   if (!CONTENT_SECTIONS.test(String(url))) return result;
   // The editorial drafts' uniqueness marker reached readers as escaped text.
   const unmarked = result.body.replace(/<p>&lt;!-- UNIQUE_SELF_HEAL_(?:START|END) --&gt;<\/p>\s*/g, '');
-  const body = fullerOpening(withCredit(unmarked));
-  return body === result.body ? result : { body, dateModified: updatedDate() };
+  const credited = fullerOpening(withCredit(unmarked));
+  const body = withDefinition(credited, String(url));
+  if (body === result.body) return result;
+  return { body, dateModified: body === credited ? updatedDate() : SHAPE_REVISED };
 }
 function improveBody(input) {
   const {body, url, preview = false} = input;
@@ -274,7 +225,6 @@ function improveQueryBody({body, title, url}, on) {
   const change = p && (p.change || CHANGE);
   if (p && on.topic(change)) return {body: renderIntent(p, body, updatedDate(change), url), dateModified: updatedDate(change)};
   if (!on.shape) return {body};
-  if (/<section class="signal-block"/.test(body)) return {body: repairQueryPage(body), dateModified: updatedDate()};
   if (url === '/authority/') {
     const lead = 'Horse Legal Guide’s authority briefs are longer educational guides to equine contracts, disputes and business arrangements. This section collects approved briefs when their publication date arrives. It is a place to explore a topic in depth, rather than a legal opinion on a particular horse, agreement or dispute.';
     let next = body.replace(/(<h1\b[^>]*>[\s\S]*?<\/h1>)\s*<p\b[^>]*>[\s\S]*?<\/p>/i, `$1<p class="site-definition">${esc(lead)}</p>${credit(updatedDate())}`)
@@ -284,4 +234,4 @@ function improveQueryBody({body, title, url}, on) {
   }
   return {body};
 }
-module.exports = {CHANGE, SHAPE, CHECKLIST_URL, intents, profileFor, improveBody};
+module.exports = {CHANGE, SHAPE, SHAPE_REVISED, CHECKLIST_URL, CHECKLIST_POINTER, credit, intents, profileFor, improveBody};
