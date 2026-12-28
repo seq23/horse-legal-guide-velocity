@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-27T14:08:56.000Z",
+  "generated_at": "2026-12-28T14:12:04.000Z",
   "source": "fresh rendered dist HTML after the current build",
   "policy": "Measurements are advisory for existing live pages. No existing page is automatically rewritten, canonicalized, noindexed, redirected, or removed.",
-  "source_fingerprint": "0054a62cfff25b6c2c5eacea04398c7ef406d63a844e2c141e7d5b259a8761fc",
+  "source_fingerprint": "4206943d3b2e7433d78bf0eddc809f3bf423e912eae7f0ec6d7bc07bd74eecac",
   "thresholds": {
     "body_similarity": 0.85,
     "title_intent_similarity": 0.72
@@ -12,7 +12,7 @@
     "indexable_pages_measured": 371,
     "duplicate_title_groups": 2,
     "duplicate_description_groups": 1,
-    "high_similarity_pairs": 45,
+    "high_similarity_pairs": 64,
     "intent_overlap_pairs": 23
   },
   "family_metrics": {
@@ -43,13 +43,13 @@
     "business": {
       "pages": 13,
       "duplicate_title_memberships": 0,
-      "high_similarity_pair_memberships": 8,
+      "high_similarity_pair_memberships": 11,
       "intent_overlap_pair_memberships": 0
     },
     "compare": {
       "pages": 79,
       "duplicate_title_memberships": 2,
-      "high_similarity_pair_memberships": 12,
+      "high_similarity_pair_memberships": 23,
       "intent_overlap_pair_memberships": 16
     },
     "coverage": {
@@ -73,7 +73,7 @@
     "faq": {
       "pages": 21,
       "duplicate_title_memberships": 0,
-      "high_similarity_pair_memberships": 2,
+      "high_similarity_pair_memberships": 7,
       "intent_overlap_pair_memberships": 6
     },
     "guides": {
@@ -97,19 +97,19 @@
     "ip": {
       "pages": 7,
       "duplicate_title_memberships": 0,
-      "high_similarity_pair_memberships": 4,
+      "high_similarity_pair_memberships": 5,
       "intent_overlap_pair_memberships": 0
     },
     "leases": {
       "pages": 11,
       "duplicate_title_memberships": 0,
-      "high_similarity_pair_memberships": 4,
+      "high_similarity_pair_memberships": 8,
       "intent_overlap_pair_memberships": 1
     },
     "liability": {
       "pages": 11,
       "duplicate_title_memberships": 0,
-      "high_similarity_pair_memberships": 0,
+      "high_similarity_pair_memberships": 2,
       "intent_overlap_pair_memberships": 1
     },
     "privacy-policy": {
@@ -139,13 +139,13 @@
     "scenario": {
       "pages": 106,
       "duplicate_title_memberships": 0,
-      "high_similarity_pair_memberships": 11,
+      "high_similarity_pair_memberships": 27,
       "intent_overlap_pair_memberships": 12
     },
     "state": {
       "pages": 7,
       "duplicate_title_memberships": 0,
-      "high_similarity_pair_memberships": 6,
+      "high_similarity_pair_memberships": 2,
       "intent_overlap_pair_memberships": 0
     },
     "therapeutic": {
@@ -207,21 +207,45 @@
       "b": "/state/illinois/what-does-illinois-equine-liability-law-cover/",
       "family_a": "state",
       "family_b": "state",
-      "body_similarity": 0.9314,
-      "cosine_similarity": 0.9905,
-      "shingle_similarity": 0.8216,
+      "body_similarity": 0.9448,
+      "cosine_similarity": 0.9918,
+      "shingle_similarity": 0.8576,
       "intent_similarity": 0.5714,
       "title_a": "What Does North Carolina Equine Liability Law |",
       "title_b": "What Does Illinois Equine Liability Law |"
+    },
+    {
+      "a": "/compare/mediation-vs-litigation-in-horse-disputes/",
+      "b": "/compare/mediation-vs-litigation-horse-disputes/",
+      "family_a": "compare",
+      "family_b": "compare",
+      "body_similarity": 0.9314,
+      "cosine_similarity": 0.9806,
+      "shingle_similarity": 0.8401,
+      "intent_similarity": 1,
+      "title_a": "Mediation vs litigation in horse disputes |",
+      "title_b": "Mediation vs Litigation in Horse Disputes |"
+    },
+    {
+      "a": "/scenario/what-happens-if-i-ignore-a-problem-and-hope-it-goes-away/",
+      "b": "/scenario/am-i-overreacting-or-is-this-risky/",
+      "family_a": "scenario",
+      "family_b": "scenario",
+      "body_similarity": 0.9223,
+      "cosine_similarity": 0.9833,
+      "shingle_similarity": 0.8092,
+      "intent_similarity": 0,
+      "title_a": "What Happens If I Ignore a Problem and Hope |",
+      "title_b": "Am I Overreacting or Is This Risky? |"
     },
     {
       "a": "/therapeutic/how-do-i-start-an-equine-assisted-therapy-program-legally/",
       "b": "/therapeutic/am-i-subject-to-hipaa-in-equine-therapy/",
       "family_a": "therapeutic",
       "family_b": "therapeutic",
-      "body_similarity": 0.9228,
-      "cosine_similarity": 0.9929,
-      "shingle_similarity": 0.7926,
+      "body_similarity": 0.9221,
+      "cosine_similarity": 0.9878,
+      "shingle_similarity": 0.8,
       "intent_similarity": 0.25,
       "title_a": "How Do I Start an Equine-Assisted Therapy |",
       "title_b": "Am I Subject to HIPAA in Equine Therapy? |"
@@ -231,69 +255,33 @@
       "b": "/therapeutic/am-i-subject-to-hipaa-in-equine-therapy/",
       "family_a": "therapeutic",
       "family_b": "therapeutic",
-      "body_similarity": 0.9168,
-      "cosine_similarity": 0.9905,
-      "shingle_similarity": 0.7798,
+      "body_similarity": 0.9214,
+      "cosine_similarity": 0.9812,
+      "shingle_similarity": 0.8103,
       "intent_similarity": 0,
       "title_a": "What Legal Requirements Apply to Therapeutic |",
       "title_b": "Am I Subject to HIPAA in Equine Therapy? |"
-    },
-    {
-      "a": "/compare/mediation-vs-litigation-in-horse-disputes/",
-      "b": "/compare/mediation-vs-litigation-horse-disputes/",
-      "family_a": "compare",
-      "family_b": "compare",
-      "body_similarity": 0.9165,
-      "cosine_similarity": 0.9783,
-      "shingle_similarity": 0.8017,
-      "intent_similarity": 1,
-      "title_a": "Mediation vs litigation in horse disputes |",
-      "title_b": "Mediation vs Litigation in Horse Disputes |"
-    },
-    {
-      "a": "/therapeutic/what-legal-requirements-apply-to-therapeutic-riding-programs/",
-      "b": "/therapeutic/how-do-i-start-an-equine-assisted-therapy-program-legally/",
-      "family_a": "therapeutic",
-      "family_b": "therapeutic",
-      "body_similarity": 0.9135,
-      "cosine_similarity": 0.9918,
-      "shingle_similarity": 0.7682,
-      "intent_similarity": 0,
-      "title_a": "What Legal Requirements Apply to Therapeutic |",
-      "title_b": "How Do I Start an Equine-Assisted Therapy |"
     },
     {
       "a": "/business/how-do-i-separate-my-horse-business-from-personal-assets/",
       "b": "/business/can-i-run-a-horse-business-under-another-company/",
       "family_a": "business",
       "family_b": "business",
-      "body_similarity": 0.9089,
-      "cosine_similarity": 0.9854,
-      "shingle_similarity": 0.7667,
+      "body_similarity": 0.9161,
+      "cosine_similarity": 0.9864,
+      "shingle_similarity": 0.7854,
       "intent_similarity": 0.25,
       "title_a": "How Do I Separate My Horse Business from |",
       "title_b": "Can I Run a Horse Business Under Another |"
-    },
-    {
-      "a": "/scenario/what-happens-if-i-ignore-a-problem-and-hope-it-goes-away/",
-      "b": "/scenario/am-i-overreacting-or-is-this-risky/",
-      "family_a": "scenario",
-      "family_b": "scenario",
-      "body_similarity": 0.9081,
-      "cosine_similarity": 0.9804,
-      "shingle_similarity": 0.7738,
-      "intent_similarity": 0,
-      "title_a": "What Happens If I Ignore a Problem and Hope |",
-      "title_b": "Am I Overreacting or Is This Risky? |"
     },
     {
       "a": "/ip/what-should-be-in-an-equestrian-sponsorship-agreement/",
       "b": "/ip/do-i-need-a-contract-for-a-sponsorship/",
       "family_a": "ip",
       "family_b": "ip",
-      "body_similarity": 0.8962,
-      "cosine_similarity": 0.9857,
-      "shingle_similarity": 0.73,
+      "body_similarity": 0.9135,
+      "cosine_similarity": 0.9879,
+      "shingle_similarity": 0.7753,
       "intent_similarity": 0.2,
       "title_a": "What Should Be in an Equestrian Sponsorship |",
       "title_b": "Do I Need a Contract for a Sponsorship? |"
@@ -303,12 +291,72 @@
       "b": "/scenario/a-horse-business-is-using-an-old-waiver-what-should-be-updated/",
       "family_a": "scenario",
       "family_b": "scenario",
-      "body_similarity": 0.8922,
-      "cosine_similarity": 0.9687,
-      "shingle_similarity": 0.75,
+      "body_similarity": 0.9112,
+      "cosine_similarity": 0.9758,
+      "shingle_similarity": 0.7911,
       "intent_similarity": 0.0769,
       "title_a": "A rider used a facility without signing a |",
       "title_b": "A horse business is using an old waiver |"
+    },
+    {
+      "a": "/compare/horse-syndicate-agreement-vs-partnership-agreement/",
+      "b": "/compare/horse-co-ownership-agreement-vs-syndicate-structure/",
+      "family_a": "compare",
+      "family_b": "compare",
+      "body_similarity": 0.9092,
+      "cosine_similarity": 0.9862,
+      "shingle_similarity": 0.7662,
+      "intent_similarity": 0.5,
+      "title_a": "Horse syndicate agreement vs partnership |",
+      "title_b": "Horse co-ownership agreement vs syndicate |"
+    },
+    {
+      "a": "/therapeutic/what-legal-requirements-apply-to-therapeutic-riding-programs/",
+      "b": "/therapeutic/how-do-i-start-an-equine-assisted-therapy-program-legally/",
+      "family_a": "therapeutic",
+      "family_b": "therapeutic",
+      "body_similarity": 0.9066,
+      "cosine_similarity": 0.979,
+      "shingle_similarity": 0.7722,
+      "intent_similarity": 0,
+      "title_a": "What Legal Requirements Apply to Therapeutic |",
+      "title_b": "How Do I Start an Equine-Assisted Therapy |"
+    },
+    {
+      "a": "/faq/when-does-ownership-legally-transfer-in-a-horse-sale/",
+      "b": "/faq/what-happens-if-a-horse-becomes-lame-after-sale/",
+      "family_a": "faq",
+      "family_b": "faq",
+      "body_similarity": 0.8994,
+      "cosine_similarity": 0.9768,
+      "shingle_similarity": 0.7556,
+      "intent_similarity": 0.25,
+      "title_a": "When Does Ownership Legally Transfer in a |",
+      "title_b": "What Happens If a Horse Becomes Lame After |"
+    },
+    {
+      "a": "/leases/what-happens-if-a-leased-horse-is-injured/",
+      "b": "/leases/what-happens-if-a-leased-horse-becomes-unsound/",
+      "family_a": "leases",
+      "family_b": "leases",
+      "body_similarity": 0.8945,
+      "cosine_similarity": 0.9845,
+      "shingle_similarity": 0.7273,
+      "intent_similarity": 0.5,
+      "title_a": "What Happens If a Leased Horse Is Injured? |",
+      "title_b": "What Happens If a Leased Horse Becomes |"
+    },
+    {
+      "a": "/ip/should-i-trademark-my-barn-name/",
+      "b": "/ip/do-i-need-a-trademark-for-an-equestrian-brand/",
+      "family_a": "ip",
+      "family_b": "ip",
+      "body_similarity": 0.8944,
+      "cosine_similarity": 0.9852,
+      "shingle_similarity": 0.7258,
+      "intent_similarity": 0.1667,
+      "title_a": "Should I Trademark My Barn Name? |",
+      "title_b": "Do I Need a Trademark for an Equestrian |"
     },
     {
       "a": "/insights/2026-04-27/the-quiet-risk-inside-what-should-be-included-in-a-horse-sale-contract/",
@@ -323,28 +371,40 @@
       "title_b": "Why What Should Be Included in a Horse Bill |"
     },
     {
-      "a": "/compare/horse-syndicate-agreement-vs-partnership-agreement/",
-      "b": "/compare/horse-co-ownership-agreement-vs-syndicate-structure/",
+      "a": "/compare/boarding-contract-vs-barn-lease/",
+      "b": "/compare/barn-lease-vs-boarding-agreement/",
+      "family_a": "compare",
+      "family_b": "compare",
+      "body_similarity": 0.8894,
+      "cosine_similarity": 0.9793,
+      "shingle_similarity": 0.7226,
+      "intent_similarity": 0.6,
+      "title_a": "Boarding contract vs barn lease |",
+      "title_b": "Barn lease vs boarding agreement |"
+    },
+    {
+      "a": "/compare/sponsorship-agreement-vs-simple-email-agreement/",
+      "b": "/compare/equestrian-sponsor-agreement-vs-informal-email-agreement/",
       "family_a": "compare",
       "family_b": "compare",
       "body_similarity": 0.8879,
-      "cosine_similarity": 0.9839,
-      "shingle_similarity": 0.7097,
-      "intent_similarity": 0.5,
-      "title_a": "Horse syndicate agreement vs partnership |",
-      "title_b": "Horse co-ownership agreement vs syndicate |"
+      "cosine_similarity": 0.9675,
+      "shingle_similarity": 0.7399,
+      "intent_similarity": 0.2857,
+      "title_a": "Sponsorship Agreement vs Simple Email |",
+      "title_b": "Equestrian sponsor agreement vs informal |"
     },
     {
-      "a": "/leases/who-is-responsible-for-repairs-in-a-barn-lease/",
-      "b": "/leases/what-should-be-included-in-a-barn-lease/",
-      "family_a": "leases",
-      "family_b": "leases",
-      "body_similarity": 0.8876,
-      "cosine_similarity": 0.9768,
-      "shingle_similarity": 0.722,
-      "intent_similarity": 0.4,
-      "title_a": "Who Is Responsible for Repairs in a Barn |",
-      "title_b": "What Should Be Included in a Barn Lease? |"
+      "a": "/disputes/how-serious-is-a-legal-demand-letter/",
+      "b": "/disputes/do-i-need-a-lawyer-to-respond-to-a-demand-letter/",
+      "family_a": "disputes",
+      "family_b": "disputes",
+      "body_similarity": 0.887,
+      "cosine_similarity": 0.9783,
+      "shingle_similarity": 0.7175,
+      "intent_similarity": 0.2857,
+      "title_a": "How Serious Is a Legal Demand Letter? |",
+      "title_b": "Do I Need a Lawyer to Respond to a Demand |"
     },
     {
       "a": "/insights/2026-04-30/what-equestrians-often-miss-about-is-a-verbal-agreement-legally-binding-in-a-horse-sale/",
@@ -359,28 +419,88 @@
       "title_b": "Why What Should Be Included in a Horse Bill |"
     },
     {
-      "a": "/faq/when-does-ownership-legally-transfer-in-a-horse-sale/",
-      "b": "/faq/what-happens-if-a-horse-becomes-lame-after-sale/",
-      "family_a": "faq",
-      "family_b": "faq",
-      "body_similarity": 0.882,
-      "cosine_similarity": 0.9717,
-      "shingle_similarity": 0.7154,
-      "intent_similarity": 0.25,
-      "title_a": "When Does Ownership Legally Transfer in a |",
-      "title_b": "What Happens If a Horse Becomes Lame After |"
+      "a": "/leases/who-is-responsible-for-repairs-in-a-barn-lease/",
+      "b": "/leases/what-should-be-included-in-a-barn-lease/",
+      "family_a": "leases",
+      "family_b": "leases",
+      "body_similarity": 0.8857,
+      "cosine_similarity": 0.9711,
+      "shingle_similarity": 0.727,
+      "intent_similarity": 0.4,
+      "title_a": "Who Is Responsible for Repairs in a Barn |",
+      "title_b": "What Should Be Included in a Barn Lease? |"
     },
     {
-      "a": "/ip/should-i-trademark-my-barn-name/",
-      "b": "/ip/do-i-need-a-trademark-for-an-equestrian-brand/",
-      "family_a": "ip",
-      "family_b": "ip",
-      "body_similarity": 0.8774,
-      "cosine_similarity": 0.9822,
-      "shingle_similarity": 0.6828,
-      "intent_similarity": 0.1667,
-      "title_a": "Should I Trademark My Barn Name? |",
-      "title_b": "Do I Need a Trademark for an Equestrian |"
+      "a": "/leases/who-is-liable-during-a-horse-lease/",
+      "b": "/leases/can-you-end-a-horse-lease-early/",
+      "family_a": "leases",
+      "family_b": "leases",
+      "body_similarity": 0.8842,
+      "cosine_similarity": 0.9828,
+      "shingle_similarity": 0.7013,
+      "intent_similarity": 0.4,
+      "title_a": "Who Is Liable During a Horse Lease? |",
+      "title_b": "Can You End a Horse Lease Early? |"
+    },
+    {
+      "a": "/scenario/what-is-the-worst-case-scenario-if-i-do-nothing/",
+      "b": "/scenario/am-i-overreacting-or-is-this-risky/",
+      "family_a": "scenario",
+      "family_b": "scenario",
+      "body_similarity": 0.8827,
+      "cosine_similarity": 0.9444,
+      "shingle_similarity": 0.7681,
+      "intent_similarity": 0,
+      "title_a": "What Is the Worst-Case Scenario If I Do |",
+      "title_b": "Am I Overreacting or Is This Risky? |"
+    },
+    {
+      "a": "/compare/demand-letter-vs-lawsuit/",
+      "b": "/compare/demand-letter-vs-lawsuit-in-a-horse-dispute/",
+      "family_a": "compare",
+      "family_b": "compare",
+      "body_similarity": 0.8815,
+      "cosine_similarity": 0.9808,
+      "shingle_similarity": 0.6972,
+      "intent_similarity": 0.6,
+      "title_a": "Demand Letter vs Lawsuit |",
+      "title_b": "Demand Letter vs Lawsuit in a Horse Dispute |"
+    },
+    {
+      "a": "/scenario/repairs-are-disputed-in-a-barn-lease-what-matters/",
+      "b": "/scenario/a-barn-lease-does-not-say-who-handles-repairs-what-now/",
+      "family_a": "scenario",
+      "family_b": "scenario",
+      "body_similarity": 0.8811,
+      "cosine_similarity": 0.975,
+      "shingle_similarity": 0.7067,
+      "intent_similarity": 0.375,
+      "title_a": "Repairs are disputed in a barn lease |",
+      "title_b": "A barn lease does not say who handles repairs |"
+    },
+    {
+      "a": "/business/how-to-start-a-horse-retail-business/",
+      "b": "/business/how-do-i-separate-my-horse-business-from-personal-assets/",
+      "family_a": "business",
+      "family_b": "business",
+      "body_similarity": 0.8786,
+      "cosine_similarity": 0.9782,
+      "shingle_similarity": 0.6937,
+      "intent_similarity": 0.2857,
+      "title_a": "How to Start a Horse Retail Business |",
+      "title_b": "How Do I Separate My Horse Business from |"
+    },
+    {
+      "a": "/therapeutic/am-i-subject-to-hipaa-in-equine-therapy/",
+      "b": "/scenario/a-therapeutic-riding-program-collects-health-information-what-should-be-reviewed/",
+      "family_a": "therapeutic",
+      "family_b": "scenario",
+      "body_similarity": 0.8771,
+      "cosine_similarity": 0.9699,
+      "shingle_similarity": 0.7048,
+      "intent_similarity": 0,
+      "title_a": "Am I Subject to HIPAA in Equine Therapy? |",
+      "title_b": "A therapeutic riding program collects health |"
     },
     {
       "a": "/insights/2026-04-30/what-equestrians-often-miss-about-is-a-verbal-agreement-legally-binding-in-a-horse-sale/",
@@ -393,6 +513,42 @@
       "intent_similarity": 0.3333,
       "title_a": "What Equestrians Often Miss About Is a Verbal |",
       "title_b": "What Equestrians Often Miss About Do I Need a |"
+    },
+    {
+      "a": "/compare/mediation-vs-litigation-in-a-horse-dispute/",
+      "b": "/compare/mediation-vs-litigation-horse-disputes/",
+      "family_a": "compare",
+      "family_b": "compare",
+      "body_similarity": 0.8751,
+      "cosine_similarity": 0.973,
+      "shingle_similarity": 0.6935,
+      "intent_similarity": 0.6,
+      "title_a": "Mediation vs Litigation in a Horse Dispute |",
+      "title_b": "Mediation vs Litigation in Horse Disputes |"
+    },
+    {
+      "a": "/therapeutic/what-legal-requirements-apply-to-therapeutic-riding-programs/",
+      "b": "/scenario/a-therapeutic-riding-program-collects-health-information-what-should-be-reviewed/",
+      "family_a": "therapeutic",
+      "family_b": "scenario",
+      "body_similarity": 0.875,
+      "cosine_similarity": 0.9767,
+      "shingle_similarity": 0.6861,
+      "intent_similarity": 0.1818,
+      "title_a": "What Legal Requirements Apply to Therapeutic |",
+      "title_b": "A therapeutic riding program collects health |"
+    },
+    {
+      "a": "/business/how-do-i-legally-start-a-horse-business/",
+      "b": "/business/can-i-run-a-horse-business-under-another-company/",
+      "family_a": "business",
+      "family_b": "business",
+      "body_similarity": 0.8749,
+      "cosine_similarity": 0.9871,
+      "shingle_similarity": 0.6667,
+      "intent_similarity": 0.2857,
+      "title_a": "How Do I Legally Start a Horse Business? |",
+      "title_b": "Can I Run a Horse Business Under Another |"
     },
     {
       "a": "/insights/2026-04-27/the-quiet-risk-inside-what-should-be-included-in-a-horse-sale-contract/",
@@ -419,6 +575,30 @@
       "title_b": "A Plain-English Note on What Happens If There |"
     },
     {
+      "a": "/scenario/the-seller-refuses-to-take-the-horse-back-what-matters/",
+      "b": "/scenario/a-buyer-wants-to-return-the-horse-what-matters/",
+      "family_a": "scenario",
+      "family_b": "scenario",
+      "body_similarity": 0.8705,
+      "cosine_similarity": 0.9664,
+      "shingle_similarity": 0.6925,
+      "intent_similarity": 0.2222,
+      "title_a": "The seller refuses to take the horse back |",
+      "title_b": "A buyer wants to return the horse |"
+    },
+    {
+      "a": "/therapeutic/how-do-i-start-an-equine-assisted-therapy-program-legally/",
+      "b": "/scenario/a-therapeutic-riding-program-collects-health-information-what-should-be-reviewed/",
+      "family_a": "therapeutic",
+      "family_b": "scenario",
+      "body_similarity": 0.87,
+      "cosine_similarity": 0.9671,
+      "shingle_similarity": 0.6898,
+      "intent_similarity": 0.0833,
+      "title_a": "How Do I Start an Equine-Assisted Therapy |",
+      "title_b": "A therapeutic riding program collects health |"
+    },
+    {
       "a": "/insights/2026-05-08/why-what-if-i-sold-a-horse-without-a-contract-creates-confusion/",
       "b": "/insights/2026-04-24/what-equestrians-often-miss-about-do-i-need-a-contract-to-sell-a-horse/",
       "family_a": "insights",
@@ -431,28 +611,16 @@
       "title_b": "What Equestrians Often Miss About Do I Need a |"
     },
     {
-      "a": "/business/how-to-start-a-horse-retail-business/",
-      "b": "/business/how-do-i-separate-my-horse-business-from-personal-assets/",
+      "a": "/business/how-do-i-separate-my-horse-business-from-personal-assets/",
+      "b": "/business/how-do-i-legally-start-a-horse-business/",
       "family_a": "business",
       "family_b": "business",
-      "body_similarity": 0.8687,
-      "cosine_similarity": 0.9767,
-      "shingle_similarity": 0.668,
+      "body_similarity": 0.8686,
+      "cosine_similarity": 0.9844,
+      "shingle_similarity": 0.6536,
       "intent_similarity": 0.2857,
-      "title_a": "How to Start a Horse Retail Business |",
-      "title_b": "How Do I Separate My Horse Business from |"
-    },
-    {
-      "a": "/disputes/how-serious-is-a-legal-demand-letter/",
-      "b": "/disputes/do-i-need-a-lawyer-to-respond-to-a-demand-letter/",
-      "family_a": "disputes",
-      "family_b": "disputes",
-      "body_similarity": 0.8682,
-      "cosine_similarity": 0.9754,
-      "shingle_similarity": 0.6692,
-      "intent_similarity": 0.2857,
-      "title_a": "How Serious Is a Legal Demand Letter? |",
-      "title_b": "Do I Need a Lawyer to Respond to a Demand |"
+      "title_a": "How Do I Separate My Horse Business from |",
+      "title_b": "How Do I Legally Start a Horse Business? |"
     },
     {
       "a": "/whitepapers/2026-04-30/white-paper-horse-sale-and-purchase-documentation-risk-allocation-and-plain-english-guardrails/",
@@ -491,6 +659,18 @@
       "title_b": "All Topics and Pages |"
     },
     {
+      "a": "/scenario/do-people-actually-get-sued-over-horse-deals/",
+      "b": "/scenario/do-people-actually-get-sued-over-horse-deals-like-this/",
+      "family_a": "scenario",
+      "family_b": "scenario",
+      "body_similarity": 0.8665,
+      "cosine_similarity": 0.9474,
+      "shingle_similarity": 0.7163,
+      "intent_similarity": 0.8571,
+      "title_a": "Do People Actually Get Sued Over Horse Deals? |",
+      "title_b": "Do People Actually Get Sued Over Horse Deals |"
+    },
+    {
       "a": "/insights/2026-05-08/why-what-if-i-sold-a-horse-without-a-contract-creates-confusion/",
       "b": "/insights/2026-04-27/the-quiet-risk-inside-what-should-be-included-in-a-horse-sale-contract/",
       "family_a": "insights",
@@ -515,28 +695,28 @@
       "title_b": "What Equestrians Often Miss About Is a Verbal |"
     },
     {
-      "a": "/business/how-do-i-legally-start-a-horse-business/",
-      "b": "/business/can-i-run-a-horse-business-under-another-company/",
-      "family_a": "business",
-      "family_b": "business",
-      "body_similarity": 0.8648,
-      "cosine_similarity": 0.9861,
-      "shingle_similarity": 0.6395,
-      "intent_similarity": 0.2857,
-      "title_a": "How Do I Legally Start a Horse Business? |",
-      "title_b": "Can I Run a Horse Business Under Another |"
+      "a": "/faq/when-does-ownership-legally-transfer-in-a-horse-sale/",
+      "b": "/faq/can-a-seller-refuse-to-take-a-horse-back/",
+      "family_a": "faq",
+      "family_b": "faq",
+      "body_similarity": 0.8654,
+      "cosine_similarity": 0.9634,
+      "shingle_similarity": 0.6834,
+      "intent_similarity": 0.1111,
+      "title_a": "When Does Ownership Legally Transfer in a |",
+      "title_b": "Can a Seller Refuse to Take a Horse Back? |"
     },
     {
-      "a": "/scenario/what-is-the-worst-case-scenario-if-i-do-nothing/",
-      "b": "/scenario/am-i-overreacting-or-is-this-risky/",
-      "family_a": "scenario",
-      "family_b": "scenario",
-      "body_similarity": 0.8614,
-      "cosine_similarity": 0.9347,
-      "shingle_similarity": 0.7252,
-      "intent_similarity": 0,
-      "title_a": "What Is the Worst-Case Scenario If I Do |",
-      "title_b": "Am I Overreacting or Is This Risky? |"
+      "a": "/compare/trial-agreement-vs-lease-agreement/",
+      "b": "/compare/horse-lease-vs-horse-trial-agreement/",
+      "family_a": "compare",
+      "family_b": "compare",
+      "body_similarity": 0.8628,
+      "cosine_similarity": 0.973,
+      "shingle_similarity": 0.6581,
+      "intent_similarity": 0.75,
+      "title_a": "Trial Agreement vs Lease Agreement |",
+      "title_b": "Horse lease vs horse trial agreement |"
     },
     {
       "a": "/insights/2026-05-05/where-what-happens-if-a-horse-becomes-lame-after-sale-usually-goes-sideways/",
@@ -551,16 +731,28 @@
       "title_b": "Where Who Is Responsible After a Horse Sale |"
     },
     {
-      "a": "/therapeutic/what-legal-requirements-apply-to-therapeutic-riding-programs/",
-      "b": "/scenario/a-therapeutic-riding-program-collects-health-information-what-should-be-reviewed/",
-      "family_a": "therapeutic",
-      "family_b": "scenario",
-      "body_similarity": 0.8598,
-      "cosine_similarity": 0.9752,
-      "shingle_similarity": 0.6456,
-      "intent_similarity": 0.1818,
-      "title_a": "What Legal Requirements Apply to Therapeutic |",
-      "title_b": "A therapeutic riding program collects health |"
+      "a": "/business/how-to-start-a-horse-retail-business/",
+      "b": "/business/can-i-run-a-horse-business-under-another-company/",
+      "family_a": "business",
+      "family_b": "business",
+      "body_similarity": 0.8604,
+      "cosine_similarity": 0.9725,
+      "shingle_similarity": 0.6523,
+      "intent_similarity": 0.2857,
+      "title_a": "How to Start a Horse Retail Business |",
+      "title_b": "Can I Run a Horse Business Under Another |"
+    },
+    {
+      "a": "/scenario/a-horse-lease-allows-use-but-not-showing-what-happens-if-the-horse-was-shown/",
+      "b": "/leases/who-is-liable-during-a-horse-lease/",
+      "family_a": "scenario",
+      "family_b": "leases",
+      "body_similarity": 0.8592,
+      "cosine_similarity": 0.9751,
+      "shingle_similarity": 0.6438,
+      "intent_similarity": 0.25,
+      "title_a": "A horse lease allows use but not showing |",
+      "title_b": "Who Is Liable During a Horse Lease? |"
     },
     {
       "a": "/insights/2026-05-11/where-contract-vs-handshake-deal-in-a-horse-sale-usually-goes-sideways/",
@@ -587,112 +779,148 @@
       "title_b": "What Equestrians Often Miss About Do I Need a |"
     },
     {
-      "a": "/compare/demand-letter-vs-lawsuit/",
-      "b": "/compare/demand-letter-vs-lawsuit-in-a-horse-dispute/",
-      "family_a": "compare",
-      "family_b": "compare",
-      "body_similarity": 0.8582,
-      "cosine_similarity": 0.9776,
-      "shingle_similarity": 0.6364,
-      "intent_similarity": 0.6,
-      "title_a": "Demand Letter vs Lawsuit |",
-      "title_b": "Demand Letter vs Lawsuit in a Horse Dispute |"
-    },
-    {
-      "a": "/business/how-do-i-separate-my-horse-business-from-personal-assets/",
-      "b": "/business/how-do-i-legally-start-a-horse-business/",
-      "family_a": "business",
-      "family_b": "business",
-      "body_similarity": 0.8581,
-      "cosine_similarity": 0.9833,
-      "shingle_similarity": 0.6255,
-      "intent_similarity": 0.2857,
-      "title_a": "How Do I Separate My Horse Business from |",
-      "title_b": "How Do I Legally Start a Horse Business? |"
-    },
-    {
-      "a": "/therapeutic/am-i-subject-to-hipaa-in-equine-therapy/",
-      "b": "/scenario/a-therapeutic-riding-program-collects-health-information-what-should-be-reviewed/",
-      "family_a": "therapeutic",
-      "family_b": "scenario",
+      "a": "/faq/what-happens-if-a-horse-becomes-lame-after-sale/",
+      "b": "/faq/can-a-seller-refuse-to-take-a-horse-back/",
+      "family_a": "faq",
+      "family_b": "faq",
       "body_similarity": 0.8579,
-      "cosine_similarity": 0.9723,
-      "shingle_similarity": 0.6456,
-      "intent_similarity": 0,
-      "title_a": "Am I Subject to HIPAA in Equine Therapy? |",
-      "title_b": "A therapeutic riding program collects health |"
+      "cosine_similarity": 0.962,
+      "shingle_similarity": 0.6646,
+      "intent_similarity": 0.1111,
+      "title_a": "What Happens If a Horse Becomes Lame After |",
+      "title_b": "Can a Seller Refuse to Take a Horse Back? |"
     },
     {
-      "a": "/state/north-carolina/what-does-north-carolina-equine-liability-law-cover/",
-      "b": "/state/north-carolina/do-i-need-warning-signs/",
-      "family_a": "state",
-      "family_b": "state",
-      "body_similarity": 0.8579,
-      "cosine_similarity": 0.9698,
-      "shingle_similarity": 0.65,
-      "intent_similarity": 0.2222,
-      "title_a": "What Does North Carolina Equine Liability Law |",
-      "title_b": "Do I Need Warning Signs in North Carolina? |"
+      "a": "/liability/what-type-of-insurance-do-horse-owners-need/",
+      "b": "/liability/do-i-need-insurance-for-my-horse-business/",
+      "family_a": "liability",
+      "family_b": "liability",
+      "body_similarity": 0.8578,
+      "cosine_similarity": 0.9539,
+      "shingle_similarity": 0.6794,
+      "intent_similarity": 0.5,
+      "title_a": "What Type of Insurance Do Horse Owners Need? |",
+      "title_b": "Do I Need Insurance for My Horse Business? |"
     },
     {
-      "a": "/compare/sponsorship-agreement-vs-simple-email-agreement/",
-      "b": "/compare/equestrian-sponsor-agreement-vs-informal-email-agreement/",
-      "family_a": "compare",
-      "family_b": "compare",
-      "body_similarity": 0.8538,
-      "cosine_similarity": 0.9564,
-      "shingle_similarity": 0.6632,
-      "intent_similarity": 0.2857,
-      "title_a": "Sponsorship Agreement vs Simple Email |",
-      "title_b": "Equestrian sponsor agreement vs informal |"
-    },
-    {
-      "a": "/scenario/repairs-are-disputed-in-a-barn-lease-what-matters/",
-      "b": "/scenario/a-barn-lease-does-not-say-who-handles-repairs-what-now/",
+      "a": "/scenario/what-if-i-sold-a-horse-without-a-contract/",
+      "b": "/scenario/what-if-i-bought-a-horse-without-a-contract/",
       "family_a": "scenario",
       "family_b": "scenario",
-      "body_similarity": 0.8534,
-      "cosine_similarity": 0.9717,
-      "shingle_similarity": 0.6337,
-      "intent_similarity": 0.375,
-      "title_a": "Repairs are disputed in a barn lease |",
-      "title_b": "A barn lease does not say who handles repairs |"
+      "body_similarity": 0.857,
+      "cosine_similarity": 0.9575,
+      "shingle_similarity": 0.6704,
+      "intent_similarity": 0.6,
+      "title_a": "What If I Sold a Horse Without a Contract? |",
+      "title_b": "What If I Bought a Horse Without a Contract? |"
     },
     {
-      "a": "/therapeutic/how-do-i-start-an-equine-assisted-therapy-program-legally/",
-      "b": "/scenario/a-therapeutic-riding-program-collects-health-information-what-should-be-reviewed/",
-      "family_a": "therapeutic",
+      "a": "/scenario/a-boarding-barn-changed-facility-rules-mid-relationship-what-should-be-checked/",
+      "b": "/scenario/a-barn-wants-to-remove-a-difficult-boarder-what-should-be-checked/",
+      "family_a": "scenario",
       "family_b": "scenario",
-      "body_similarity": 0.8532,
-      "cosine_similarity": 0.9702,
-      "shingle_similarity": 0.636,
-      "intent_similarity": 0.0833,
-      "title_a": "How Do I Start an Equine-Assisted Therapy |",
-      "title_b": "A therapeutic riding program collects health |"
+      "body_similarity": 0.8558,
+      "cosine_similarity": 0.9492,
+      "shingle_similarity": 0.6822,
+      "intent_similarity": 0.1667,
+      "title_a": "A boarding barn changed facility rules |",
+      "title_b": "A barn wants to remove a difficult boarder |"
     },
     {
-      "a": "/leases/what-happens-if-a-leased-horse-is-injured/",
-      "b": "/leases/what-happens-if-a-leased-horse-becomes-unsound/",
-      "family_a": "leases",
-      "family_b": "leases",
-      "body_similarity": 0.8521,
-      "cosine_similarity": 0.9756,
-      "shingle_similarity": 0.6229,
-      "intent_similarity": 0.5,
-      "title_a": "What Happens If a Leased Horse Is Injured? |",
-      "title_b": "What Happens If a Leased Horse Becomes |"
+      "a": "/compare/written-horse-contract-vs-handshake-deal/",
+      "b": "/compare/verbal-horse-agreement-vs-written-horse-agreement/",
+      "family_a": "compare",
+      "family_b": "compare",
+      "body_similarity": 0.8536,
+      "cosine_similarity": 0.9558,
+      "shingle_similarity": 0.6637,
+      "intent_similarity": 0.2857,
+      "title_a": "Written horse contract vs handshake deal |",
+      "title_b": "Verbal horse agreement vs written horse |"
     },
     {
-      "a": "/state/north-carolina/do-i-need-warning-signs/",
-      "b": "/state/illinois/what-does-illinois-equine-liability-law-cover/",
-      "family_a": "state",
-      "family_b": "state",
-      "body_similarity": 0.8518,
-      "cosine_similarity": 0.9652,
-      "shingle_similarity": 0.6412,
+      "a": "/scenario/a-horse-business-mixes-personal-and-business-money-why-does-that-matter/",
+      "b": "/business/do-i-need-an-llc-to-start-a-horse-business/",
+      "family_a": "scenario",
+      "family_b": "business",
+      "body_similarity": 0.8533,
+      "cosine_similarity": 0.9733,
+      "shingle_similarity": 0.6303,
+      "intent_similarity": 0.2222,
+      "title_a": "A horse business mixes personal and business |",
+      "title_b": "Do I Need an LLC to Start a Horse Business? |"
+    },
+    {
+      "a": "/scenario/what-is-the-worst-case-scenario-if-i-do-nothing/",
+      "b": "/scenario/what-happens-if-i-ignore-a-problem-and-hope-it-goes-away/",
+      "family_a": "scenario",
+      "family_b": "scenario",
+      "body_similarity": 0.8533,
+      "cosine_similarity": 0.9455,
+      "shingle_similarity": 0.6821,
       "intent_similarity": 0,
-      "title_a": "Do I Need Warning Signs in North Carolina? |",
-      "title_b": "What Does Illinois Equine Liability Law |"
+      "title_a": "What Is the Worst-Case Scenario If I Do |",
+      "title_b": "What Happens If I Ignore a Problem and Hope |"
+    },
+    {
+      "a": "/compare/mediation-vs-litigation-in-horse-disputes/",
+      "b": "/compare/mediation-vs-litigation-in-a-horse-dispute/",
+      "family_a": "compare",
+      "family_b": "compare",
+      "body_similarity": 0.8532,
+      "cosine_similarity": 0.9597,
+      "shingle_similarity": 0.6554,
+      "intent_similarity": 0.6,
+      "title_a": "Mediation vs litigation in horse disputes |",
+      "title_b": "Mediation vs Litigation in a Horse Dispute |"
+    },
+    {
+      "a": "/scenario/an-equestrian-apparel-idea-may-copy-another-brand-what-should-be-reviewed/",
+      "b": "/ip/should-i-trademark-my-barn-name/",
+      "family_a": "scenario",
+      "family_b": "ip",
+      "body_similarity": 0.8529,
+      "cosine_similarity": 0.964,
+      "shingle_similarity": 0.6467,
+      "intent_similarity": 0,
+      "title_a": "An equestrian apparel idea may copy another |",
+      "title_b": "Should I Trademark My Barn Name? |"
+    },
+    {
+      "a": "/scenario/what-should-i-gather-before-responding-to-a-demand-letter/",
+      "b": "/faq/what-documents-should-i-review-before-answering-a-demand-letter/",
+      "family_a": "scenario",
+      "family_b": "faq",
+      "body_similarity": 0.8524,
+      "cosine_similarity": 0.964,
+      "shingle_similarity": 0.6452,
+      "intent_similarity": 0.2857,
+      "title_a": "What should I gather before responding to a |",
+      "title_b": "What documents should I review before |"
+    },
+    {
+      "a": "/scenario/a-rider-was-injured-at-a-clinic-what-should-organizers-review/",
+      "b": "/scenario/a-horse-was-injured-during-a-paid-lesson-what-should-be-reviewed/",
+      "family_a": "scenario",
+      "family_b": "scenario",
+      "body_similarity": 0.8518,
+      "cosine_similarity": 0.9465,
+      "shingle_similarity": 0.6758,
+      "intent_similarity": 0.1111,
+      "title_a": "A rider was injured at a clinic |",
+      "title_b": "A horse was injured during a paid lesson |"
+    },
+    {
+      "a": "/leases/what-is-a-horse-trial-agreement/",
+      "b": "/compare/trial-agreement-vs-lease-agreement/",
+      "family_a": "leases",
+      "family_b": "compare",
+      "body_similarity": 0.8515,
+      "cosine_similarity": 0.9693,
+      "shingle_similarity": 0.6328,
+      "intent_similarity": 0.5,
+      "title_a": "What Is a Horse Trial Agreement? |",
+      "title_b": "Trial Agreement vs Lease Agreement |"
     },
     {
       "a": "/insights/2026-05-08/why-what-if-i-sold-a-horse-without-a-contract-creates-confusion/",
@@ -707,28 +935,28 @@
       "title_b": "Why What Should Be Included in a Horse Bill |"
     },
     {
-      "a": "/compare/boarding-contract-vs-barn-lease/",
-      "b": "/compare/barn-lease-vs-boarding-agreement/",
+      "a": "/compare/sole-proprietor-vs-llc-for-a-horse-business/",
+      "b": "/compare/llc-vs-sole-proprietor-horse-business/",
       "family_a": "compare",
       "family_b": "compare",
-      "body_similarity": 0.8508,
-      "cosine_similarity": 0.9746,
-      "shingle_similarity": 0.621,
-      "intent_similarity": 0.6,
-      "title_a": "Boarding contract vs barn lease |",
-      "title_b": "Barn lease vs boarding agreement |"
+      "body_similarity": 0.8502,
+      "cosine_similarity": 0.9728,
+      "shingle_similarity": 0.6225,
+      "intent_similarity": 1,
+      "title_a": "Sole proprietor vs LLC for a horse business |",
+      "title_b": "LLC vs Sole Proprietor Horse Business |"
     },
     {
-      "a": "/compare/mediation-vs-litigation-in-a-horse-dispute/",
-      "b": "/compare/mediation-vs-litigation-horse-disputes/",
+      "a": "/compare/trainer-agreement-vs-boarding-agreement/",
+      "b": "/compare/boarding-agreement-vs-training-agreement/",
       "family_a": "compare",
       "family_b": "compare",
       "body_similarity": 0.8501,
-      "cosine_similarity": 0.9698,
-      "shingle_similarity": 0.6278,
-      "intent_similarity": 0.6,
-      "title_a": "Mediation vs Litigation in a Horse Dispute |",
-      "title_b": "Mediation vs Litigation in Horse Disputes |"
+      "cosine_similarity": 0.9583,
+      "shingle_similarity": 0.6491,
+      "intent_similarity": 0.5,
+      "title_a": "Trainer agreement vs boarding agreement |",
+      "title_b": "Boarding agreement vs training agreement |"
     }
   ],
   "intent_overlap_pairs": [
@@ -737,7 +965,7 @@
       "b": "/compare/mediation-vs-litigation-horse-disputes/",
       "family_a": "compare",
       "family_b": "compare",
-      "body_similarity": 0.9165,
+      "body_similarity": 0.9314,
       "intent_similarity": 1,
       "title_a": "Mediation vs litigation in horse disputes |",
       "title_b": "Mediation vs Litigation in Horse Disputes |"
@@ -747,7 +975,7 @@
       "b": "/compare/llc-vs-sole-proprietor-horse-business/",
       "family_a": "compare",
       "family_b": "compare",
-      "body_similarity": 0.8229,
+      "body_similarity": 0.8502,
       "intent_similarity": 1,
       "title_a": "Sole proprietor vs LLC for a horse business |",
       "title_b": "LLC vs Sole Proprietor Horse Business |"
@@ -757,7 +985,7 @@
       "b": "/compare/template-contract-vs-custom-horse-contract/",
       "family_a": "compare",
       "family_b": "compare",
-      "body_similarity": 0.7947,
+      "body_similarity": 0.8248,
       "intent_similarity": 1,
       "title_a": "Template horse contract vs custom horse |",
       "title_b": "Template Contract vs Custom Horse Contract |"
@@ -767,7 +995,7 @@
       "b": "/compare/horse-lease-vs-horse-purchase/",
       "family_a": "compare",
       "family_b": "compare",
-      "body_similarity": 0.5162,
+      "body_similarity": 0.4827,
       "intent_similarity": 1,
       "title_a": "Lease vs Purchase Horse |",
       "title_b": "Horse lease vs horse purchase |"
@@ -777,7 +1005,7 @@
       "b": "/faq/what-should-be-included-in-a-horse-bill-of-sale/",
       "family_a": "insights",
       "family_b": "faq",
-      "body_similarity": 0.398,
+      "body_similarity": 0.3788,
       "intent_similarity": 1,
       "title_a": "Why What Should Be Included in a Horse Bill |",
       "title_b": "What Should Be Included in a Horse Bill of |"
@@ -787,7 +1015,7 @@
       "b": "/faq/what-happens-if-a-horse-is-misrepresented-in-a-sale/",
       "family_a": "insights",
       "family_b": "faq",
-      "body_similarity": 0.357,
+      "body_similarity": 0.3554,
       "intent_similarity": 1,
       "title_a": "Why What Happens If a Horse Is Misrepresented |",
       "title_b": "What Happens If a Horse Is Misrepresented in |"
@@ -797,7 +1025,7 @@
       "b": "/faq/who-is-responsible-after-a-horse-sale-is-completed/",
       "family_a": "insights",
       "family_b": "faq",
-      "body_similarity": 0.3565,
+      "body_similarity": 0.3433,
       "intent_similarity": 1,
       "title_a": "Where Who Is Responsible After a Horse Sale |",
       "title_b": "Who Is Responsible After a Horse Sale Is |"
@@ -807,7 +1035,7 @@
       "b": "/insights/2026-05-08/why-what-if-i-sold-a-horse-without-a-contract-creates-confusion/",
       "family_a": "scenario",
       "family_b": "insights",
-      "body_similarity": 0.3368,
+      "body_similarity": 0.3062,
       "intent_similarity": 1,
       "title_a": "What If I Sold a Horse Without a Contract? |",
       "title_b": "Why What If I Sold a Horse Without a Contract |"
@@ -817,7 +1045,7 @@
       "b": "/faq/what-happens-if-a-horse-becomes-lame-after-sale/",
       "family_a": "insights",
       "family_b": "faq",
-      "body_similarity": 0.3091,
+      "body_similarity": 0.2912,
       "intent_similarity": 1,
       "title_a": "Where What Happens If a Horse Becomes Lame |",
       "title_b": "What Happens If a Horse Becomes Lame After |"
@@ -827,7 +1055,7 @@
       "b": "/scenario/do-people-actually-get-sued-over-horse-deals-like-this/",
       "family_a": "scenario",
       "family_b": "scenario",
-      "body_similarity": 0.8396,
+      "body_similarity": 0.8665,
       "intent_similarity": 0.8571,
       "title_a": "Do People Actually Get Sued Over Horse Deals? |",
       "title_b": "Do People Actually Get Sued Over Horse Deals |"
@@ -837,7 +1065,7 @@
       "b": "/faq/when-does-ownership-legally-transfer-in-a-horse-sale/",
       "family_a": "insights",
       "family_b": "faq",
-      "body_similarity": 0.3112,
+      "body_similarity": 0.2924,
       "intent_similarity": 0.8333,
       "title_a": "How to Think About When Does Ownership |",
       "title_b": "When Does Ownership Legally Transfer in a |"
@@ -847,7 +1075,7 @@
       "b": "/faq/can-a-seller-refuse-to-take-a-horse-back/",
       "family_a": "insights",
       "family_b": "faq",
-      "body_similarity": 0.2743,
+      "body_similarity": 0.2583,
       "intent_similarity": 0.8333,
       "title_a": "How to Think About Can a Seller Refuse to |",
       "title_b": "Can a Seller Refuse to Take a Horse Back? |"
@@ -857,7 +1085,7 @@
       "b": "/scenario/i-sold-a-horse-without-a-contract-what-now/",
       "family_a": "scenario",
       "family_b": "scenario",
-      "body_similarity": 0.7973,
+      "body_similarity": 0.8352,
       "intent_similarity": 0.8,
       "title_a": "What If I Sold a Horse Without a Contract? |",
       "title_b": "I sold a horse without a contract. What now? |"
@@ -867,37 +1095,37 @@
       "b": "/compare/liability-waiver-vs-insurance-for-horse-activities/",
       "family_a": "compare",
       "family_b": "compare",
-      "body_similarity": 0.792,
+      "body_similarity": 0.8326,
       "intent_similarity": 0.8,
       "title_a": "Waiver vs Insurance for Horse Liability |",
       "title_b": "Liability waiver vs insurance for horse |"
-    },
-    {
-      "a": "/liability/do-i-need-insurance-for-my-horse-business/",
-      "b": "/compare/do-i-need-both-a-waiver-and-insurance-for-a-horse-business/",
-      "family_a": "liability",
-      "family_b": "compare",
-      "body_similarity": 0.6386,
-      "intent_similarity": 0.8,
-      "title_a": "Do I Need Insurance for My Horse Business? |",
-      "title_b": "Do I Need Both a Waiver and Insurance for a |"
     },
     {
       "a": "/scenario/what-if-i-sold-a-horse-without-a-contract/",
       "b": "/scenario/i-sold-a-horse-without-a-contract-am-i-screwed/",
       "family_a": "scenario",
       "family_b": "scenario",
-      "body_similarity": 0.619,
+      "body_similarity": 0.6785,
       "intent_similarity": 0.8,
       "title_a": "What If I Sold a Horse Without a Contract? |",
       "title_b": "I Sold a Horse Without a Contract — Am I |"
+    },
+    {
+      "a": "/liability/do-i-need-insurance-for-my-horse-business/",
+      "b": "/compare/do-i-need-both-a-waiver-and-insurance-for-a-horse-business/",
+      "family_a": "liability",
+      "family_b": "compare",
+      "body_similarity": 0.6128,
+      "intent_similarity": 0.8,
+      "title_a": "Do I Need Insurance for My Horse Business? |",
+      "title_b": "Do I Need Both a Waiver and Insurance for a |"
     },
     {
       "a": "/scenario/i-sold-a-horse-without-a-contract-what-now/",
       "b": "/insights/2026-05-08/why-what-if-i-sold-a-horse-without-a-contract-creates-confusion/",
       "family_a": "scenario",
       "family_b": "insights",
-      "body_similarity": 0.3037,
+      "body_similarity": 0.2761,
       "intent_similarity": 0.8,
       "title_a": "I sold a horse without a contract. What now? |",
       "title_b": "Why What If I Sold a Horse Without a Contract |"
@@ -907,7 +1135,7 @@
       "b": "/insights/2026-05-08/why-what-if-i-sold-a-horse-without-a-contract-creates-confusion/",
       "family_a": "scenario",
       "family_b": "insights",
-      "body_similarity": 0.2388,
+      "body_similarity": 0.2194,
       "intent_similarity": 0.8,
       "title_a": "I Sold a Horse Without a Contract — Am I |",
       "title_b": "Why What If I Sold a Horse Without a Contract |"
@@ -917,7 +1145,7 @@
       "b": "/compare/horse-lease-vs-horse-trial-agreement/",
       "family_a": "compare",
       "family_b": "compare",
-      "body_similarity": 0.8232,
+      "body_similarity": 0.8628,
       "intent_similarity": 0.75,
       "title_a": "Trial Agreement vs Lease Agreement |",
       "title_b": "Horse lease vs horse trial agreement |"
@@ -927,7 +1155,7 @@
       "b": "/compare/horse-lease-vs-horse-trial-agreement/",
       "family_a": "leases",
       "family_b": "compare",
-      "body_similarity": 0.8183,
+      "body_similarity": 0.8465,
       "intent_similarity": 0.75,
       "title_a": "What Is a Horse Trial Agreement? |",
       "title_b": "Horse lease vs horse trial agreement |"
@@ -937,7 +1165,7 @@
       "b": "/scenario/i-signed-something-i-did-not-understand-what-should-i-do/",
       "family_a": "scenario",
       "family_b": "scenario",
-      "body_similarity": 0.5578,
+      "body_similarity": 0.6014,
       "intent_similarity": 0.75,
       "title_a": "What If I Already Signed Something I Did Not |",
       "title_b": "I signed something I did not understand |"
@@ -947,7 +1175,7 @@
       "b": "/compare/horse-owner-liability-vs-trainer-liability/",
       "family_a": "compare",
       "family_b": "compare",
-      "body_similarity": 0.5401,
+      "body_similarity": 0.5881,
       "intent_similarity": 0.75,
       "title_a": "Trainer liability vs owner liability |",
       "title_b": "Horse Owner Liability vs Trainer Liability |"
@@ -957,7 +1185,7 @@
       "b": "/boarding/can-a-boarding-barn-sell-a-horse-for-unpaid-bills/",
       "family_a": "scenario",
       "family_b": "boarding",
-      "body_similarity": 0.4828,
+      "body_similarity": 0.4449,
       "intent_similarity": 0.75,
       "title_a": "A boarding barn wants to sell a horse for |",
       "title_b": "Can a Boarding Barn Sell a Horse for Unpaid |"

@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "generated_at": "2026-12-27T14:08:56.000Z",
+  "generated_at": "2026-12-28T14:12:04.000Z",
   "provider_status": {
     "gsc": "ok",
     "bing": "ok",
@@ -9,8 +9,8 @@
   "summary": {
     "opportunities": 213,
     "new_candidates": 144,
-    "improve_existing": 15,
-    "differentiate_existing": 3,
+    "improve_existing": 13,
+    "differentiate_existing": 5,
     "cannibalization_review": 51,
     "active_query_failures": 0
   },
@@ -1501,7 +1501,7 @@
     {
       "opportunity_id": "provider-opportunity-0012",
       "query": "do i need insurance for my horse",
-      "type": "improve_existing",
+      "type": "differentiate_existing",
       "target_page": "/liability/do-i-need-insurance-for-my-horse-business/",
       "provider_pages": [
         "/liability/do-i-need-insurance-for-my-horse-business/"
@@ -1520,6 +1520,7 @@
       "confidence": 0.681,
       "reasons": [
         "query_matches_existing_coverage",
+        "target_is_in_live_similarity_cluster",
         "ranking_opportunity"
       ],
       "status": "pending_owner_review",
@@ -2388,7 +2389,7 @@
     {
       "opportunity_id": "provider-opportunity-0119",
       "query": "ending a horse lease early",
-      "type": "improve_existing",
+      "type": "differentiate_existing",
       "target_page": "/leases/can-you-end-a-horse-lease-early/",
       "provider_pages": [],
       "providers": [
@@ -2404,7 +2405,8 @@
       "coverage_match_score": 0.571,
       "confidence": 0.597,
       "reasons": [
-        "query_matches_existing_coverage"
+        "query_matches_existing_coverage",
+        "target_is_in_live_similarity_cluster"
       ],
       "status": "pending_owner_review",
       "automatic_actions_completed": [
