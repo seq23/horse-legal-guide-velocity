@@ -1,109 +1,287 @@
 {
   "schema": "search-loop-targets-v1",
   "site": "horselegalguide.com",
-  "week": "2026-W52",
-  "generated_at": "2026-12-21T21:44:12.645Z",
+  "week": "2026-W53",
+  "generated_at": "2026-12-28T13:27:40.306Z",
   "sources": {
-    "search_console": "ok: 288 rows",
+    "search_console": "ok: 277 rows",
     "comparison_pull": "ok: 1 row(s)",
-    "bing_webmaster": "ok: 256 rows",
-    "easy_wins": "ok: 6 easy win(s) in Search Console",
+    "bing_webmaster": "ok: 288 rows",
+    "easy_wins": "ok: 5 easy win(s) in Search Console",
     "suggestqueries.google.com": "ok",
     "api.bing.com": "not read: unavailable after 3 failures (last http 204)",
-    "relevance_screen": "not read: every $0 lane of kind 4 is out — workers_ai_cf2: Workers AI daily allowance used (AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers ) (openrouter_free:nemotron-3-ultra-550b-a55b:free:http_404, openrouter_free:nemotron-3.5-super-vl:free:empty, workers_ai_cf2:llama-3.3-70b-instruct-fp8-fast:allowance used); nothing was generated and no paid model was tried (lexical floor only)",
+    "relevance_screen": "ok: kept 126 of 150 (free model)",
     "top10": "not read: no BRAVE_SEARCH_API_KEY"
   },
   "targets": [
     {
-      "query": "just horse riders returns policy",
+      "query": "is a horse riding liability waiver enforceable in my state",
       "variants": [],
       "signals": {
-        "words": 5,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.8,
-          "of": "just horse riders returns",
-          "why": "top 1 with 1 impressions"
-        },
+        "words": 10,
+        "question": true,
+        "seed": true,
         "unanswered": {
-          "words": 5,
-          "covered": 0.2,
+          "words": 6,
+          "covered": 0.33,
           "parts_best_position": 1,
-          "parts_rows": 2
+          "parts_rows": 1
         },
         "top10": "not read: no BRAVE_SEARCH_API_KEY"
       },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 68
+      "seed": {
+        "query": "is a horse riding liability waiver enforceable in my state",
+        "wants": [
+          "state law",
+          "what to include",
+          "plain english"
+        ],
+        "key": "enforceable horse liability rid state waiv"
       },
-      "score": 68,
+      "scores": {
+        "striking": 15,
+        "can_be_one": 30
+      },
+      "score": 30,
       "kind": "new",
       "lane": "can_be_one",
       "reasons": [
-        "easy-win neighbour of \"just horse riders returns\" (top 1 with 1 impressions)",
-        "no site page answers this 5-word question, and the site holds its parts at position 1",
-        "people search it (autocomplete or impressions)"
+        "hand-given search (config seeds): a search ChatGPT runs before it recommends an app here; built after comparison searches, before priority topics",
+        "no site page answers this 6-word question, and the site holds its parts at position 1"
       ]
     },
     {
-      "query": "bill of sale for horse",
-      "variants": [
-        "horse bill of sale",
-        "simple horse bill of sale"
-      ],
+      "query": "horse purchase contract buyer protection if horse is lame",
+      "variants": [],
       "signals": {
-        "words": 5,
+        "words": 9,
         "question": false,
-        "gsc_position": 11,
-        "gsc_impressions": 1,
-        "gsc_page": "https://horselegalguide.com/questions/horse-bill-of-sale-free/",
-        "google_suggest": true,
+        "seed": true,
+        "unanswered": {
+          "words": 8,
+          "covered": 0.25,
+          "parts_best_position": 1,
+          "parts_rows": 10
+        },
         "top10": "not read: no BRAVE_SEARCH_API_KEY"
       },
+      "seed": {
+        "query": "horse purchase contract buyer protection if horse is lame",
+        "wants": [
+          "warranty",
+          "return",
+          "pre purchase exam"
+        ],
+        "key": "buy contract horse horse if lame protection purchase"
+      },
       "scores": {
-        "striking": 63.5,
+        "striking": 10,
+        "can_be_one": 30
+      },
+      "score": 30,
+      "kind": "new",
+      "lane": "can_be_one",
+      "reasons": [
+        "hand-given search (config seeds): a search ChatGPT runs before it recommends an app here; built after comparison searches, before priority topics",
+        "no site page answers this 8-word question, and the site holds its parts at position 1"
+      ]
+    },
+    {
+      "query": "horse boarding agreement liability if horse injured or dies",
+      "variants": [],
+      "signals": {
+        "words": 9,
+        "question": false,
+        "seed": true,
+        "unanswered": {
+          "words": 8,
+          "covered": 0.38,
+          "parts_best_position": 6,
+          "parts_rows": 4
+        },
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "seed": {
+        "query": "horse boarding agreement liability if horse injured or dies",
+        "wants": [
+          "written contract",
+          "negligence",
+          "insurance"
+        ],
+        "key": "agreement board di horse horse if injur liability"
+      },
+      "scores": {
+        "striking": 10,
+        "can_be_one": 30
+      },
+      "score": 30,
+      "kind": "new",
+      "lane": "can_be_one",
+      "reasons": [
+        "hand-given search (config seeds): a search ChatGPT runs before it recommends an app here; built after comparison searches, before priority topics",
+        "no site page answers this 8-word question, and the site holds its parts at position 6"
+      ]
+    },
+    {
+      "query": "horse purchase contract clauses to protect buyer if horse is lame",
+      "variants": [],
+      "signals": {
+        "words": 11,
+        "question": false,
+        "seed": true,
+        "unanswered": {
+          "words": 9,
+          "covered": 0.33,
+          "parts_best_position": 1,
+          "parts_rows": 10
+        },
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "seed": {
+        "query": "horse purchase contract clauses to protect buyer if horse is lame",
+        "wants": [
+          "soundness warranty",
+          "return period",
+          "plain english"
+        ],
+        "key": "buy claus contract horse horse if lame protect purchase"
+      },
+      "scores": {
+        "striking": 10,
+        "can_be_one": 30
+      },
+      "score": 30,
+      "kind": "new",
+      "lane": "can_be_one",
+      "reasons": [
+        "hand-given search (config seeds): a search ChatGPT runs before it recommends an app here; built after comparison searches, before priority topics",
+        "no site page answers this 9-word question, and the site holds its parts at position 1"
+      ]
+    },
+    {
+      "query": "horse boarding agreement clauses who pays vet bills if horse injured",
+      "variants": [],
+      "signals": {
+        "words": 11,
+        "question": false,
+        "seed": true,
+        "unanswered": {
+          "words": 11,
+          "covered": 0.45,
+          "parts_best_position": 6,
+          "parts_rows": 4
+        },
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "seed": {
+        "query": "horse boarding agreement clauses who pays vet bills if horse injured",
+        "wants": [
+          "vet bills",
+          "liability",
+          "emergency care"
+        ],
+        "key": "agreement bill board claus horse horse if injur pay vet who"
+      },
+      "scores": {
+        "striking": 10,
+        "can_be_one": 30
+      },
+      "score": 30,
+      "kind": "new",
+      "lane": "can_be_one",
+      "reasons": [
+        "hand-given search (config seeds): a search ChatGPT runs before it recommends an app here; built after comparison searches, before priority topics",
+        "no site page answers this 11-word question, and the site holds its parts at position 6"
+      ]
+    },
+    {
+      "query": "does a horseback riding liability waiver protect stable from lawsuit",
+      "variants": [],
+      "signals": {
+        "words": 10,
+        "question": true,
+        "seed": true,
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "seed": {
+        "query": "does a horseback riding liability waiver protect stable from lawsuit",
+        "wants": [
+          "enforceable",
+          "negligence",
+          "minors"
+        ],
+        "key": "horseback lawsuit liability protect rid stable waiv"
+      },
+      "scores": {
+        "striking": 15,
         "can_be_one": 0
       },
-      "score": 63.5,
+      "score": 15,
       "kind": "new",
       "lane": "striking",
       "reasons": [
-        "already ranks 11 in Search Console (1 impressions)"
+        "hand-given search (config seeds): a search ChatGPT runs before it recommends an app here; built after comparison searches, before priority topics",
+        "autocomplete demand (google/bing)"
       ]
     },
     {
-      "query": "just horse riders return address",
+      "query": "horse lease agreement who pays vet bills and injuries",
       "variants": [],
       "signals": {
-        "words": 5,
+        "words": 9,
         "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.8,
-          "of": "just horse riders returns",
-          "why": "top 1 with 1 impressions"
-        },
-        "unanswered": {
-          "words": 5,
-          "covered": 0.2,
-          "parts_best_position": 1,
-          "parts_rows": 2
-        },
+        "seed": true,
         "top10": "not read: no BRAVE_SEARCH_API_KEY"
       },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 68
+      "seed": {
+        "query": "horse lease agreement who pays vet bills and injuries",
+        "wants": [
+          "full lease",
+          "partial lease",
+          "insurance"
+        ],
+        "key": "agreement bill horse injuri lease pay vet who"
       },
-      "score": 68,
+      "scores": {
+        "striking": 10,
+        "can_be_one": 0
+      },
+      "score": 10,
       "kind": "new",
-      "lane": "can_be_one",
+      "lane": "striking",
       "reasons": [
-        "easy-win neighbour of \"just horse riders returns\" (top 1 with 1 impressions)",
-        "no site page answers this 5-word question, and the site holds its parts at position 1",
-        "people search it (autocomplete or impressions)"
+        "hand-given search (config seeds): a search ChatGPT runs before it recommends an app here; built after comparison searches, before priority topics",
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "horse lease agreement who pays vet bills and injuries during lease",
+      "variants": [],
+      "signals": {
+        "words": 11,
+        "question": false,
+        "seed": true,
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "seed": {
+        "query": "horse lease agreement who pays vet bills and injuries during lease",
+        "wants": [
+          "vet bills",
+          "liability",
+          "in writing"
+        ],
+        "key": "agreement bill dur horse injuri lease lease pay vet who"
+      },
+      "scores": {
+        "striking": 10,
+        "can_be_one": 0
+      },
+      "score": 10,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "hand-given search (config seeds): a search ChatGPT runs before it recommends an app here; built after comparison searches, before priority topics",
+        "autocomplete demand (google/bing)"
       ]
     },
     {
@@ -140,54 +318,29 @@
       ]
     },
     {
-      "query": "horse business liability insurance",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "gsc_position": 12,
-        "gsc_impressions": 15,
-        "gsc_page": "https://horselegalguide.com/liability/do-i-need-insurance-for-my-horse-business/",
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 58.7,
-        "can_be_one": 0
-      },
-      "score": 58.7,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "already ranks 12 in Search Console (15 impressions)"
-      ]
-    },
-    {
-      "query": "horse sale contracts lawyer wellington",
-      "variants": [],
+      "query": "bill of sale for horse",
+      "variants": [
+        "horse bill of sale",
+        "simple horse bill of sale"
+      ],
       "signals": {
         "words": 5,
         "question": false,
-        "gsc_position": 9.5,
-        "gsc_impressions": 2,
-        "gsc_page": "https://horselegalguide.com/questions/horse-sales-agreement/",
-        "unanswered": {
-          "words": 5,
-          "covered": 0.4,
-          "parts_best_position": 5,
-          "parts_rows": 6
-        },
+        "gsc_position": 11,
+        "gsc_impressions": 1,
+        "gsc_page": "https://horselegalguide.com/questions/horse-bill-of-sale-free/",
+        "google_suggest": true,
         "top10": "not read: no BRAVE_SEARCH_API_KEY"
       },
       "scores": {
-        "striking": 53.6,
-        "can_be_one": 40
+        "striking": 63.5,
+        "can_be_one": 0
       },
-      "score": 40,
+      "score": 63.5,
       "kind": "new",
-      "lane": "can_be_one",
+      "lane": "striking",
       "reasons": [
-        "no site page answers this 5-word question, and the site holds its parts at position 5",
-        "people search it (autocomplete or impressions)"
+        "already ranks 11 in Search Console (1 impressions)"
       ]
     },
     {
@@ -220,6 +373,111 @@
       ]
     },
     {
+      "query": "horse sale contracts lawyer wellington",
+      "variants": [],
+      "signals": {
+        "words": 5,
+        "question": false,
+        "gsc_position": 9.5,
+        "gsc_impressions": 2,
+        "gsc_page": "https://horselegalguide.com/questions/horse-sales-agreement/",
+        "unanswered": {
+          "words": 5,
+          "covered": 0.4,
+          "parts_best_position": 5,
+          "parts_rows": 7
+        },
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 53.6,
+        "can_be_one": 40
+      },
+      "score": 40,
+      "kind": "new",
+      "lane": "can_be_one",
+      "reasons": [
+        "no site page answers this 5-word question, and the site holds its parts at position 5",
+        "people search it (autocomplete or impressions)"
+      ]
+    },
+    {
+      "query": "horse business liability insurance",
+      "variants": [],
+      "signals": {
+        "words": 4,
+        "question": false,
+        "gsc_position": 12,
+        "gsc_impressions": 15,
+        "gsc_page": "https://horselegalguide.com/liability/do-i-need-insurance-for-my-horse-business/",
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 58.7,
+        "can_be_one": 0
+      },
+      "score": 58.7,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "already ranks 12 in Search Console (15 impressions)"
+      ]
+    },
+    {
+      "query": "horse lease agreement template free",
+      "variants": [],
+      "signals": {
+        "words": 5,
+        "question": false,
+        "google_suggest": true,
+        "unanswered": {
+          "words": 5,
+          "covered": 0.4,
+          "parts_best_position": 6,
+          "parts_rows": 4
+        },
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 25,
+        "can_be_one": 40
+      },
+      "score": 40,
+      "kind": "new",
+      "lane": "can_be_one",
+      "reasons": [
+        "no site page answers this 5-word question, and the site holds its parts at position 6",
+        "people search it (autocomplete or impressions)"
+      ]
+    },
+    {
+      "query": "horse lease agreement word document",
+      "variants": [],
+      "signals": {
+        "words": 5,
+        "question": false,
+        "google_suggest": true,
+        "unanswered": {
+          "words": 5,
+          "covered": 0.4,
+          "parts_best_position": 6,
+          "parts_rows": 4
+        },
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 25,
+        "can_be_one": 40
+      },
+      "score": 40,
+      "kind": "new",
+      "lane": "can_be_one",
+      "reasons": [
+        "no site page answers this 5-word question, and the site holds its parts at position 6",
+        "people search it (autocomplete or impressions)"
+      ]
+    },
+    {
       "query": "buy an equestrian franchise",
       "variants": [],
       "signals": {
@@ -242,310 +500,6 @@
       ]
     },
     {
-      "query": "how to lease a horse for the first time",
-      "variants": [],
-      "signals": {
-        "words": 9,
-        "question": true,
-        "google_suggest": true,
-        "unanswered": {
-          "words": 4,
-          "covered": 0.25,
-          "parts_best_position": 6.5,
-          "parts_rows": 1
-        },
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 40
-      },
-      "score": 40,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "no site page answers this 4-word question, and the site holds its parts at position 6.5",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "horse sale agreement template uk",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "google_suggest": true,
-        "unanswered": {
-          "words": 5,
-          "covered": 0.4,
-          "parts_best_position": 3,
-          "parts_rows": 9
-        },
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 40
-      },
-      "score": 40,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "no site page answers this 5-word question, and the site holds its parts at position 3",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "lease to own horse contract",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "gsc_position": 10.3,
-        "gsc_impressions": 3,
-        "gsc_page": "https://horselegalguide.com/questions/lease-to-own-horse-contract-agreement/",
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 53.8,
-        "can_be_one": 0
-      },
-      "score": 53.8,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "already ranks 10.3 in Search Console (3 impressions)"
-      ]
-    },
-    {
-      "query": "horse sale agreement template australia",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "google_suggest": true,
-        "unanswered": {
-          "words": 5,
-          "covered": 0.4,
-          "parts_best_position": 3,
-          "parts_rows": 9
-        },
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 40
-      },
-      "score": 40,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "no site page answers this 5-word question, and the site holds its parts at position 3",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "just horse riders returns",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "google_suggest": true,
-        "unanswered": {
-          "words": 4,
-          "covered": 0.25,
-          "parts_best_position": 1,
-          "parts_rows": 2
-        },
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 40
-      },
-      "score": 40,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "no site page answers this 4-word question, and the site holds its parts at position 1",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "equine small business insurance",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "gsc_position": 10,
-        "gsc_impressions": 2,
-        "gsc_page": "https://horselegalguide.com/compare/llc-vs-insurance-for-horse-business-liability/",
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 52.7,
-        "can_be_one": 0
-      },
-      "score": 52.7,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "already ranks 10 in Search Console (2 impressions)"
-      ]
-    },
-    {
-      "query": "horse lease agreement template free",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "google_suggest": true,
-        "unanswered": {
-          "words": 5,
-          "covered": 0.4,
-          "parts_best_position": 3,
-          "parts_rows": 6
-        },
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 40
-      },
-      "score": 40,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "no site page answers this 5-word question, and the site holds its parts at position 3",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "horse lease agreement word document",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "google_suggest": true,
-        "unanswered": {
-          "words": 5,
-          "covered": 0.4,
-          "parts_best_position": 3,
-          "parts_rows": 6
-        },
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 40
-      },
-      "score": 40,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "no site page answers this 5-word question, and the site holds its parts at position 3",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "horse payment plan contract",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "gsc_position": 9,
-        "gsc_impressions": 1,
-        "gsc_page": "https://horselegalguide.com/questions/horse-purchase-agreement-payment-plan/",
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 52.2,
-        "can_be_one": 0
-      },
-      "score": 52.2,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "already ranks 9 in Search Console (1 impressions)"
-      ]
-    },
-    {
-      "query": "horse lease agreement template australia",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "google_suggest": true,
-        "unanswered": {
-          "words": 5,
-          "covered": 0.4,
-          "parts_best_position": 3,
-          "parts_rows": 6
-        },
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 40
-      },
-      "score": 40,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "no site page answers this 5-word question, and the site holds its parts at position 3",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "horse lease agreement template canada",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "google_suggest": true,
-        "unanswered": {
-          "words": 5,
-          "covered": 0.4,
-          "parts_best_position": 3,
-          "parts_rows": 6
-        },
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 40
-      },
-      "score": 40,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "no site page answers this 5-word question, and the site holds its parts at position 3",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "horse service business insurance",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "gsc_position": 10,
-        "gsc_impressions": 1,
-        "gsc_page": "https://horselegalguide.com/compare/llc-vs-insurance-for-horse-business-liability/",
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 50.4,
-        "can_be_one": 0
-      },
-      "score": 50.4,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "already ranks 10 in Search Console (1 impressions)"
-      ]
-    },
-    {
       "query": "horse boarding contract template free",
       "variants": [],
       "signals": {
@@ -556,7 +510,7 @@
           "words": 5,
           "covered": 0.4,
           "parts_best_position": 5,
-          "parts_rows": 7
+          "parts_rows": 8
         },
         "top10": "not read: no BRAVE_SEARCH_API_KEY"
       },
@@ -583,7 +537,7 @@
           "words": 6,
           "covered": 0.33,
           "parts_best_position": 5,
-          "parts_rows": 7
+          "parts_rows": 8
         },
         "top10": "not read: no BRAVE_SEARCH_API_KEY"
       },
@@ -597,6 +551,229 @@
       "reasons": [
         "no site page answers this 6-word question, and the site holds its parts at position 5",
         "people search it (autocomplete or impressions)"
+      ]
+    },
+    {
+      "query": "equine small business insurance",
+      "variants": [],
+      "signals": {
+        "words": 4,
+        "question": false,
+        "gsc_position": 10,
+        "gsc_impressions": 2,
+        "gsc_page": "https://horselegalguide.com/compare/llc-vs-insurance-for-horse-business-liability/",
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 52.7,
+        "can_be_one": 0
+      },
+      "score": 52.7,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "already ranks 10 in Search Console (2 impressions)"
+      ]
+    },
+    {
+      "query": "horse farm insurance companies",
+      "variants": [],
+      "signals": {
+        "words": 4,
+        "question": false,
+        "google_suggest": true,
+        "unanswered": {
+          "words": 4,
+          "covered": 0.25,
+          "parts_best_position": 4.3,
+          "parts_rows": 2
+        },
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 25,
+        "can_be_one": 40
+      },
+      "score": 40,
+      "kind": "new",
+      "lane": "can_be_one",
+      "reasons": [
+        "no site page answers this 4-word question, and the site holds its parts at position 4.3",
+        "people search it (autocomplete or impressions)"
+      ]
+    },
+    {
+      "query": "horse farm insurance cost",
+      "variants": [],
+      "signals": {
+        "words": 4,
+        "question": false,
+        "google_suggest": true,
+        "unanswered": {
+          "words": 4,
+          "covered": 0.25,
+          "parts_best_position": 4.3,
+          "parts_rows": 2
+        },
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 25,
+        "can_be_one": 40
+      },
+      "score": 40,
+      "kind": "new",
+      "lane": "can_be_one",
+      "reasons": [
+        "no site page answers this 4-word question, and the site holds its parts at position 4.3",
+        "people search it (autocomplete or impressions)"
+      ]
+    },
+    {
+      "query": "lease to own horse contract",
+      "variants": [],
+      "signals": {
+        "words": 5,
+        "question": false,
+        "gsc_position": 10,
+        "gsc_impressions": 2,
+        "gsc_page": "https://horselegalguide.com/questions/lease-to-own-horse-contract-agreement/",
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 52.7,
+        "can_be_one": 0
+      },
+      "score": 52.7,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "already ranks 10 in Search Console (2 impressions)"
+      ]
+    },
+    {
+      "query": "horse farm insurance cost per year",
+      "variants": [],
+      "signals": {
+        "words": 6,
+        "question": false,
+        "google_suggest": true,
+        "unanswered": {
+          "words": 6,
+          "covered": 0.17,
+          "parts_best_position": 4.3,
+          "parts_rows": 2
+        },
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 25,
+        "can_be_one": 40
+      },
+      "score": 40,
+      "kind": "new",
+      "lane": "can_be_one",
+      "reasons": [
+        "no site page answers this 6-word question, and the site holds its parts at position 4.3",
+        "people search it (autocomplete or impressions)"
+      ]
+    },
+    {
+      "query": "horse stable insurance cost",
+      "variants": [],
+      "signals": {
+        "words": 4,
+        "question": false,
+        "google_suggest": true,
+        "unanswered": {
+          "words": 4,
+          "covered": 0.25,
+          "parts_best_position": 4.3,
+          "parts_rows": 2
+        },
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 25,
+        "can_be_one": 40
+      },
+      "score": 40,
+      "kind": "new",
+      "lane": "can_be_one",
+      "reasons": [
+        "no site page answers this 4-word question, and the site holds its parts at position 4.3",
+        "people search it (autocomplete or impressions)"
+      ]
+    },
+    {
+      "query": "horse payment plan contract",
+      "variants": [],
+      "signals": {
+        "words": 4,
+        "question": false,
+        "gsc_position": 9,
+        "gsc_impressions": 1,
+        "gsc_page": "https://horselegalguide.com/questions/horse-purchase-agreement-payment-plan/",
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 52.2,
+        "can_be_one": 0
+      },
+      "score": 52.2,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "already ranks 9 in Search Console (1 impressions)"
+      ]
+    },
+    {
+      "query": "how to lease a horse for the first time",
+      "variants": [],
+      "signals": {
+        "words": 9,
+        "question": true,
+        "google_suggest": true,
+        "unanswered": {
+          "words": 4,
+          "covered": 0.25,
+          "parts_best_position": 6.5,
+          "parts_rows": 2
+        },
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 30,
+        "can_be_one": 40
+      },
+      "score": 40,
+      "kind": "new",
+      "lane": "can_be_one",
+      "reasons": [
+        "no site page answers this 4-word question, and the site holds its parts at position 6.5",
+        "people search it (autocomplete or impressions)"
+      ]
+    },
+    {
+      "query": "horse service business insurance",
+      "variants": [],
+      "signals": {
+        "words": 4,
+        "question": false,
+        "gsc_position": 10,
+        "gsc_impressions": 1,
+        "gsc_page": "https://horselegalguide.com/compare/llc-vs-insurance-for-horse-business-liability/",
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 50.4,
+        "can_be_one": 0
+      },
+      "score": 50.4,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "already ranks 10 in Search Console (1 impressions)"
       ]
     },
     {
@@ -622,60 +799,6 @@
       ]
     },
     {
-      "query": "horse farm insurance companies",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "google_suggest": true,
-        "unanswered": {
-          "words": 4,
-          "covered": 0.25,
-          "parts_best_position": 5.8,
-          "parts_rows": 2
-        },
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 40
-      },
-      "score": 40,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "no site page answers this 4-word question, and the site holds its parts at position 5.8",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "horse farm insurance cost",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "google_suggest": true,
-        "unanswered": {
-          "words": 4,
-          "covered": 0.25,
-          "parts_best_position": 5.8,
-          "parts_rows": 2
-        },
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 40
-      },
-      "score": 40,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "no site page answers this 4-word question, and the site holds its parts at position 5.8",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
       "query": "insurance for horse businesses",
       "variants": [],
       "signals": {
@@ -698,641 +821,30 @@
       ]
     },
     {
-      "query": "horse farm insurance cost per year",
+      "query": "if a lease shows a horse and wins who gets the check",
       "variants": [],
       "signals": {
-        "words": 6,
+        "words": 12,
         "question": false,
-        "google_suggest": true,
-        "unanswered": {
-          "words": 6,
-          "covered": 0.17,
-          "parts_best_position": 5.8,
-          "parts_rows": 2
-        },
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 40
-      },
-      "score": 40,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "no site page answers this 6-word question, and the site holds its parts at position 5.8",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "horse stable insurance cost",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "google_suggest": true,
-        "unanswered": {
-          "words": 4,
-          "covered": 0.25,
-          "parts_best_position": 5.8,
-          "parts_rows": 2
-        },
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 40
-      },
-      "score": 40,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "no site page answers this 4-word question, and the site holds its parts at position 5.8",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "equine business insurance",
-      "variants": [],
-      "signals": {
-        "words": 3,
-        "question": false,
-        "gsc_position": 12.1,
-        "gsc_impressions": 14,
-        "gsc_page": "https://horselegalguide.com/liability/do-i-need-insurance-for-my-horse-business/",
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 48.2,
-        "can_be_one": 0
-      },
-      "score": 48.2,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "already ranks 12.1 in Search Console (14 impressions)"
-      ]
-    },
-    {
-      "query": "black horse contract hire",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "google_suggest": true,
-        "unanswered": {
-          "words": 4,
-          "covered": 0.25,
-          "parts_best_position": 5,
-          "parts_rows": 6
-        },
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 40
-      },
-      "score": 40,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "no site page answers this 4-word question, and the site holds its parts at position 5",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "horse trial agreement",
-      "variants": [],
-      "signals": {
-        "words": 3,
-        "question": false,
-        "gsc_position": 12.5,
-        "gsc_impressions": 2,
-        "gsc_page": "https://horselegalguide.com/scenario/a-trial-horse-got-hurt-before-purchase-what-should-be-reviewed/",
-        "neighbour": {
-          "sim": 0.67,
-          "of": "horse purchase agreement",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 38.2,
-        "can_be_one": 33.5
-      },
-      "score": 33.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"horse purchase agreement\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "how to write a receipt for a horse",
-      "variants": [],
-      "signals": {
-        "words": 8,
-        "question": true,
-        "gsc_position": 14,
-        "gsc_impressions": 1,
-        "gsc_page": "https://horselegalguide.com/questions/how-to-write-a-horse-bill-of-sale/",
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 48.1,
-        "can_be_one": 0
-      },
-      "score": 48.1,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "already ranks 14 in Search Console (1 impressions)"
-      ]
-    },
-    {
-      "query": "horse purchase dispute",
-      "variants": [],
-      "signals": {
-        "words": 3,
-        "question": false,
-        "gsc_position": 16.3,
-        "gsc_impressions": 4,
-        "gsc_page": "https://horselegalguide.com/faq/what-happens-if-a-horse-is-misrepresented-in-a-sale/",
-        "neighbour": {
-          "sim": 0.67,
-          "of": "horse purchase agreement",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 34.2,
-        "can_be_one": 33.5
-      },
-      "score": 33.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"horse purchase agreement\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "equine law attorney",
-      "variants": [],
-      "signals": {
-        "words": 3,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.67,
-          "of": "equine law",
-          "why": "top 2 with 1 impressions"
-        },
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 15,
-        "can_be_one": 33.5
-      },
-      "score": 33.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"equine law\" (top 2 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "equestrian franchise",
-      "variants": [],
-      "signals": {
-        "words": 2,
-        "question": false,
-        "gsc_position": 16.5,
-        "gsc_impressions": 43,
-        "gsc_page": "https://horselegalguide.com/business/how-to-start-a-horse-retail-business/",
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 44.5,
-        "can_be_one": 0
-      },
-      "score": 44.5,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "already ranks 16.5 in Search Console (43 impressions)"
-      ]
-    },
-    {
-      "query": "equine law group",
-      "variants": [],
-      "signals": {
-        "words": 3,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.67,
-          "of": "equine law",
-          "why": "top 2 with 1 impressions"
-        },
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 15,
-        "can_be_one": 33.5
-      },
-      "score": 33.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"equine law\" (top 2 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "equine law firms",
-      "variants": [],
-      "signals": {
-        "words": 3,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.67,
-          "of": "equine law",
-          "why": "top 2 with 1 impressions"
-        },
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 15,
-        "can_be_one": 33.5
-      },
-      "score": 33.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"equine law\" (top 2 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "what happens if demand letter is ignored",
-      "variants": [],
-      "signals": {
-        "words": 7,
-        "question": true,
-        "gsc_position": 16,
-        "gsc_impressions": 1,
-        "gsc_page": "https://horselegalguide.com/disputes/what-happens-if-i-do-not-respond-to-a-legal-letter/",
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 44.5,
-        "can_be_one": 0
-      },
-      "score": 44.5,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "already ranks 16 in Search Console (1 impressions)"
-      ]
-    },
-    {
-      "query": "horse lease agreement",
-      "variants": [],
-      "signals": {
-        "words": 3,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.67,
-          "of": "horse purchase agreement",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 15,
-        "can_be_one": 33.5
-      },
-      "score": 33.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"horse purchase agreement\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "horse boarding agreement",
-      "variants": [],
-      "signals": {
-        "words": 3,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.67,
-          "of": "horse purchase agreement",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 15,
-        "can_be_one": 33.5
-      },
-      "score": 33.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"horse purchase agreement\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "equine bill of sale",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "gsc_position": 20.2,
-        "gsc_impressions": 9,
-        "gsc_page": "https://horselegalguide.com/questions/horse-bill-of-sale-word-document/",
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 41.1,
-        "can_be_one": 0
-      },
-      "score": 41.1,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "already ranks 20.2 in Search Console (9 impressions)"
-      ]
-    },
-    {
-      "query": "horse purchase agreement with trial period",
-      "variants": [],
-      "signals": {
-        "words": 6,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.6,
-          "of": "horse purchase agreement",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 31
-      },
-      "score": 31,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"horse purchase agreement\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "what can buyers do if a horse is unhealthy or misrepresented after sale",
-      "variants": [],
-      "signals": {
-        "words": 13,
-        "question": true,
-        "bing_impressions": 2,
-        "bing_position": 8,
-        "unanswered": {
-          "words": 7,
-          "covered": 0.43,
-          "parts_best_position": 1,
-          "parts_rows": 4
-        },
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 19.8,
-        "can_be_one": 30
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "no site page answers this 7-word question, and the site holds its parts at position 1"
-      ]
-    },
-    {
-      "query": "horse sale contract",
-      "variants": [],
-      "signals": {
-        "words": 3,
-        "question": false,
-        "gsc_position": 18,
-        "gsc_impressions": 1,
-        "gsc_page": "https://horselegalguide.com/questions/horse-sale-contract-with-buy-back/",
-        "google_suggest": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 40.8,
-        "can_be_one": 0
-      },
-      "score": 40.8,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "already ranks 18 in Search Console (1 impressions)"
-      ]
-    },
-    {
-      "query": "what will a boarding barn need to transfer a horse after death of owner",
-      "variants": [],
-      "signals": {
-        "words": 14,
-        "question": true,
         "bing_impressions": 1,
         "bing_position": 8,
         "unanswered": {
-          "words": 9,
-          "covered": 0.33,
-          "parts_best_position": 1,
-          "parts_rows": 3
-        },
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 18,
-        "can_be_one": 30
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "no site page answers this 9-word question, and the site holds its parts at position 1"
-      ]
-    },
-    {
-      "query": "what paperwork and commitments are required to board a horse",
-      "variants": [],
-      "signals": {
-        "words": 10,
-        "question": true,
-        "bing_impressions": 1,
-        "bing_position": 10,
-        "unanswered": {
-          "words": 5,
-          "covered": 0.2,
+          "words": 8,
+          "covered": 0.38,
           "parts_best_position": 10,
           "parts_rows": 1
         },
         "top10": "not read: no BRAVE_SEARCH_API_KEY"
       },
       "scores": {
-        "striking": 18,
+        "striking": 13,
         "can_be_one": 30
       },
       "score": 30,
       "kind": "new",
       "lane": "can_be_one",
       "reasons": [
-        "no site page answers this 5-word question, and the site holds its parts at position 10"
-      ]
-    },
-    {
-      "query": "commercial equine liability insurance",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "gsc_position": 19.3,
-        "gsc_impressions": 3,
-        "gsc_page": "https://horselegalguide.com/compare/llc-vs-insurance-for-horse-business-liability/",
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 37.5,
-        "can_be_one": 0
-      },
-      "score": 37.5,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "already ranks 19.3 in Search Console (3 impressions)"
-      ]
-    },
-    {
-      "query": "what is legal amount of late fees for horse board in pa",
-      "variants": [],
-      "signals": {
-        "words": 12,
-        "question": true,
-        "bing_impressions": 1,
-        "bing_position": 9,
-        "unanswered": {
-          "words": 7,
-          "covered": 0.14,
-          "parts_best_position": 10,
-          "parts_rows": 1
-        },
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 18,
-        "can_be_one": 30
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "no site page answers this 7-word question, and the site holds its parts at position 10"
-      ]
-    },
-    {
-      "query": "how to become a great horse boarding business in florida",
-      "variants": [],
-      "signals": {
-        "words": 10,
-        "question": true,
-        "bing_impressions": 1,
-        "bing_position": 9,
-        "unanswered": {
-          "words": 6,
-          "covered": 0.17,
-          "parts_best_position": 10,
-          "parts_rows": 2
-        },
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 18,
-        "can_be_one": 30
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "no site page answers this 6-word question, and the site holds its parts at position 10"
-      ]
-    },
-    {
-      "query": "equine inherent risk law",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "gsc_position": 20.5,
-        "gsc_impressions": 4,
-        "gsc_page": "https://horselegalguide.com/",
-        "neighbour": {
-          "sim": 0.5,
-          "of": "equine law",
-          "why": "top 2 with 1 impressions"
-        },
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 36.6,
-        "can_be_one": 27.5
-      },
-      "score": 36.6,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "already ranks 20.5 in Search Console (4 impressions)",
-        "can-be-#1 score 27.5 too (taken by the striking lane's turn)"
-      ]
-    },
-    {
-      "query": "when looking into leasing a horse what should be in the contract",
-      "variants": [],
-      "signals": {
-        "words": 12,
-        "question": true,
-        "bing_impressions": 1,
-        "bing_position": 8,
-        "unanswered": {
-          "words": 5,
-          "covered": 0.2,
-          "parts_best_position": 5,
-          "parts_rows": 7
-        },
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 18,
-        "can_be_one": 30
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "no site page answers this 5-word question, and the site holds its parts at position 5"
+        "no site page answers this 8-word question, and the site holds its parts at position 10"
       ]
     },
     {
@@ -1363,25 +875,204 @@
       ]
     },
     {
-      "query": "horse trial contract",
+      "query": "equine business insurance",
       "variants": [],
       "signals": {
         "words": 3,
         "question": false,
-        "gsc_position": 13,
-        "gsc_impressions": 1,
-        "gsc_page": "https://horselegalguide.com/scenario/a-trial-horse-got-hurt-before-purchase-what-should-be-reviewed/",
+        "gsc_position": 12.1,
+        "gsc_impressions": 14,
+        "gsc_page": "https://horselegalguide.com/liability/do-i-need-insurance-for-my-horse-business/",
         "top10": "not read: no BRAVE_SEARCH_API_KEY"
       },
       "scores": {
-        "striking": 34.9,
+        "striking": 48.2,
         "can_be_one": 0
       },
-      "score": 34.9,
+      "score": 48.2,
       "kind": "new",
       "lane": "striking",
       "reasons": [
-        "already ranks 13 in Search Console (1 impressions)"
+        "already ranks 12.1 in Search Console (14 impressions)"
+      ]
+    },
+    {
+      "query": "what will a boarding barn need to transfer a horse after death of owner",
+      "variants": [],
+      "signals": {
+        "words": 14,
+        "question": true,
+        "bing_impressions": 1,
+        "bing_position": 8,
+        "unanswered": {
+          "words": 9,
+          "covered": 0.33,
+          "parts_best_position": 1,
+          "parts_rows": 4
+        },
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 18,
+        "can_be_one": 30
+      },
+      "score": 30,
+      "kind": "new",
+      "lane": "can_be_one",
+      "reasons": [
+        "no site page answers this 9-word question, and the site holds its parts at position 1"
+      ]
+    },
+    {
+      "query": "what can buyers do if a horse is unhealthy or misrepresented after sale",
+      "variants": [],
+      "signals": {
+        "words": 13,
+        "question": true,
+        "bing_impressions": 2,
+        "bing_position": 8,
+        "unanswered": {
+          "words": 7,
+          "covered": 0.43,
+          "parts_best_position": 1,
+          "parts_rows": 4
+        },
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 19.8,
+        "can_be_one": 30
+      },
+      "score": 30,
+      "kind": "new",
+      "lane": "can_be_one",
+      "reasons": [
+        "no site page answers this 7-word question, and the site holds its parts at position 1"
+      ]
+    },
+    {
+      "query": "how to write a receipt for a horse",
+      "variants": [],
+      "signals": {
+        "words": 8,
+        "question": true,
+        "gsc_position": 14,
+        "gsc_impressions": 1,
+        "gsc_page": "https://horselegalguide.com/questions/how-to-write-a-horse-bill-of-sale/",
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 48.1,
+        "can_be_one": 0
+      },
+      "score": 48.1,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "already ranks 14 in Search Console (1 impressions)"
+      ]
+    },
+    {
+      "query": "what can owners do if an insurer denies a horse liability claim",
+      "variants": [],
+      "signals": {
+        "words": 12,
+        "question": true,
+        "bing_impressions": 1,
+        "bing_position": 8,
+        "unanswered": {
+          "words": 7,
+          "covered": 0.29,
+          "parts_best_position": 10,
+          "parts_rows": 1
+        },
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 18,
+        "can_be_one": 30
+      },
+      "score": 30,
+      "kind": "new",
+      "lane": "can_be_one",
+      "reasons": [
+        "no site page answers this 7-word question, and the site holds its parts at position 10"
+      ]
+    },
+    {
+      "query": "what paperwork and commitments are required to board a horse",
+      "variants": [],
+      "signals": {
+        "words": 10,
+        "question": true,
+        "bing_impressions": 1,
+        "bing_position": 10,
+        "unanswered": {
+          "words": 5,
+          "covered": 0.2,
+          "parts_best_position": 10,
+          "parts_rows": 1
+        },
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 18,
+        "can_be_one": 30
+      },
+      "score": 30,
+      "kind": "new",
+      "lane": "can_be_one",
+      "reasons": [
+        "no site page answers this 5-word question, and the site holds its parts at position 10"
+      ]
+    },
+    {
+      "query": "equestrian franchise",
+      "variants": [],
+      "signals": {
+        "words": 2,
+        "question": false,
+        "gsc_position": 16.5,
+        "gsc_impressions": 43,
+        "gsc_page": "https://horselegalguide.com/business/how-to-start-a-horse-retail-business/",
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 44.5,
+        "can_be_one": 0
+      },
+      "score": 44.5,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "already ranks 16.5 in Search Console (43 impressions)"
+      ]
+    },
+    {
+      "query": "what is legal amount of late fees for horse board in pa",
+      "variants": [],
+      "signals": {
+        "words": 12,
+        "question": true,
+        "bing_impressions": 1,
+        "bing_position": 9,
+        "unanswered": {
+          "words": 7,
+          "covered": 0.14,
+          "parts_best_position": 10,
+          "parts_rows": 1
+        },
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 18,
+        "can_be_one": 30
+      },
+      "score": 30,
+      "kind": "new",
+      "lane": "can_be_one",
+      "reasons": [
+        "no site page answers this 7-word question, and the site holds its parts at position 10"
       ]
     },
     {
@@ -1395,8 +1086,8 @@
         "unanswered": {
           "words": 8,
           "covered": 0.38,
-          "parts_best_position": 3,
-          "parts_rows": 6
+          "parts_best_position": 6,
+          "parts_rows": 4
         },
         "top10": "not read: no BRAVE_SEARCH_API_KEY"
       },
@@ -1408,56 +1099,29 @@
       "kind": "new",
       "lane": "can_be_one",
       "reasons": [
-        "no site page answers this 8-word question, and the site holds its parts at position 3"
+        "no site page answers this 8-word question, and the site holds its parts at position 6"
       ]
     },
     {
-      "query": "horse sale agreement with monthly payment schedule",
+      "query": "what happens if demand letter is ignored",
       "variants": [],
       "signals": {
         "words": 7,
-        "question": false,
-        "bing_impressions": 1,
-        "bing_position": 8,
-        "unanswered": {
-          "words": 6,
-          "covered": 0.33,
-          "parts_best_position": 3,
-          "parts_rows": 10
-        },
+        "question": true,
+        "gsc_position": 16,
+        "gsc_impressions": 1,
+        "gsc_page": "https://horselegalguide.com/disputes/what-happens-if-i-do-not-respond-to-a-legal-letter/",
         "top10": "not read: no BRAVE_SEARCH_API_KEY"
       },
       "scores": {
-        "striking": 13,
-        "can_be_one": 30
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "no site page answers this 6-word question, and the site holds its parts at position 3"
-      ]
-    },
-    {
-      "query": "image rights management",
-      "variants": [],
-      "signals": {
-        "words": 3,
-        "question": false,
-        "gsc_position": 14.5,
-        "gsc_impressions": 2,
-        "gsc_page": "https://horselegalguide.com/compare/use-of-image-rights-vs-copyright-ownership/",
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 34.5,
+        "striking": 44.5,
         "can_be_one": 0
       },
-      "score": 34.5,
+      "score": 44.5,
       "kind": "new",
       "lane": "striking",
       "reasons": [
-        "already ranks 14.5 in Search Console (2 impressions)"
+        "already ranks 16 in Search Console (1 impressions)"
       ]
     },
     {
@@ -1472,7 +1136,7 @@
           "words": 10,
           "covered": 0.2,
           "parts_best_position": 1,
-          "parts_rows": 7
+          "parts_rows": 8
         },
         "top10": "not read: no BRAVE_SEARCH_API_KEY"
       },
@@ -1488,12 +1152,243 @@
       ]
     },
     {
-      "query": "how to get into equine law",
+      "query": "horse sale agreement with monthly payment schedule",
       "variants": [],
       "signals": {
-        "words": 6,
+        "words": 7,
+        "question": false,
+        "bing_impressions": 1,
+        "bing_position": 8,
+        "unanswered": {
+          "words": 6,
+          "covered": 0.33,
+          "parts_best_position": 6,
+          "parts_rows": 7
+        },
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 13,
+        "can_be_one": 30
+      },
+      "score": 30,
+      "kind": "new",
+      "lane": "can_be_one",
+      "reasons": [
+        "no site page answers this 6-word question, and the site holds its parts at position 6"
+      ]
+    },
+    {
+      "query": "equine bill of sale",
+      "variants": [],
+      "signals": {
+        "words": 4,
+        "question": false,
+        "gsc_position": 20.2,
+        "gsc_impressions": 9,
+        "gsc_page": "https://horselegalguide.com/questions/horse-bill-of-sale-word-document/",
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 41.1,
+        "can_be_one": 0
+      },
+      "score": 41.1,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "already ranks 20.2 in Search Console (9 impressions)"
+      ]
+    },
+    {
+      "query": "what happens if you lease someone your horse and the person gets injured",
+      "variants": [],
+      "signals": {
+        "words": 13,
         "question": true,
+        "bing_impressions": 1,
+        "bing_position": 10,
+        "unanswered": {
+          "words": 8,
+          "covered": 0.38,
+          "parts_best_position": 10,
+          "parts_rows": 1
+        },
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 18,
+        "can_be_one": 30
+      },
+      "score": 30,
+      "kind": "new",
+      "lane": "can_be_one",
+      "reasons": [
+        "no site page answers this 8-word question, and the site holds its parts at position 10"
+      ]
+    },
+    {
+      "query": "care lease with a horse do they usually want the horse back",
+      "variants": [],
+      "signals": {
+        "words": 12,
+        "question": false,
+        "bing_impressions": 1,
+        "bing_position": 9,
+        "unanswered": {
+          "words": 8,
+          "covered": 0.25,
+          "parts_best_position": 10,
+          "parts_rows": 1
+        },
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 13,
+        "can_be_one": 30
+      },
+      "score": 30,
+      "kind": "new",
+      "lane": "can_be_one",
+      "reasons": [
+        "no site page answers this 8-word question, and the site holds its parts at position 10"
+      ]
+    },
+    {
+      "query": "horse sale contract",
+      "variants": [],
+      "signals": {
+        "words": 3,
+        "question": false,
+        "gsc_position": 18,
+        "gsc_impressions": 1,
+        "gsc_page": "https://horselegalguide.com/questions/horse-sale-contract-with-buy-back/",
         "google_suggest": true,
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 40.8,
+        "can_be_one": 0
+      },
+      "score": 40.8,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "already ranks 18 in Search Console (1 impressions)"
+      ]
+    },
+    {
+      "query": "how to become a great horse boarding business in florida",
+      "variants": [],
+      "signals": {
+        "words": 10,
+        "question": true,
+        "bing_impressions": 1,
+        "bing_position": 9,
+        "unanswered": {
+          "words": 6,
+          "covered": 0.17,
+          "parts_best_position": 10,
+          "parts_rows": 2
+        },
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 18,
+        "can_be_one": 30
+      },
+      "score": 30,
+      "kind": "new",
+      "lane": "can_be_one",
+      "reasons": [
+        "no site page answers this 6-word question, and the site holds its parts at position 10"
+      ]
+    },
+    {
+      "query": "when looking into leasing a horse what should be in the contract",
+      "variants": [],
+      "signals": {
+        "words": 12,
+        "question": true,
+        "bing_impressions": 1,
+        "bing_position": 8,
+        "unanswered": {
+          "words": 5,
+          "covered": 0.2,
+          "parts_best_position": 4.3,
+          "parts_rows": 8
+        },
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 18,
+        "can_be_one": 30
+      },
+      "score": 30,
+      "kind": "new",
+      "lane": "can_be_one",
+      "reasons": [
+        "no site page answers this 5-word question, and the site holds its parts at position 4.3"
+      ]
+    },
+    {
+      "query": "horse trial agreement",
+      "variants": [],
+      "signals": {
+        "words": 3,
+        "question": false,
+        "gsc_position": 12.5,
+        "gsc_impressions": 2,
+        "gsc_page": "https://horselegalguide.com/scenario/a-trial-horse-got-hurt-before-purchase-what-should-be-reviewed/",
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 38.2,
+        "can_be_one": 0
+      },
+      "score": 38.2,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "already ranks 12.5 in Search Console (2 impressions)"
+      ]
+    },
+    {
+      "query": "give 13 days board money back if horse is moved",
+      "variants": [],
+      "signals": {
+        "words": 10,
+        "question": false,
+        "bing_impressions": 1,
+        "bing_position": 9,
+        "unanswered": {
+          "words": 9,
+          "covered": 0.22,
+          "parts_best_position": 10,
+          "parts_rows": 1
+        },
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 13,
+        "can_be_one": 30
+      },
+      "score": 30,
+      "kind": "new",
+      "lane": "can_be_one",
+      "reasons": [
+        "no site page answers this 9-word question, and the site holds its parts at position 10"
+      ]
+    },
+    {
+      "query": "equine inherent risk law",
+      "variants": [],
+      "signals": {
+        "words": 4,
+        "question": false,
+        "gsc_position": 20.5,
+        "gsc_impressions": 4,
+        "gsc_page": "https://horselegalguide.com/",
         "neighbour": {
           "sim": 0.5,
           "of": "equine law",
@@ -1502,7 +1397,7 @@
         "top10": "not read: no BRAVE_SEARCH_API_KEY"
       },
       "scores": {
-        "striking": 30,
+        "striking": 36.6,
         "can_be_one": 27.5
       },
       "score": 27.5,
@@ -1514,95 +1409,25 @@
       ]
     },
     {
-      "query": "can you return a horse after purchase from a private seller",
+      "query": "commercial equine liability insurance",
       "variants": [],
       "signals": {
-        "words": 11,
-        "question": true,
-        "google_suggest": true,
+        "words": 4,
+        "question": false,
+        "gsc_position": 19.3,
+        "gsc_impressions": 3,
+        "gsc_page": "https://horselegalguide.com/compare/llc-vs-insurance-for-horse-business-liability/",
         "top10": "not read: no BRAVE_SEARCH_API_KEY"
       },
       "scores": {
-        "striking": 30,
+        "striking": 37.5,
         "can_be_one": 0
       },
-      "score": 30,
+      "score": 37.5,
       "kind": "new",
       "lane": "striking",
       "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "how to be a good horse rider",
-      "variants": [],
-      "signals": {
-        "words": 7,
-        "question": true,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.5,
-          "of": "just horse riders returns",
-          "why": "top 1 with 1 impressions"
-        },
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 27.5
-      },
-      "score": 27.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"just horse riders returns\" (top 1 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "how to become horse rider",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": true,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.5,
-          "of": "just horse riders returns",
-          "why": "top 1 with 1 impressions"
-        },
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 27.5
-      },
-      "score": 27.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"just horse riders returns\" (top 1 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "can you get a business loan with an llc",
-      "variants": [],
-      "signals": {
-        "words": 9,
-        "question": true,
-        "google_suggest": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 0
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
+        "already ranks 19.3 in Search Console (3 impressions)"
       ]
     },
     {
@@ -1628,656 +1453,6 @@
       "lane": "can_be_one",
       "reasons": [
         "easy-win neighbour of \"horse\" (top 2 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "equine law conference 2027",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.5,
-          "of": "equine law",
-          "why": "top 2 with 1 impressions"
-        },
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 27.5
-      },
-      "score": 27.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"equine law\" (top 2 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "how to prove ownership of a horse",
-      "variants": [],
-      "signals": {
-        "words": 7,
-        "question": true,
-        "google_suggest": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 0
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "horse sale agreement template",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.5,
-          "of": "horse purchase agreement",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 27.5
-      },
-      "score": 27.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"horse purchase agreement\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "horse sale agreement nz",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.5,
-          "of": "horse purchase agreement",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 27.5
-      },
-      "score": 27.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"horse purchase agreement\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "how to change horse ownership",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": true,
-        "google_suggest": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 0
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "horse lease agreement template",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.5,
-          "of": "horse purchase agreement",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 27.5
-      },
-      "score": 27.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"horse purchase agreement\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "horse lease agreement example",
-      "variants": [
-        "example of horse lease agreement"
-      ],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.5,
-          "of": "horse purchase agreement",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 27.5
-      },
-      "score": 27.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"horse purchase agreement\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "how to start an equine therapy business with no money",
-      "variants": [],
-      "signals": {
-        "words": 10,
-        "question": true,
-        "google_suggest": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 0
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "horse lease agreement nz",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.5,
-          "of": "horse purchase agreement",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 27.5
-      },
-      "score": 27.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"horse purchase agreement\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "horse lease agreement canada",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.5,
-          "of": "horse purchase agreement",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 27.5
-      },
-      "score": 27.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"horse purchase agreement\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "how to start an equine massage therapy business",
-      "variants": [],
-      "signals": {
-        "words": 8,
-        "question": true,
-        "google_suggest": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 0
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "horse boarding agreement template",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.5,
-          "of": "horse purchase agreement",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 27.5
-      },
-      "score": 27.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"horse purchase agreement\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "horse boarding agreement pdf",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.5,
-          "of": "horse purchase agreement",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 27.5
-      },
-      "score": 27.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"horse purchase agreement\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "how to start a horse business",
-      "variants": [],
-      "signals": {
-        "words": 6,
-        "question": true,
-        "google_suggest": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 0
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "horse boarding agreement ontario",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.5,
-          "of": "horse purchase agreement",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 27.5
-      },
-      "score": 27.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"horse purchase agreement\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "horse boarding agreement florida",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.5,
-          "of": "horse purchase agreement",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 27.5
-      },
-      "score": 27.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"horse purchase agreement\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "horse sale contract template free",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "google_suggest": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "horse boarding agreement california",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.5,
-          "of": "horse purchase agreement",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 27.5
-      },
-      "score": 27.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"horse purchase agreement\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "horse boarding agreement alberta",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.5,
-          "of": "horse purchase agreement",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 27.5
-      },
-      "score": 27.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"horse purchase agreement\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "horse sale contract template uk",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "google_suggest": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "horse farm lease agreement",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.5,
-          "of": "horse purchase agreement",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 27.5
-      },
-      "score": 27.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"horse purchase agreement\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "horse barn lease agreement",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.5,
-          "of": "horse purchase agreement",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 27.5
-      },
-      "score": 27.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"horse purchase agreement\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "horse sale contract australia",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "google_suggest": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "horse stable lease agreement",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.5,
-          "of": "horse purchase agreement",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 27.5
-      },
-      "score": 27.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"horse purchase agreement\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "horse sale agreement uk",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.5,
-          "of": "horse purchase agreement",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 27.5
-      },
-      "score": 27.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"horse purchase agreement\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "horse trial period contract",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "google_suggest": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "horse sales agreement template",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.5,
-          "of": "horse purchase agreement",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 27.5
-      },
-      "score": 27.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"horse purchase agreement\" (top 3 with 1 impressions)",
         "people search it (autocomplete or impressions)"
       ]
     },
@@ -2308,10 +1483,496 @@
       ]
     },
     {
+      "query": "horse trial contract",
+      "variants": [],
+      "signals": {
+        "words": 3,
+        "question": false,
+        "gsc_position": 13,
+        "gsc_impressions": 1,
+        "gsc_page": "https://horselegalguide.com/questions/horse-sale-contract-free/",
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 34.9,
+        "can_be_one": 0
+      },
+      "score": 34.9,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "already ranks 13 in Search Console (1 impressions)"
+      ]
+    },
+    {
+      "query": "image rights management",
+      "variants": [],
+      "signals": {
+        "words": 3,
+        "question": false,
+        "gsc_position": 14.5,
+        "gsc_impressions": 2,
+        "gsc_page": "https://horselegalguide.com/compare/use-of-image-rights-vs-copyright-ownership/",
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 34.5,
+        "can_be_one": 0
+      },
+      "score": 34.5,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "already ranks 14.5 in Search Console (2 impressions)"
+      ]
+    },
+    {
+      "query": "horse purchase dispute",
+      "variants": [],
+      "signals": {
+        "words": 3,
+        "question": false,
+        "gsc_position": 16.3,
+        "gsc_impressions": 3,
+        "gsc_page": "https://horselegalguide.com/faq/what-happens-if-a-horse-is-misrepresented-in-a-sale/",
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 32.9,
+        "can_be_one": 0
+      },
+      "score": 32.9,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "already ranks 16.3 in Search Console (3 impressions)"
+      ]
+    },
+    {
+      "query": "can you return a horse after purchase from a private seller",
+      "variants": [],
+      "signals": {
+        "words": 11,
+        "question": true,
+        "google_suggest": true,
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 30,
+        "can_be_one": 0
+      },
+      "score": 30,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "can you get a business loan with an llc",
+      "variants": [],
+      "signals": {
+        "words": 9,
+        "question": true,
+        "google_suggest": true,
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 30,
+        "can_be_one": 0
+      },
+      "score": 30,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "how to prove ownership of a horse",
+      "variants": [],
+      "signals": {
+        "words": 7,
+        "question": true,
+        "google_suggest": true,
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 30,
+        "can_be_one": 0
+      },
+      "score": 30,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "how to change horse ownership",
+      "variants": [],
+      "signals": {
+        "words": 5,
+        "question": true,
+        "google_suggest": true,
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 30,
+        "can_be_one": 0
+      },
+      "score": 30,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "how to start an equine therapy business with no money",
+      "variants": [],
+      "signals": {
+        "words": 10,
+        "question": true,
+        "google_suggest": true,
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 30,
+        "can_be_one": 0
+      },
+      "score": 30,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "how to start an equine massage therapy business",
+      "variants": [],
+      "signals": {
+        "words": 8,
+        "question": true,
+        "google_suggest": true,
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 30,
+        "can_be_one": 0
+      },
+      "score": 30,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "how to start a horse business",
+      "variants": [],
+      "signals": {
+        "words": 6,
+        "question": true,
+        "google_suggest": true,
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 30,
+        "can_be_one": 0
+      },
+      "score": 30,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "horse sale contract australia",
+      "variants": [],
+      "signals": {
+        "words": 4,
+        "question": false,
+        "google_suggest": true,
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 25,
+        "can_be_one": 0
+      },
+      "score": 25,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "horse lease agreement template",
+      "variants": [],
+      "signals": {
+        "words": 4,
+        "question": false,
+        "google_suggest": true,
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 25,
+        "can_be_one": 0
+      },
+      "score": 25,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "horse lease agreement california",
+      "variants": [],
+      "signals": {
+        "words": 4,
+        "question": false,
+        "google_suggest": true,
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 25,
+        "can_be_one": 0
+      },
+      "score": 25,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "horse lease agreement nz",
+      "variants": [],
+      "signals": {
+        "words": 4,
+        "question": false,
+        "google_suggest": true,
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 25,
+        "can_be_one": 0
+      },
+      "score": 25,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "horse lease agreement canada",
+      "variants": [],
+      "signals": {
+        "words": 4,
+        "question": false,
+        "google_suggest": true,
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 25,
+        "can_be_one": 0
+      },
+      "score": 25,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "horse lease agreement pdf",
+      "variants": [],
+      "signals": {
+        "words": 4,
+        "question": false,
+        "google_suggest": true,
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 25,
+        "can_be_one": 0
+      },
+      "score": 25,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "horse trial period contract",
+      "variants": [],
+      "signals": {
+        "words": 4,
+        "question": false,
+        "google_suggest": true,
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 25,
+        "can_be_one": 0
+      },
+      "score": 25,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
       "query": "horse insurance for trial period",
       "variants": [],
       "signals": {
         "words": 5,
+        "question": false,
+        "google_suggest": true,
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 25,
+        "can_be_one": 0
+      },
+      "score": 25,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "horse purchase agreement with trial period",
+      "variants": [],
+      "signals": {
+        "words": 6,
+        "question": false,
+        "google_suggest": true,
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 25,
+        "can_be_one": 0
+      },
+      "score": 25,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "horse boarding agreement template",
+      "variants": [],
+      "signals": {
+        "words": 4,
+        "question": false,
+        "google_suggest": true,
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 25,
+        "can_be_one": 0
+      },
+      "score": 25,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "horse boarding agreement pdf",
+      "variants": [],
+      "signals": {
+        "words": 4,
+        "question": false,
+        "google_suggest": true,
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 25,
+        "can_be_one": 0
+      },
+      "score": 25,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "horse boarding agreement ontario",
+      "variants": [],
+      "signals": {
+        "words": 4,
+        "question": false,
+        "google_suggest": true,
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 25,
+        "can_be_one": 0
+      },
+      "score": 25,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "horse boarding agreement florida",
+      "variants": [],
+      "signals": {
+        "words": 4,
+        "question": false,
+        "google_suggest": true,
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 25,
+        "can_be_one": 0
+      },
+      "score": 25,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "horse boarding agreement california",
+      "variants": [],
+      "signals": {
+        "words": 4,
+        "question": false,
+        "google_suggest": true,
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 25,
+        "can_be_one": 0
+      },
+      "score": 25,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "horse boarding agreement alberta",
+      "variants": [],
+      "signals": {
+        "words": 4,
         "question": false,
         "google_suggest": true,
         "top10": "not read: no BRAVE_SEARCH_API_KEY"
@@ -2373,46 +2034,6 @@
     },
     {
       "query": "horse training liability form",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "google_suggest": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "horse trainer job description",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "google_suggest": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "horse trainers contact details",
       "variants": [],
       "signals": {
         "words": 4,
@@ -2732,7 +2353,107 @@
       ]
     },
     {
-      "query": "owner of justify horse",
+      "query": "horse farm lease agreement",
+      "variants": [],
+      "signals": {
+        "words": 4,
+        "question": false,
+        "google_suggest": true,
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 25,
+        "can_be_one": 0
+      },
+      "score": 25,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "horse barn lease agreement",
+      "variants": [],
+      "signals": {
+        "words": 4,
+        "question": false,
+        "google_suggest": true,
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 25,
+        "can_be_one": 0
+      },
+      "score": 25,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "horse stable lease agreement",
+      "variants": [],
+      "signals": {
+        "words": 4,
+        "question": false,
+        "google_suggest": true,
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 25,
+        "can_be_one": 0
+      },
+      "score": 25,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "horse sale agreement template",
+      "variants": [],
+      "signals": {
+        "words": 4,
+        "question": false,
+        "google_suggest": true,
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 25,
+        "can_be_one": 0
+      },
+      "score": 25,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "horse sale agreement nz",
+      "variants": [],
+      "signals": {
+        "words": 4,
+        "question": false,
+        "google_suggest": true,
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 25,
+        "can_be_one": 0
+      },
+      "score": 25,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "horse sale agreement uk",
       "variants": [],
       "signals": {
         "words": 4,
@@ -2812,6 +2533,26 @@
       ]
     },
     {
+      "query": "horse sales agreement template",
+      "variants": [],
+      "signals": {
+        "words": 4,
+        "question": false,
+        "google_suggest": true,
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 25,
+        "can_be_one": 0
+      },
+      "score": 25,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
       "query": "horse bill of sale template free",
       "variants": [],
       "signals": {
@@ -2833,6 +2574,26 @@
     },
     {
       "query": "horse bill of sale form",
+      "variants": [],
+      "signals": {
+        "words": 5,
+        "question": false,
+        "google_suggest": true,
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 25,
+        "can_be_one": 0
+      },
+      "score": 25,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "example of horse lease agreement",
       "variants": [],
       "signals": {
         "words": 5,
@@ -2917,73 +2678,32 @@
       ]
     },
     {
+      "query": "assignment of image rights",
+      "variants": [],
+      "signals": {
+        "words": 4,
+        "question": false,
+        "gsc_position": 27,
+        "gsc_impressions": 1,
+        "gsc_page": "https://horselegalguide.com/compare/use-of-image-rights-vs-copyright-ownership/",
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 19.5,
+        "can_be_one": 0
+      },
+      "score": 19.5,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "already ranks 27 in Search Console (1 impressions)"
+      ]
+    },
+    {
       "query": "do you need an indemnification clause on a horse oease gareement",
       "variants": [],
       "signals": {
         "words": 11,
-        "question": true,
-        "bing_impressions": 1,
-        "bing_position": 10,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 18,
-        "can_be_one": 0
-      },
-      "score": 18,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "how does the equine retail business work",
-      "variants": [],
-      "signals": {
-        "words": 7,
-        "question": true,
-        "bing_impressions": 1,
-        "bing_position": 9,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 18,
-        "can_be_one": 0
-      },
-      "score": 18,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "what can owners do if an insurer denies a horse liability claim",
-      "variants": [],
-      "signals": {
-        "words": 12,
-        "question": true,
-        "bing_impressions": 1,
-        "bing_position": 8,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 18,
-        "can_be_one": 0
-      },
-      "score": 18,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "what happens if you lease someone your horse and the person gets injured",
-      "variants": [],
-      "signals": {
-        "words": 13,
         "question": true,
         "bing_impressions": 1,
         "bing_position": 10,
@@ -3022,6 +2742,27 @@
       ]
     },
     {
+      "query": "how do i pay someone that boards my horses",
+      "variants": [],
+      "signals": {
+        "words": 9,
+        "question": true,
+        "bing_impressions": 1,
+        "bing_position": 10,
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 18,
+        "can_be_one": 0
+      },
+      "score": 18,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
       "query": "if someone gets hurt by riding a horse on my property on colorado",
       "variants": [],
       "signals": {
@@ -3043,7 +2784,7 @@
       ]
     },
     {
-      "query": "horse time trial",
+      "query": "horse lease agreement",
       "variants": [],
       "signals": {
         "words": 3,
@@ -3063,7 +2804,7 @@
       ]
     },
     {
-      "query": "horse trial events",
+      "query": "horse boarding agreement",
       "variants": [],
       "signals": {
         "words": 3,
@@ -3181,395 +2922,6 @@
       "reasons": [
         "autocomplete demand (google/bing)"
       ]
-    },
-    {
-      "query": "horse farm llc",
-      "variants": [],
-      "signals": {
-        "words": 3,
-        "question": false,
-        "google_suggest": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 15,
-        "can_be_one": 0
-      },
-      "score": 15,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "farm barn insurance",
-      "variants": [],
-      "signals": {
-        "words": 3,
-        "question": false,
-        "google_suggest": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 15,
-        "can_be_one": 0
-      },
-      "score": 15,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "horse farm insurance",
-      "variants": [],
-      "signals": {
-        "words": 3,
-        "question": false,
-        "google_suggest": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 15,
-        "can_be_one": 0
-      },
-      "score": 15,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "horse stable insurance",
-      "variants": [],
-      "signals": {
-        "words": 3,
-        "question": false,
-        "google_suggest": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 15,
-        "can_be_one": 0
-      },
-      "score": 15,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "equine barn insurance",
-      "variants": [],
-      "signals": {
-        "words": 3,
-        "question": false,
-        "google_suggest": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 15,
-        "can_be_one": 0
-      },
-      "score": 15,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "horse farm lease",
-      "variants": [],
-      "signals": {
-        "words": 3,
-        "question": false,
-        "google_suggest": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 15,
-        "can_be_one": 0
-      },
-      "score": 15,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "horse property lease",
-      "variants": [],
-      "signals": {
-        "words": 3,
-        "question": false,
-        "google_suggest": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 15,
-        "can_be_one": 0
-      },
-      "score": 15,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "horse barn lease",
-      "variants": [],
-      "signals": {
-        "words": 3,
-        "question": false,
-        "google_suggest": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 15,
-        "can_be_one": 0
-      },
-      "score": 15,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "horse stable lease",
-      "variants": [],
-      "signals": {
-        "words": 3,
-        "question": false,
-        "google_suggest": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 15,
-        "can_be_one": 0
-      },
-      "score": 15,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "horse land lease",
-      "variants": [],
-      "signals": {
-        "words": 3,
-        "question": false,
-        "google_suggest": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 15,
-        "can_be_one": 0
-      },
-      "score": 15,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "horse ownership dispute",
-      "variants": [],
-      "signals": {
-        "words": 3,
-        "question": false,
-        "google_suggest": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 15,
-        "can_be_one": 0
-      },
-      "score": 15,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "equine assisted therapy specific business",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "bing_impressions": 2,
-        "bing_position": 10,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 14.8,
-        "can_be_one": 0
-      },
-      "score": 14.8,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "horse equine bill of sale",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "gsc_position": 30,
-        "gsc_impressions": 1,
-        "gsc_page": "https://horselegalguide.com/questions/horse-bill-of-sale-free-printable/",
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 14,
-        "can_be_one": 0
-      },
-      "score": 14,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "already ranks 30 in Search Console (1 impressions)"
-      ]
-    },
-    {
-      "query": "factual situations a barn owner or manager might encounter that might have legal consequences",
-      "variants": [],
-      "signals": {
-        "words": 14,
-        "question": false,
-        "bing_impressions": 1,
-        "bing_position": 10,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 13,
-        "can_be_one": 0
-      },
-      "score": 13,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "if a lease shows a horse and wins who gets the check",
-      "variants": [],
-      "signals": {
-        "words": 12,
-        "question": false,
-        "bing_impressions": 1,
-        "bing_position": 8,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 13,
-        "can_be_one": 0
-      },
-      "score": 13,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "in missouri how can i be liable if someone got hurt riding my horse",
-      "variants": [],
-      "signals": {
-        "words": 14,
-        "question": false,
-        "bing_impressions": 1,
-        "bing_position": 9,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 13,
-        "can_be_one": 0
-      },
-      "score": 13,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "care lease with a horse do they usually want the horse back",
-      "variants": [],
-      "signals": {
-        "words": 12,
-        "question": false,
-        "bing_impressions": 1,
-        "bing_position": 9,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 13,
-        "can_be_one": 0
-      },
-      "score": 13,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "in a fire who is responsible for the death of a boarded horse",
-      "variants": [],
-      "signals": {
-        "words": 13,
-        "question": false,
-        "bing_impressions": 1,
-        "bing_position": 8,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 13,
-        "can_be_one": 0
-      },
-      "score": 13,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "horse legal solutions",
-      "variants": [],
-      "signals": {
-        "words": 3,
-        "question": false,
-        "bing_impressions": 1,
-        "bing_position": 10,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 3,
-        "can_be_one": 0
-      },
-      "score": 3,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
     }
   ],
   "strengthen": [
@@ -3592,23 +2944,6 @@
       },
       "score": 51.7,
       "page": "/faq/"
-    },
-    {
-      "query": "release of claims settlement agreement",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "gsc_position": 11,
-        "gsc_impressions": 2,
-        "gsc_page": "https://www.horselegalguide.com/compare/release-of-claims-vs-settlement-agreement/"
-      },
-      "scores": {
-        "striking": 50.9,
-        "can_be_one": 0
-      },
-      "score": 50.9,
-      "page": "/compare/release-of-claims-vs-settlement-agreement/"
     },
     {
       "query": "how to start an equestrian business",
@@ -3697,15 +3032,15 @@
       "signals": {
         "words": 3,
         "question": false,
-        "gsc_position": 27.9,
-        "gsc_impressions": 13,
+        "gsc_position": 27.8,
+        "gsc_impressions": 9,
         "gsc_page": "https://horselegalguide.com/compare/use-of-image-rights-vs-copyright-ownership/"
       },
       "scores": {
-        "striking": 19,
+        "striking": 17.3,
         "can_be_one": 0
       },
-      "score": 19,
+      "score": 17.3,
       "page": "/compare/use-of-image-rights-vs-copyright-ownership/"
     },
     {
