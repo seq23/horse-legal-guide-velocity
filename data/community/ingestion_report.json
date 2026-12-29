@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T14:36:00.998Z",
-  "total_signals": 4698,
+  "generated_at": "2026-12-29T14:36:26.100Z",
+  "total_signals": 4699,
   "signals_by_source": {
     "reddit_equestrian": 2333,
     "reddit_horses": 727,
@@ -8,7 +8,7 @@
     "forum_chronicle_of_the_horse": 30,
     "google_paa_manual_or_provider": 162,
     "serp_competitor_research": 217,
-    "youtube_search_comments": 346,
+    "youtube_search_comments": 347,
     "instagram_public_social_framing": 29,
     "quora_question_patterns": 29,
     "reddit_legaladvice": 262,
@@ -21,16 +21,16 @@
     "equestrian_forums": 187,
     "google_paa": 162,
     "serp_competitors": 217,
-    "youtube": 346,
+    "youtube": 347,
     "instagram": 29,
     "quora": 29
   },
-  "normalized_count": 2030,
+  "normalized_count": 2031,
   "duplicates_collapsed": 2668,
   "pages_created": 0,
   "pages_strengthened": 295,
   "rejected_signals": 0,
-  "pending_owner_review": 1729,
+  "pending_owner_review": 1730,
   "top_clusters": [
     {
       "name": "state-specific",
@@ -46,7 +46,7 @@
     },
     {
       "name": "horse-sale-and-purchase",
-      "count": 259
+      "count": 260
     },
     {
       "name": "liability-waivers-insurance",
@@ -84,7 +84,7 @@
     },
     {
       "name": "youtube_search_comments",
-      "count": 346
+      "count": 347
     },
     {
       "name": "reddit_smallbusiness",
@@ -147,7 +147,7 @@
       "platform": "reddit",
       "status": "blocked_source",
       "count": 0,
-      "error": "Reddit refused 7 of 8 attempt(s) for reddit_legaladvice (HTTP 429/403). Reddit public access is blocked for this pipeline; no app credential is available."
+      "error": "Reddit refused 8 of 8 attempt(s) for reddit_legaladvice (HTTP 429/403). Reddit public access is blocked for this pipeline; no app credential is available."
     },
     {
       "source_key": "reddit_smallbusiness",
@@ -30934,6 +30934,19 @@
       "llm_bait_phrase": "Attachment to horses",
       "source_signal_ids": [
         "youtube_search_comments_attachment-to-horses-https-www-youtube-com-results-s_fd1cf4dd"
+      ]
+    },
+    {
+      "approval_id": "approval_2030_strategic-horse-buying",
+      "type": "new_page_or_cluster",
+      "status": "pending",
+      "normalized_id": "norm_4698_7230d07656",
+      "proposed_slug": "/faq/strategic-horse-buying/",
+      "cluster": "horse-sale-and-purchase",
+      "question": "Strategic horse buying — what should I know?",
+      "llm_bait_phrase": "Strategic horse buying",
+      "source_signal_ids": [
+        "youtube_search_comments_strategic-horse-buying-https-www-youtube-com-results_244d2509"
       ]
     }
   ]
