@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "gsc_window": "2026-11-22..2026-12-19",
-  "gsc_collected_at": "2026-12-22T20:52:41.916Z",
+  "gsc_window": "2026-11-29..2026-12-26",
+  "gsc_collected_at": "2026-12-29T21:50:40.669Z",
   "rule": "A family is (intent from demand_intents.json, landing page) over the 28-day query x page export. It qualifies if (a) its landing page has >= 2 impressions at position <= 15, or (b) it is in the top 5 families by impressions with impression-weighted position <= 95. A qualifying family is strengthened on its landing page when that page is a single-answer page whose intent matches; otherwise the reason is recorded. A qualifying family may sit in pending_strengthening for at most 7 days.",
   "thresholds": {
     "top_n": 5,
@@ -10,49 +10,49 @@
     "ranking_min_impressions": 2,
     "pending_max_days": 7
   },
-  "family_count": 93,
-  "qualifying_count": 17,
+  "family_count": 76,
+  "qualifying_count": 14,
   "status_counts": {
-    "strengthened": 2,
-    "pending_strengthening": 12,
-    "intent_mismatch": 2,
+    "strengthened": 3,
+    "pending_strengthening": 7,
+    "intent_mismatch": 3,
     "no_answer_page": 1,
-    "not_qualified": 76
+    "not_qualified": 62
   },
   "top_families": [
     {
       "rank": 1,
       "family": "equestrian franchise @ /business/how-to-start-a-horse-retail-business/",
-      "impressions": 188,
-      "weighted_position": 32.6,
+      "impressions": 154,
+      "weighted_position": 33.1,
       "status": "intent_mismatch"
     },
     {
       "rank": 2,
       "family": "horse sale contract @ /hubs/horse-sale-and-purchase/",
-      "impressions": 117,
-      "weighted_position": 58.2,
+      "impressions": 87,
+      "weighted_position": 61,
       "status": "strengthened"
     },
     {
       "rank": 3,
-      "family": "equine liability @ /hubs/liability-waivers-insurance/",
-      "impressions": 60,
-      "weighted_position": 56.5,
-      "status": "strengthened"
+      "family": "equine liability @ /liability/do-i-need-insurance-for-my-horse-business/",
+      "impressions": 46,
+      "weighted_position": 19.7,
+      "status": "pending_strengthening"
     },
     {
       "rank": 4,
-      "family": "horse sale contract @ /questions/horse-bill-of-sale-template/",
-      "impressions": 54,
-      "weighted_position": 29.6,
-      "status": "pending_strengthening"
+      "family": "equine liability @ /hubs/liability-waivers-insurance/",
+      "impressions": 41,
+      "weighted_position": 57.3,
+      "status": "strengthened"
     },
     {
       "rank": 5,
       "family": "start an equestrian business @ /business/how-to-start-an-equine-apparel-business/",
-      "impressions": 51,
-      "weighted_position": 84.1,
+      "impressions": 37,
+      "weighted_position": 83.7,
       "status": "pending_strengthening"
     }
   ],
@@ -64,50 +64,38 @@
       "page": "/business/how-to-start-a-horse-retail-business/",
       "page_kind": "page",
       "page_intent": "business_formation",
-      "impressions": 188,
+      "impressions": 154,
       "clicks": 0,
-      "weighted_position": 32.6,
-      "best_position": 15.3,
-      "page_impressions": 273,
-      "page_position": 33,
-      "top_query": "equestrian franchise",
+      "weighted_position": 33.1,
+      "best_position": 15.2,
+      "page_impressions": 223,
+      "page_position": 32.3,
+      "top_query": "buy an equestrian franchise",
       "query_count": 10,
       "queries": [
         {
-          "query": "equestrian franchise",
-          "impressions": 43,
+          "query": "buy an equestrian franchise",
+          "impressions": 37,
           "clicks": 0,
-          "position": 16.5
+          "position": 15.2
         },
         {
-          "query": "buy an equestrian franchise",
-          "impressions": 42,
+          "query": "equestrian franchise",
+          "impressions": 29,
           "clicks": 0,
-          "position": 15.3
+          "position": 16.2
         },
         {
           "query": "equestrian franchise opportunity",
-          "impressions": 28,
+          "impressions": 25,
           "clicks": 0,
-          "position": 27.1
+          "position": 27.4
         },
         {
           "query": "how to franchise a riding school",
-          "impressions": 18,
-          "clicks": 0,
-          "position": 87.1
-        },
-        {
-          "query": "equestrian business franchise",
           "impressions": 14,
           "clicks": 0,
-          "position": 25.7
-        },
-        {
-          "query": "equestrian franchise cost",
-          "impressions": 13,
-          "clicks": 0,
-          "position": 46.5
+          "position": 86.8
         },
         {
           "query": "spark equestrian franchise",
@@ -116,22 +104,34 @@
           "position": 37.8
         },
         {
+          "query": "equestrian business franchise",
+          "impressions": 10,
+          "clicks": 0,
+          "position": 25.4
+        },
+        {
+          "query": "equestrian franchise cost",
+          "impressions": 10,
+          "clicks": 0,
+          "position": 48.2
+        },
+        {
           "query": "horse franchise opportunities",
           "impressions": 10,
           "clicks": 0,
           "position": 59.8
         },
         {
-          "query": "horseback riding franchise",
-          "impressions": 4,
-          "clicks": 0,
-          "position": 49.5
-        },
-        {
           "query": "equestrian academy franchise",
           "impressions": 4,
           "clicks": 0,
           "position": 57
+        },
+        {
+          "query": "horseback riding franchise",
+          "impressions": 3,
+          "clicks": 0,
+          "position": 48.3
         }
       ],
       "rank": 1,
@@ -149,74 +149,56 @@
       "page": "/hubs/horse-sale-and-purchase/",
       "page_kind": "hub",
       "page_intent": "sale_contract",
-      "impressions": 117,
+      "impressions": 87,
       "clicks": 0,
-      "weighted_position": 58.2,
+      "weighted_position": 61,
       "best_position": 2,
-      "page_impressions": 202,
-      "page_position": 48.8,
+      "page_impressions": 151,
+      "page_position": 52.5,
       "top_query": "horse sale contract lawyer",
-      "query_count": 16,
+      "query_count": 13,
       "queries": [
         {
           "query": "horse sale contract lawyer",
-          "impressions": 40,
+          "impressions": 27,
           "clicks": 0,
-          "position": 54.7
+          "position": 56
         },
         {
           "query": "horse purchase agreement",
           "impressions": 24,
           "clicks": 0,
-          "position": 59.1
+          "position": 68.4
         },
         {
           "query": "black horse contract purchase",
-          "impressions": 20,
+          "impressions": 15,
           "clicks": 0,
-          "position": 65.9
+          "position": 66.9
         },
         {
           "query": "horse sale contract",
-          "impressions": 8,
+          "impressions": 6,
           "clicks": 0,
-          "position": 52.4
+          "position": 53
         },
         {
           "query": "horse sales contract",
-          "impressions": 6,
+          "impressions": 5,
           "clicks": 0,
-          "position": 56.5
+          "position": 57.6
         },
         {
           "query": "horse sale agreement",
-          "impressions": 3,
+          "impressions": 2,
           "clicks": 0,
-          "position": 52
-        },
-        {
-          "query": "horse bill of sale",
-          "impressions": 3,
-          "clicks": 0,
-          "position": 78.7
+          "position": 53
         },
         {
           "query": "equine purchase",
-          "impressions": 3,
-          "clicks": 0,
-          "position": 84.7
-        },
-        {
-          "query": "horse sales agreement",
           "impressions": 2,
           "clicks": 0,
-          "position": 49.5
-        },
-        {
-          "query": "equine sale agreements",
-          "impressions": 2,
-          "clicks": 0,
-          "position": 63
+          "position": 91
         },
         {
           "query": "horse",
@@ -225,16 +207,16 @@
           "position": 2
         },
         {
-          "query": "equine bill of sale",
+          "query": "how do i create a legal contract for horse sale or purchase",
           "impressions": 1,
           "clicks": 0,
           "position": 47
         },
         {
-          "query": "how do i create a legal contract for horse sale or purchase",
+          "query": "horse sales agreement",
           "impressions": 1,
           "clicks": 0,
-          "position": 47
+          "position": 48
         },
         {
           "query": "horse sale agreement contract",
@@ -249,10 +231,10 @@
           "position": 54
         },
         {
-          "query": "horse equine bill of sale",
+          "query": "equine sale agreements",
           "impressions": 1,
           "clicks": 0,
-          "position": 56
+          "position": 59
         }
       ],
       "rank": 2,
@@ -263,239 +245,6 @@
       "status": "strengthened",
       "reason": "data/search_intelligence/strengthening.json entry for /hubs/horse-sale-and-purchase/, applied at build",
       "strengthened_on": "2026-10-11"
-    },
-    {
-      "family": "equine liability @ /hubs/liability-waivers-insurance/",
-      "intent": "liability",
-      "head_term": "equine liability",
-      "page": "/hubs/liability-waivers-insurance/",
-      "page_kind": "hub",
-      "page_intent": "liability",
-      "impressions": 60,
-      "clicks": 0,
-      "weighted_position": 56.5,
-      "best_position": 48,
-      "page_impressions": 115,
-      "page_position": 41.9,
-      "top_query": "equine liability waiver qld",
-      "query_count": 6,
-      "queries": [
-        {
-          "query": "equine liability waiver qld",
-          "impressions": 46,
-          "clicks": 0,
-          "position": 55.3
-        },
-        {
-          "query": "equine liability waiver",
-          "impressions": 6,
-          "clicks": 0,
-          "position": 53.3
-        },
-        {
-          "query": "horse liability waiver",
-          "impressions": 3,
-          "clicks": 0,
-          "position": 52
-        },
-        {
-          "query": "equine liability releases law firm wellington",
-          "impressions": 2,
-          "clicks": 0,
-          "position": 80
-        },
-        {
-          "query": "equine liability releases lawyer wellington",
-          "impressions": 2,
-          "clicks": 0,
-          "position": 81
-        },
-        {
-          "query": "usef liability insurance",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 48
-        }
-      ],
-      "rank": 3,
-      "basis": [
-        "top_demand"
-      ],
-      "qualifies": true,
-      "status": "strengthened",
-      "reason": "data/search_intelligence/strengthening.json entry for /hubs/liability-waivers-insurance/, applied at build",
-      "strengthened_on": "2026-10-31"
-    },
-    {
-      "family": "horse sale contract @ /questions/horse-bill-of-sale-template/",
-      "intent": "sale_contract",
-      "head_term": "horse sale contract",
-      "page": "/questions/horse-bill-of-sale-template/",
-      "page_kind": "page",
-      "page_intent": "sale_contract",
-      "impressions": 54,
-      "clicks": 0,
-      "weighted_position": 29.6,
-      "best_position": 16.3,
-      "page_impressions": 59,
-      "page_position": 28.4,
-      "top_query": "horse bill of sale",
-      "query_count": 12,
-      "queries": [
-        {
-          "query": "horse bill of sale",
-          "impressions": 20,
-          "clicks": 0,
-          "position": 33
-        },
-        {
-          "query": "equine bill of sale",
-          "impressions": 11,
-          "clicks": 0,
-          "position": 23.1
-        },
-        {
-          "query": "bill of sale for horse",
-          "impressions": 10,
-          "clicks": 0,
-          "position": 20
-        },
-        {
-          "query": "horse bill of sale template",
-          "impressions": 3,
-          "clicks": 0,
-          "position": 16.3
-        },
-        {
-          "query": "horse equine bill of sale",
-          "impressions": 2,
-          "clicks": 0,
-          "position": 32
-        },
-        {
-          "query": "bill of sale for a horse",
-          "impressions": 2,
-          "clicks": 0,
-          "position": 51.5
-        },
-        {
-          "query": "simple horse bill of sale",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 34
-        },
-        {
-          "query": "horse bill of sale form",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 35
-        },
-        {
-          "query": "horse bill of sale example",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 42
-        },
-        {
-          "query": "bill of sale for horses",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 48
-        },
-        {
-          "query": "horse sale contract",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 51
-        },
-        {
-          "query": "bill of sale horses",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 58
-        }
-      ],
-      "rank": 4,
-      "basis": [
-        "top_demand"
-      ],
-      "qualifies": true,
-      "status": "pending_strengthening",
-      "qualified_on": "2026-12-02",
-      "reason": "qualified on 2026-12-02 (20 day(s) ago); no data/search_intelligence/strengthening.json entry yet. Allowed for 7 days, then the validator fails."
-    },
-    {
-      "family": "start an equestrian business @ /business/how-to-start-an-equine-apparel-business/",
-      "intent": "business_formation",
-      "head_term": "start an equestrian business",
-      "page": "/business/how-to-start-an-equine-apparel-business/",
-      "page_kind": "page",
-      "page_intent": "business_formation",
-      "impressions": 51,
-      "clicks": 0,
-      "weighted_position": 84.1,
-      "best_position": 80.7,
-      "page_impressions": 59,
-      "page_position": 77.9,
-      "top_query": "how to start an equestrian business",
-      "query_count": 2,
-      "queries": [
-        {
-          "query": "how to start an equestrian business",
-          "impressions": 29,
-          "clicks": 0,
-          "position": 86.7
-        },
-        {
-          "query": "start an equestrian business",
-          "impressions": 22,
-          "clicks": 0,
-          "position": 80.7
-        }
-      ],
-      "rank": 5,
-      "basis": [
-        "top_demand"
-      ],
-      "qualifies": true,
-      "status": "pending_strengthening",
-      "qualified_on": "2026-12-16",
-      "reason": "qualified on 2026-12-16 (6 day(s) ago); no data/search_intelligence/strengthening.json entry yet. Allowed for 7 days, then the validator fails."
-    },
-    {
-      "family": "start an equestrian business @ /business/how-to-start-a-horse-retail-business/",
-      "intent": "business_formation",
-      "head_term": "start an equestrian business",
-      "page": "/business/how-to-start-a-horse-retail-business/",
-      "page_kind": "page",
-      "page_intent": "business_formation",
-      "impressions": 50,
-      "clicks": 0,
-      "weighted_position": 54.2,
-      "best_position": 47.9,
-      "page_impressions": 273,
-      "page_position": 33,
-      "top_query": "how to start an equestrian business",
-      "query_count": 2,
-      "queries": [
-        {
-          "query": "how to start an equestrian business",
-          "impressions": 30,
-          "clicks": 0,
-          "position": 58.4
-        },
-        {
-          "query": "start an equestrian business",
-          "impressions": 20,
-          "clicks": 0,
-          "position": 47.9
-        }
-      ],
-      "rank": 6,
-      "basis": [],
-      "qualifies": false,
-      "status": "not_qualified",
-      "reason": "rank 6 of 93 by impressions; landing page at 33 position with 273 page impressions (needs <= 15 with >= 2)"
     },
     {
       "family": "equine liability @ /liability/do-i-need-insurance-for-my-horse-business/",
@@ -556,46 +305,214 @@
           "position": 11
         }
       ],
-      "rank": 7,
-      "basis": [],
-      "qualifies": false,
-      "status": "not_qualified",
-      "reason": "rank 7 of 93 by impressions; landing page at 18.8 position with 49 page impressions (needs <= 15 with >= 2)"
+      "rank": 3,
+      "basis": [
+        "top_demand"
+      ],
+      "qualifies": true,
+      "status": "pending_strengthening",
+      "qualified_on": "2026-12-29",
+      "reason": "qualified on 2026-12-29 (0 day(s) ago); no data/search_intelligence/strengthening.json entry yet. Allowed for 7 days, then the validator fails."
     },
     {
-      "family": "start an equestrian business @ /hubs/equine-business-formation/",
+      "family": "equine liability @ /hubs/liability-waivers-insurance/",
+      "intent": "liability",
+      "head_term": "equine liability",
+      "page": "/hubs/liability-waivers-insurance/",
+      "page_kind": "hub",
+      "page_intent": "liability",
+      "impressions": 41,
+      "clicks": 0,
+      "weighted_position": 57.3,
+      "best_position": 48,
+      "page_impressions": 78,
+      "page_position": 41.8,
+      "top_query": "equine liability waiver qld",
+      "query_count": 6,
+      "queries": [
+        {
+          "query": "equine liability waiver qld",
+          "impressions": 32,
+          "clicks": 0,
+          "position": 56.8
+        },
+        {
+          "query": "horse liability waiver",
+          "impressions": 3,
+          "clicks": 0,
+          "position": 52
+        },
+        {
+          "query": "equine liability waiver",
+          "impressions": 3,
+          "clicks": 0,
+          "position": 55
+        },
+        {
+          "query": "usef liability insurance",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 48
+        },
+        {
+          "query": "equine liability releases lawyer wellington",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 81
+        },
+        {
+          "query": "equine liability releases law firm wellington",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 83
+        }
+      ],
+      "rank": 4,
+      "basis": [
+        "top_demand"
+      ],
+      "qualifies": true,
+      "status": "strengthened",
+      "reason": "data/search_intelligence/strengthening.json entry for /hubs/liability-waivers-insurance/, applied at build",
+      "strengthened_on": "2026-10-31"
+    },
+    {
+      "family": "start an equestrian business @ /business/how-to-start-an-equine-apparel-business/",
       "intent": "business_formation",
       "head_term": "start an equestrian business",
-      "page": "/hubs/equine-business-formation/",
-      "page_kind": "hub",
-      "page_intent": "topic:hubs",
-      "impressions": 39,
+      "page": "/business/how-to-start-an-equine-apparel-business/",
+      "page_kind": "page",
+      "page_intent": "business_formation",
+      "impressions": 37,
       "clicks": 0,
-      "weighted_position": 30.1,
-      "best_position": 29.8,
-      "page_impressions": 66,
-      "page_position": 37.2,
+      "weighted_position": 83.7,
+      "best_position": 80.5,
+      "page_impressions": 43,
+      "page_position": 79,
+      "top_query": "start an equestrian business",
+      "query_count": 2,
+      "queries": [
+        {
+          "query": "start an equestrian business",
+          "impressions": 19,
+          "clicks": 0,
+          "position": 80.5
+        },
+        {
+          "query": "how to start an equestrian business",
+          "impressions": 18,
+          "clicks": 0,
+          "position": 87.1
+        }
+      ],
+      "rank": 5,
+      "basis": [
+        "top_demand"
+      ],
+      "qualifies": true,
+      "status": "pending_strengthening",
+      "qualified_on": "2026-12-16",
+      "reason": "qualified on 2026-12-16 (13 day(s) ago); no data/search_intelligence/strengthening.json entry yet. Allowed for 7 days, then the validator fails."
+    },
+    {
+      "family": "start an equestrian business @ /business/how-to-start-a-horse-retail-business/",
+      "intent": "business_formation",
+      "head_term": "start an equestrian business",
+      "page": "/business/how-to-start-a-horse-retail-business/",
+      "page_kind": "page",
+      "page_intent": "business_formation",
+      "impressions": 36,
+      "clicks": 0,
+      "weighted_position": 54,
+      "best_position": 49.9,
+      "page_impressions": 223,
+      "page_position": 32.3,
       "top_query": "how to start an equestrian business",
       "query_count": 2,
       "queries": [
         {
           "query": "how to start an equestrian business",
-          "impressions": 33,
+          "impressions": 19,
           "clicks": 0,
-          "position": 29.8
+          "position": 57.6
         },
         {
           "query": "start an equestrian business",
-          "impressions": 6,
+          "impressions": 17,
           "clicks": 0,
-          "position": 31.5
+          "position": 49.9
         }
       ],
-      "rank": 8,
+      "rank": 6,
       "basis": [],
       "qualifies": false,
       "status": "not_qualified",
-      "reason": "rank 8 of 93 by impressions; landing page at 37.2 position with 66 page impressions (needs <= 15 with >= 2)"
+      "reason": "rank 6 of 76 by impressions; landing page at 32.3 position with 223 page impressions (needs <= 15 with >= 2)"
+    },
+    {
+      "family": "horse sale contract @ /questions/horse-bill-of-sale-template/",
+      "intent": "sale_contract",
+      "head_term": "horse sale contract",
+      "page": "/questions/horse-bill-of-sale-template/",
+      "page_kind": "page",
+      "page_intent": "sale_contract",
+      "impressions": 33,
+      "clicks": 0,
+      "weighted_position": 28.1,
+      "best_position": 16,
+      "page_impressions": 33,
+      "page_position": 28.1,
+      "top_query": "equine bill of sale",
+      "query_count": 7,
+      "queries": [
+        {
+          "query": "equine bill of sale",
+          "impressions": 10,
+          "clicks": 0,
+          "position": 22.5
+        },
+        {
+          "query": "horse bill of sale",
+          "impressions": 10,
+          "clicks": 0,
+          "position": 32.9
+        },
+        {
+          "query": "bill of sale for horse",
+          "impressions": 7,
+          "clicks": 0,
+          "position": 19
+        },
+        {
+          "query": "horse bill of sale template",
+          "impressions": 2,
+          "clicks": 0,
+          "position": 16
+        },
+        {
+          "query": "bill of sale for a horse",
+          "impressions": 2,
+          "clicks": 0,
+          "position": 51.5
+        },
+        {
+          "query": "bill of sale for horses",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 48
+        },
+        {
+          "query": "bill of sale horses",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 58
+        }
+      ],
+      "rank": 7,
+      "basis": [],
+      "qualifies": false,
+      "status": "not_qualified",
+      "reason": "rank 7 of 76 by impressions; landing page at 28.1 position with 33 page impressions (needs <= 15 with >= 2)"
     },
     {
       "family": "horse sale contract @ /questions/horse-bill-of-sale-printable/",
@@ -662,11 +579,40 @@
           "position": 62
         }
       ],
+      "rank": 8,
+      "basis": [],
+      "qualifies": false,
+      "status": "not_qualified",
+      "reason": "rank 8 of 76 by impressions; landing page at 33.3 position with 35 page impressions (needs <= 15 with >= 2)"
+    },
+    {
+      "family": "horse sale contract @ /insights/2026-05-10/how-to-think-about-horse-sale-contract-vs-bill-of-sale-before-you-act/",
+      "intent": "sale_contract",
+      "head_term": "horse sale contract",
+      "page": "/insights/2026-05-10/how-to-think-about-horse-sale-contract-vs-bill-of-sale-before-you-act/",
+      "page_kind": "page",
+      "page_intent": "sale_contract",
+      "impressions": 30,
+      "clicks": 0,
+      "weighted_position": 89.1,
+      "best_position": 89.1,
+      "page_impressions": 30,
+      "page_position": 89.1,
+      "top_query": "horse sale contract lawyer",
+      "query_count": 1,
+      "queries": [
+        {
+          "query": "horse sale contract lawyer",
+          "impressions": 30,
+          "clicks": 0,
+          "position": 89.1
+        }
+      ],
       "rank": 9,
       "basis": [],
       "qualifies": false,
       "status": "not_qualified",
-      "reason": "rank 9 of 93 by impressions; landing page at 33.3 position with 35 page impressions (needs <= 15 with >= 2)"
+      "reason": "rank 9 of 76 by impressions; landing page at 89.1 position with 30 page impressions (needs <= 15 with >= 2)"
     },
     {
       "family": "equine liability @ /compare/llc-vs-insurance-for-horse-business-liability/",
@@ -675,12 +621,12 @@
       "page": "/compare/llc-vs-insurance-for-horse-business-liability/",
       "page_kind": "page",
       "page_intent": "business_formation",
-      "impressions": 28,
+      "impressions": 27,
       "clicks": 0,
-      "weighted_position": 19.3,
+      "weighted_position": 19.9,
       "best_position": 4,
-      "page_impressions": 49,
-      "page_position": 18,
+      "page_impressions": 48,
+      "page_position": 18.3,
       "top_query": "horse business liability insurance",
       "query_count": 4,
       "queries": [
@@ -692,9 +638,9 @@
         },
         {
           "query": "equine professional liability",
-          "impressions": 9,
+          "impressions": 8,
           "clicks": 0,
-          "position": 33
+          "position": 36.6
         },
         {
           "query": "commercial equine liability insurance",
@@ -713,124 +659,42 @@
       "basis": [],
       "qualifies": false,
       "status": "not_qualified",
-      "reason": "rank 10 of 93 by impressions; landing page at 18 position with 49 page impressions (needs <= 15 with >= 2)"
+      "reason": "rank 10 of 76 by impressions; landing page at 18.3 position with 48 page impressions (needs <= 15 with >= 2)"
     },
     {
-      "family": "horse sale contract @ /questions/horse-bill-of-sale-word-document/",
-      "intent": "sale_contract",
-      "head_term": "horse sale contract",
-      "page": "/questions/horse-bill-of-sale-word-document/",
-      "page_kind": "page",
-      "page_intent": "sale_contract",
+      "family": "start an equestrian business @ /hubs/equine-business-formation/",
+      "intent": "business_formation",
+      "head_term": "start an equestrian business",
+      "page": "/hubs/equine-business-formation/",
+      "page_kind": "hub",
+      "page_intent": "topic:hubs",
       "impressions": 27,
       "clicks": 0,
-      "weighted_position": 25.1,
-      "best_position": 20.2,
-      "page_impressions": 27,
-      "page_position": 25.1,
-      "top_query": "horse bill of sale",
+      "weighted_position": 29.9,
+      "best_position": 29.5,
+      "page_impressions": 50,
+      "page_position": 36.9,
+      "top_query": "how to start an equestrian business",
       "query_count": 2,
       "queries": [
         {
-          "query": "horse bill of sale",
-          "impressions": 18,
+          "query": "how to start an equestrian business",
+          "impressions": 21,
           "clicks": 0,
-          "position": 27.5
+          "position": 29.5
         },
         {
-          "query": "equine bill of sale",
-          "impressions": 9,
+          "query": "start an equestrian business",
+          "impressions": 6,
           "clicks": 0,
-          "position": 20.2
+          "position": 31.5
         }
       ],
       "rank": 11,
       "basis": [],
       "qualifies": false,
       "status": "not_qualified",
-      "reason": "rank 11 of 93 by impressions; landing page at 25.1 position with 27 page impressions (needs <= 15 with >= 2)"
-    },
-    {
-      "family": "horse sale contract @ /insights/2026-05-10/how-to-think-about-horse-sale-contract-vs-bill-of-sale-before-you-act/",
-      "intent": "sale_contract",
-      "head_term": "horse sale contract",
-      "page": "/insights/2026-05-10/how-to-think-about-horse-sale-contract-vs-bill-of-sale-before-you-act/",
-      "page_kind": "page",
-      "page_intent": "sale_contract",
-      "impressions": 27,
-      "clicks": 0,
-      "weighted_position": 88.1,
-      "best_position": 88.1,
-      "page_impressions": 27,
-      "page_position": 88.1,
-      "top_query": "horse sale contract lawyer",
-      "query_count": 1,
-      "queries": [
-        {
-          "query": "horse sale contract lawyer",
-          "impressions": 27,
-          "clicks": 0,
-          "position": 88.1
-        }
-      ],
-      "rank": 12,
-      "basis": [],
-      "qualifies": false,
-      "status": "not_qualified",
-      "reason": "rank 12 of 93 by impressions; landing page at 88.1 position with 27 page impressions (needs <= 15 with >= 2)"
-    },
-    {
-      "family": "equine law @ /questions/what-is-horse-law/",
-      "intent": "equine_law_general",
-      "head_term": "equine law",
-      "page": "/questions/what-is-horse-law/",
-      "page_kind": "page",
-      "page_intent": "equine_law_general",
-      "impressions": 26,
-      "clicks": 0,
-      "weighted_position": 54.2,
-      "best_position": 28.2,
-      "page_impressions": 29,
-      "page_position": 52.5,
-      "top_query": "equine law",
-      "query_count": 5,
-      "queries": [
-        {
-          "query": "equine law",
-          "impressions": 10,
-          "clicks": 0,
-          "position": 28.2
-        },
-        {
-          "query": "horse law",
-          "impressions": 10,
-          "clicks": 0,
-          "position": 62
-        },
-        {
-          "query": "equestrian law",
-          "impressions": 4,
-          "clicks": 0,
-          "position": 97
-        },
-        {
-          "query": "horse laws",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 50
-        },
-        {
-          "query": "horse ownership laws",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 68
-        }
-      ],
-      "rank": 13,
-      "basis": [],
-      "qualifies": false,
-      "status": "not_qualified",
-      "reason": "rank 13 of 93 by impressions; landing page at 52.5 position with 29 page impressions (needs <= 15 with >= 2)"
+      "reason": "rank 11 of 76 by impressions; landing page at 36.9 position with 50 page impressions (needs <= 15 with >= 2)"
     },
     {
       "family": "horse sale contract @ /questions/what-does-a-horse-bill-of-sale-look-like/",
@@ -867,76 +731,11 @@
           "position": 40.4
         }
       ],
-      "rank": 14,
+      "rank": 12,
       "basis": [],
       "qualifies": false,
       "status": "not_qualified",
-      "reason": "rank 14 of 93 by impressions; landing page at 28.4 position with 29 page impressions (needs <= 15 with >= 2)"
-    },
-    {
-      "family": "horse sale contract @ /questions/horse-bill-of-sale-free-printable/",
-      "intent": "sale_contract",
-      "head_term": "horse sale contract",
-      "page": "/questions/horse-bill-of-sale-free-printable/",
-      "page_kind": "page",
-      "page_intent": "sale_contract",
-      "impressions": 24,
-      "clicks": 0,
-      "weighted_position": 43.5,
-      "best_position": 28,
-      "page_impressions": 26,
-      "page_position": 44.2,
-      "top_query": "horse bill of sale",
-      "query_count": 7,
-      "queries": [
-        {
-          "query": "horse bill of sale",
-          "impressions": 9,
-          "clicks": 0,
-          "position": 52.1
-        },
-        {
-          "query": "bill of sale for horse",
-          "impressions": 6,
-          "clicks": 0,
-          "position": 39
-        },
-        {
-          "query": "equine bill of sale",
-          "impressions": 5,
-          "clicks": 0,
-          "position": 28
-        },
-        {
-          "query": "horse equine bill of sale",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 30
-        },
-        {
-          "query": "simple horse bill of sale",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 40
-        },
-        {
-          "query": "bill of sale for a horse",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 65
-        },
-        {
-          "query": "bill of sale horses",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 66
-        }
-      ],
-      "rank": 15,
-      "basis": [],
-      "qualifies": false,
-      "status": "not_qualified",
-      "reason": "rank 15 of 93 by impressions; landing page at 44.2 position with 26 page impressions (needs <= 15 with >= 2)"
+      "reason": "rank 12 of 76 by impressions; landing page at 28.4 position with 29 page impressions (needs <= 15 with >= 2)"
     },
     {
       "family": "equestrian franchise @ /business/how-to-start-a-boarding-barn-legally/",
@@ -949,8 +748,8 @@
       "clicks": 0,
       "weighted_position": 61.3,
       "best_position": 55.4,
-      "page_impressions": 30,
-      "page_position": 51.5,
+      "page_impressions": 29,
+      "page_position": 52.9,
       "top_query": "equestrian franchise for barn owners",
       "query_count": 2,
       "queries": [
@@ -967,324 +766,46 @@
           "position": 55.4
         }
       ],
-      "rank": 16,
+      "rank": 13,
       "basis": [],
       "qualifies": false,
       "status": "not_qualified",
-      "reason": "rank 16 of 93 by impressions; landing page at 51.5 position with 30 page impressions (needs <= 15 with >= 2)"
+      "reason": "rank 13 of 76 by impressions; landing page at 52.9 position with 29 page impressions (needs <= 15 with >= 2)"
     },
     {
-      "family": "equestrian brand protection @ /compare/use-of-image-rights-vs-copyright-ownership/",
-      "intent": "intellectual_property",
-      "head_term": "equestrian brand protection",
-      "page": "/compare/use-of-image-rights-vs-copyright-ownership/",
-      "page_kind": "page",
-      "page_intent": "intellectual_property",
-      "impressions": 20,
-      "clicks": 0,
-      "weighted_position": 34.3,
-      "best_position": 14.5,
-      "page_impressions": 33,
-      "page_position": 23.9,
-      "top_query": "image copyright ownership",
-      "query_count": 5,
-      "queries": [
-        {
-          "query": "image copyright ownership",
-          "impressions": 13,
-          "clicks": 0,
-          "position": 27.9
-        },
-        {
-          "query": "image rights management",
-          "impressions": 2,
-          "clicks": 0,
-          "position": 14.5
-        },
-        {
-          "query": "assignment of image rights",
-          "impressions": 2,
-          "clicks": 0,
-          "position": 40
-        },
-        {
-          "query": "image right solicitors",
-          "impressions": 2,
-          "clicks": 0,
-          "position": 75
-        },
-        {
-          "query": "image rights",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 65
-        }
-      ],
-      "rank": 17,
-      "basis": [],
-      "qualifies": false,
-      "status": "not_qualified",
-      "reason": "rank 17 of 93 by impressions; landing page at 23.9 position with 33 page impressions (needs <= 15 with >= 2)"
-    },
-    {
-      "family": "horse sale contract @ /questions/how-to-write-a-horse-bill-of-sale/",
+      "family": "horse sale contract @ /questions/horse-bill-of-sale-word-document/",
       "intent": "sale_contract",
       "head_term": "horse sale contract",
-      "page": "/questions/how-to-write-a-horse-bill-of-sale/",
+      "page": "/questions/horse-bill-of-sale-word-document/",
       "page_kind": "page",
       "page_intent": "sale_contract",
-      "impressions": 20,
+      "impressions": 19,
       "clicks": 0,
-      "weighted_position": 42.7,
-      "best_position": 14,
-      "page_impressions": 32,
-      "page_position": 30.5,
+      "weighted_position": 24,
+      "best_position": 20.2,
+      "page_impressions": 19,
+      "page_position": 24,
       "top_query": "horse bill of sale",
-      "query_count": 7,
+      "query_count": 2,
       "queries": [
         {
           "query": "horse bill of sale",
-          "impressions": 13,
+          "impressions": 10,
           "clicks": 0,
-          "position": 40.1
-        },
-        {
-          "query": "bill of sale for a horse",
-          "impressions": 2,
-          "clicks": 0,
-          "position": 70.5
-        },
-        {
-          "query": "how to write a receipt for a horse",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 14
-        },
-        {
-          "query": "bill of sale for horse",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 30
+          "position": 27.4
         },
         {
           "query": "equine bill of sale",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 34
-        },
-        {
-          "query": "simple horse bill of sale",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 41
-        },
-        {
-          "query": "bill of sale horses",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 73
-        }
-      ],
-      "rank": 18,
-      "basis": [],
-      "qualifies": false,
-      "status": "not_qualified",
-      "reason": "rank 18 of 93 by impressions; landing page at 30.5 position with 32 page impressions (needs <= 15 with >= 2)"
-    },
-    {
-      "family": "horse sale contract @ /questions/contract-for-buying-a-horse-form/",
-      "intent": "sale_contract",
-      "head_term": "horse sale contract",
-      "page": "/questions/contract-for-buying-a-horse-form/",
-      "page_kind": "page",
-      "page_intent": "topic:questions",
-      "impressions": 20,
-      "clicks": 0,
-      "weighted_position": 75.9,
-      "best_position": 48,
-      "page_impressions": 25,
-      "page_position": 70.3,
-      "top_query": "black horse contract purchase",
-      "query_count": 5,
-      "queries": [
-        {
-          "query": "black horse contract purchase",
           "impressions": 9,
           "clicks": 0,
-          "position": 84.9
-        },
-        {
-          "query": "horse purchase agreement",
-          "impressions": 8,
-          "clicks": 0,
-          "position": 72.5
-        },
-        {
-          "query": "horse sale contract with first right of refusal",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 48
-        },
-        {
-          "query": "horse sale contract",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 53
-        },
-        {
-          "query": "how do i create a legal contract for horse sale or purchase",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 73
+          "position": 20.2
         }
       ],
-      "rank": 19,
+      "rank": 14,
       "basis": [],
       "qualifies": false,
       "status": "not_qualified",
-      "reason": "rank 19 of 93 by impressions; landing page at 70.3 position with 25 page impressions (needs <= 15 with >= 2)"
-    },
-    {
-      "family": "horse sale contract @ /questions/horse-purchase-contract/",
-      "intent": "sale_contract",
-      "head_term": "horse sale contract",
-      "page": "/questions/horse-purchase-contract/",
-      "page_kind": "page",
-      "page_intent": "sale_contract",
-      "impressions": 19,
-      "clicks": 0,
-      "weighted_position": 43.4,
-      "best_position": 32.5,
-      "page_impressions": 22,
-      "page_position": 41.9,
-      "top_query": "black horse contract purchase",
-      "query_count": 8,
-      "queries": [
-        {
-          "query": "black horse contract purchase",
-          "impressions": 5,
-          "clicks": 0,
-          "position": 46.8
-        },
-        {
-          "query": "horse purchase agreement",
-          "impressions": 4,
-          "clicks": 0,
-          "position": 42.5
-        },
-        {
-          "query": "horse sale contract",
-          "impressions": 2,
-          "clicks": 0,
-          "position": 32.5
-        },
-        {
-          "query": "equine purchase",
-          "impressions": 2,
-          "clicks": 0,
-          "position": 42.5
-        },
-        {
-          "query": "koopovereenkomst paard",
-          "impressions": 2,
-          "clicks": 0,
-          "position": 49
-        },
-        {
-          "query": "equine purchase process",
-          "impressions": 2,
-          "clicks": 0,
-          "position": 50
-        },
-        {
-          "query": "horse sale contract with first right of refusal",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 34
-        },
-        {
-          "query": "horse sale agreement contract",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 39
-        }
-      ],
-      "rank": 20,
-      "basis": [],
-      "qualifies": false,
-      "status": "not_qualified",
-      "reason": "rank 20 of 93 by impressions; landing page at 41.9 position with 22 page impressions (needs <= 15 with >= 2)"
-    },
-    {
-      "family": "horse sale contract @ /questions/horse-sales-agreement/",
-      "intent": "sale_contract",
-      "head_term": "horse sale contract",
-      "page": "/questions/horse-sales-agreement/",
-      "page_kind": "page",
-      "page_intent": "sale_contract",
-      "impressions": 19,
-      "clicks": 0,
-      "weighted_position": 70.6,
-      "best_position": 9.5,
-      "page_impressions": 24,
-      "page_position": 62.9,
-      "top_query": "horse sale contract lawyer",
-      "query_count": 8,
-      "queries": [
-        {
-          "query": "horse sale contract lawyer",
-          "impressions": 10,
-          "clicks": 0,
-          "position": 85.3
-        },
-        {
-          "query": "horse sale contracts lawyer wellington",
-          "impressions": 2,
-          "clicks": 0,
-          "position": 9.5
-        },
-        {
-          "query": "horse sales contract",
-          "impressions": 2,
-          "clicks": 0,
-          "position": 91
-        },
-        {
-          "query": "horse purchase agreement",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 10
-        },
-        {
-          "query": "horse sale contract with first right of refusal",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 47
-        },
-        {
-          "query": "horse sale contract",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 57
-        },
-        {
-          "query": "horse sales agreement",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 82
-        },
-        {
-          "query": "horse sale agreement contract",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 91
-        }
-      ],
-      "rank": 21,
-      "basis": [],
-      "qualifies": false,
-      "status": "not_qualified",
-      "reason": "rank 21 of 93 by impressions; landing page at 62.9 position with 24 page impressions (needs <= 15 with >= 2)"
+      "reason": "rank 14 of 76 by impressions; landing page at 24 position with 19 page impressions (needs <= 15 with >= 2)"
     },
     {
       "family": "horse sale contract @ /questions/equine-purchase-agreement-template/",
@@ -1339,40 +860,11 @@
           "position": 49
         }
       ],
-      "rank": 22,
+      "rank": 15,
       "basis": [],
       "qualifies": false,
       "status": "not_qualified",
-      "reason": "rank 22 of 93 by impressions; landing page at 38.6 position with 23 page impressions (needs <= 15 with >= 2)"
-    },
-    {
-      "family": "equestrian franchise @ /hubs/equine-business-formation/",
-      "intent": "franchise_purchase",
-      "head_term": "equestrian franchise",
-      "page": "/hubs/equine-business-formation/",
-      "page_kind": "hub",
-      "page_intent": "topic:hubs",
-      "impressions": 17,
-      "clicks": 0,
-      "weighted_position": 62.5,
-      "best_position": 62.5,
-      "page_impressions": 66,
-      "page_position": 37.2,
-      "top_query": "equestrian business franchise",
-      "query_count": 1,
-      "queries": [
-        {
-          "query": "equestrian business franchise",
-          "impressions": 17,
-          "clicks": 0,
-          "position": 62.5
-        }
-      ],
-      "rank": 23,
-      "basis": [],
-      "qualifies": false,
-      "status": "not_qualified",
-      "reason": "rank 23 of 93 by impressions; landing page at 37.2 position with 66 page impressions (needs <= 15 with >= 2)"
+      "reason": "rank 15 of 76 by impressions; landing page at 38.6 position with 23 page impressions (needs <= 15 with >= 2)"
     },
     {
       "family": "horse sale contract @ /questions/horse-bill-of-sale-free/",
@@ -1421,76 +913,187 @@
           "position": 38
         }
       ],
-      "rank": 24,
+      "rank": 16,
       "basis": [],
       "qualifies": false,
       "status": "not_qualified",
-      "reason": "rank 24 of 93 by impressions; landing page at 32.8 position with 16 page impressions (needs <= 15 with >= 2)"
+      "reason": "rank 16 of 76 by impressions; landing page at 32.8 position with 16 page impressions (needs <= 15 with >= 2)"
     },
     {
-      "family": "horse lease agreement @ /hubs/horse-lease-and-trial/",
-      "intent": "lease_agreement",
-      "head_term": "horse lease agreement",
-      "page": "/hubs/horse-lease-and-trial/",
+      "family": "equestrian franchise @ /hubs/equine-business-formation/",
+      "intent": "franchise_purchase",
+      "head_term": "equestrian franchise",
+      "page": "/hubs/equine-business-formation/",
       "page_kind": "hub",
-      "page_intent": "lease_agreement",
-      "impressions": 16,
+      "page_intent": "topic:hubs",
+      "impressions": 15,
       "clicks": 0,
-      "weighted_position": 68.4,
-      "best_position": 24.7,
-      "page_impressions": 55,
-      "page_position": 36.8,
-      "top_query": "horse lease agreement",
-      "query_count": 7,
+      "weighted_position": 62.3,
+      "best_position": 62.3,
+      "page_impressions": 50,
+      "page_position": 36.9,
+      "top_query": "equestrian business franchise",
+      "query_count": 1,
       "queries": [
         {
-          "query": "horse lease agreement",
-          "impressions": 6,
+          "query": "equestrian business franchise",
+          "impressions": 15,
           "clicks": 0,
-          "position": 85.3
-        },
-        {
-          "query": "horse trial contract",
-          "impressions": 3,
-          "clicks": 0,
-          "position": 24.7
-        },
-        {
-          "query": "horse trial agreement",
-          "impressions": 2,
-          "clicks": 0,
-          "position": 30
-        },
-        {
-          "query": "horse leasing agreement",
-          "impressions": 2,
-          "clicks": 0,
-          "position": 89
-        },
-        {
-          "query": "horse half lease agreement",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 79
-        },
-        {
-          "query": "equine lease agreement law firm wellington",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 95
-        },
-        {
-          "query": "leasing a horse contract",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 96
+          "position": 62.3
         }
       ],
-      "rank": 25,
+      "rank": 17,
       "basis": [],
       "qualifies": false,
       "status": "not_qualified",
-      "reason": "rank 25 of 93 by impressions; landing page at 36.8 position with 55 page impressions (needs <= 15 with >= 2)"
+      "reason": "rank 17 of 76 by impressions; landing page at 36.9 position with 50 page impressions (needs <= 15 with >= 2)"
+    },
+    {
+      "family": "horse sale contract @ /questions/contract-for-buying-a-horse-form/",
+      "intent": "sale_contract",
+      "head_term": "horse sale contract",
+      "page": "/questions/contract-for-buying-a-horse-form/",
+      "page_kind": "page",
+      "page_intent": "topic:questions",
+      "impressions": 15,
+      "clicks": 0,
+      "weighted_position": 75.1,
+      "best_position": 53,
+      "page_impressions": 18,
+      "page_position": 71.3,
+      "top_query": "black horse contract purchase",
+      "query_count": 4,
+      "queries": [
+        {
+          "query": "black horse contract purchase",
+          "impressions": 7,
+          "clicks": 0,
+          "position": 82.3
+        },
+        {
+          "query": "horse purchase agreement",
+          "impressions": 6,
+          "clicks": 0,
+          "position": 70.8
+        },
+        {
+          "query": "horse sale contract",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 53
+        },
+        {
+          "query": "how do i create a legal contract for horse sale or purchase",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 73
+        }
+      ],
+      "rank": 18,
+      "basis": [],
+      "qualifies": false,
+      "status": "not_qualified",
+      "reason": "rank 18 of 76 by impressions; landing page at 71.3 position with 18 page impressions (needs <= 15 with >= 2)"
+    },
+    {
+      "family": "equine law @ /questions/what-is-horse-law/",
+      "intent": "equine_law_general",
+      "head_term": "equine law",
+      "page": "/questions/what-is-horse-law/",
+      "page_kind": "page",
+      "page_intent": "equine_law_general",
+      "impressions": 14,
+      "clicks": 0,
+      "weighted_position": 43.2,
+      "best_position": 23.3,
+      "page_impressions": 14,
+      "page_position": 43.2,
+      "top_query": "equine law",
+      "query_count": 4,
+      "queries": [
+        {
+          "query": "equine law",
+          "impressions": 7,
+          "clicks": 0,
+          "position": 23.3
+        },
+        {
+          "query": "horse law",
+          "impressions": 5,
+          "clicks": 0,
+          "position": 55
+        },
+        {
+          "query": "horse ownership laws",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 68
+        },
+        {
+          "query": "equestrian law",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 99
+        }
+      ],
+      "rank": 19,
+      "basis": [],
+      "qualifies": false,
+      "status": "not_qualified",
+      "reason": "rank 19 of 76 by impressions; landing page at 43.2 position with 14 page impressions (needs <= 15 with >= 2)"
+    },
+    {
+      "family": "horse sale contract @ /questions/horse-bill-of-sale-free-printable/",
+      "intent": "sale_contract",
+      "head_term": "horse sale contract",
+      "page": "/questions/horse-bill-of-sale-free-printable/",
+      "page_kind": "page",
+      "page_intent": "sale_contract",
+      "impressions": 14,
+      "clicks": 0,
+      "weighted_position": 43.4,
+      "best_position": 28.5,
+      "page_impressions": 15,
+      "page_position": 44.2,
+      "top_query": "bill of sale for horse",
+      "query_count": 5,
+      "queries": [
+        {
+          "query": "bill of sale for horse",
+          "impressions": 5,
+          "clicks": 0,
+          "position": 40.8
+        },
+        {
+          "query": "equine bill of sale",
+          "impressions": 4,
+          "clicks": 0,
+          "position": 28.5
+        },
+        {
+          "query": "horse bill of sale",
+          "impressions": 3,
+          "clicks": 0,
+          "position": 52.7
+        },
+        {
+          "query": "bill of sale for a horse",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 65
+        },
+        {
+          "query": "bill of sale horses",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 66
+        }
+      ],
+      "rank": 20,
+      "basis": [],
+      "qualifies": false,
+      "status": "not_qualified",
+      "reason": "rank 20 of 76 by impressions; landing page at 44.2 position with 15 page impressions (needs <= 15 with >= 2)"
     },
     {
       "family": "equine law @ /",
@@ -1499,12 +1102,12 @@
       "page": "/",
       "page_kind": "home",
       "page_intent": "equine_law_general",
-      "impressions": 14,
+      "impressions": 13,
       "clicks": 0,
-      "weighted_position": 30.1,
-      "best_position": 20.5,
-      "page_impressions": 38,
-      "page_position": 19.2,
+      "weighted_position": 27.2,
+      "best_position": 18,
+      "page_impressions": 36,
+      "page_position": 14.8,
       "top_query": "equine inherent risk law",
       "query_count": 6,
       "queries": [
@@ -1528,9 +1131,9 @@
         },
         {
           "query": "equine laws",
-          "impressions": 2,
+          "impressions": 1,
           "clicks": 0,
-          "position": 42.5
+          "position": 18
         },
         {
           "query": "equine legal advice",
@@ -1545,76 +1148,14 @@
           "position": 79
         }
       ],
-      "rank": 26,
-      "basis": [],
-      "qualifies": false,
-      "status": "not_qualified",
-      "reason": "rank 26 of 93 by impressions; landing page at 19.2 position with 38 page impressions (needs <= 15 with >= 2)"
-    },
-    {
-      "family": "horse sale contract @ /questions/sales-contract-horse-agreement/",
-      "intent": "sale_contract",
-      "head_term": "horse sale contract",
-      "page": "/questions/sales-contract-horse-agreement/",
-      "page_kind": "page",
-      "page_intent": "sale_contract",
-      "impressions": 14,
-      "clicks": 0,
-      "weighted_position": 57.5,
-      "best_position": 3,
-      "page_impressions": 30,
-      "page_position": 44.4,
-      "top_query": "horse sales contract",
-      "query_count": 7,
-      "queries": [
-        {
-          "query": "horse sales contract",
-          "impressions": 5,
-          "clicks": 0,
-          "position": 54.8
-        },
-        {
-          "query": "horse sale contract lawyer",
-          "impressions": 3,
-          "clicks": 0,
-          "position": 66.7
-        },
-        {
-          "query": "horse sale agreement contract",
-          "impressions": 2,
-          "clicks": 0,
-          "position": 60
-        },
-        {
-          "query": "horse purchase agreement",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 3
-        },
-        {
-          "query": "horse sale contract with first right of refusal",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 44
-        },
-        {
-          "query": "horse sales agreement",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 65
-        },
-        {
-          "query": "what are the legal aspects of horse sale contracts",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 99
-        }
+      "rank": 21,
+      "basis": [
+        "ranking_page"
       ],
-      "rank": 27,
-      "basis": [],
-      "qualifies": false,
-      "status": "not_qualified",
-      "reason": "rank 27 of 93 by impressions; landing page at 44.4 position with 30 page impressions (needs <= 15 with >= 2)"
+      "qualifies": true,
+      "status": "strengthened",
+      "reason": "data/search_intelligence/strengthening.json entry for /, applied at build",
+      "strengthened_on": "2026-10-11"
     },
     {
       "family": "horse sale contract @ /questions/horse-purchase-agreement/",
@@ -1663,93 +1204,11 @@
           "position": 67
         }
       ],
-      "rank": 28,
+      "rank": 22,
       "basis": [],
       "qualifies": false,
       "status": "not_qualified",
-      "reason": "rank 28 of 93 by impressions; landing page at 42.6 position with 16 page impressions (needs <= 15 with >= 2)"
-    },
-    {
-      "family": "topic:ip @ /ip/how-do-i-get-a-sponsorship-for-horse-riding/",
-      "intent": "topic:ip",
-      "head_term": "topic:ip",
-      "page": "/ip/how-do-i-get-a-sponsorship-for-horse-riding/",
-      "page_kind": "page",
-      "page_intent": "topic:ip",
-      "impressions": 13,
-      "clicks": 0,
-      "weighted_position": 53.7,
-      "best_position": 42.6,
-      "page_impressions": 20,
-      "page_position": 44.6,
-      "top_query": "equine sponsorships",
-      "query_count": 2,
-      "queries": [
-        {
-          "query": "equine sponsorships",
-          "impressions": 8,
-          "clicks": 0,
-          "position": 42.6
-        },
-        {
-          "query": "equestrian sponsorships",
-          "impressions": 5,
-          "clicks": 0,
-          "position": 71.4
-        }
-      ],
-      "rank": 29,
-      "basis": [],
-      "qualifies": false,
-      "status": "not_qualified",
-      "reason": "rank 29 of 93 by impressions; landing page at 44.6 position with 20 page impressions (needs <= 15 with >= 2)"
-    },
-    {
-      "family": "horse sale contract @ /questions/buying-a-horse-contract-advice/",
-      "intent": "sale_contract",
-      "head_term": "horse sale contract",
-      "page": "/questions/buying-a-horse-contract-advice/",
-      "page_kind": "page",
-      "page_intent": "topic:questions",
-      "impressions": 13,
-      "clicks": 0,
-      "weighted_position": 70.4,
-      "best_position": 14,
-      "page_impressions": 15,
-      "page_position": 64.1,
-      "top_query": "horse purchase agreement",
-      "query_count": 4,
-      "queries": [
-        {
-          "query": "horse purchase agreement",
-          "impressions": 9,
-          "clicks": 0,
-          "position": 69.2
-        },
-        {
-          "query": "equine purchase process",
-          "impressions": 2,
-          "clicks": 0,
-          "position": 93.5
-        },
-        {
-          "query": "horse sale contract",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 14
-        },
-        {
-          "query": "equine purchase",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 92
-        }
-      ],
-      "rank": 30,
-      "basis": [],
-      "qualifies": false,
-      "status": "not_qualified",
-      "reason": "rank 30 of 93 by impressions; landing page at 64.1 position with 15 page impressions (needs <= 15 with >= 2)"
+      "reason": "rank 22 of 76 by impressions; landing page at 42.6 position with 16 page impressions (needs <= 15 with >= 2)"
     },
     {
       "family": "start an equestrian business @ /compare/llc-vs-insurance-for-horse-business-liability/",
@@ -1762,8 +1221,8 @@
       "clicks": 0,
       "weighted_position": 12.5,
       "best_position": 8.7,
-      "page_impressions": 49,
-      "page_position": 18,
+      "page_impressions": 48,
+      "page_position": 18.3,
       "top_query": "equine business insurance",
       "query_count": 5,
       "queries": [
@@ -1798,11 +1257,46 @@
           "position": 48
         }
       ],
-      "rank": 31,
+      "rank": 23,
       "basis": [],
       "qualifies": false,
       "status": "not_qualified",
-      "reason": "rank 31 of 93 by impressions; landing page at 18 position with 49 page impressions (needs <= 15 with >= 2)"
+      "reason": "rank 23 of 76 by impressions; landing page at 18.3 position with 48 page impressions (needs <= 15 with >= 2)"
+    },
+    {
+      "family": "topic:ip @ /ip/how-do-i-get-a-sponsorship-for-horse-riding/",
+      "intent": "topic:ip",
+      "head_term": "topic:ip",
+      "page": "/ip/how-do-i-get-a-sponsorship-for-horse-riding/",
+      "page_kind": "page",
+      "page_intent": "topic:ip",
+      "impressions": 12,
+      "clicks": 0,
+      "weighted_position": 57.1,
+      "best_position": 46.9,
+      "page_impressions": 16,
+      "page_position": 44.5,
+      "top_query": "equine sponsorships",
+      "query_count": 2,
+      "queries": [
+        {
+          "query": "equine sponsorships",
+          "impressions": 7,
+          "clicks": 0,
+          "position": 46.9
+        },
+        {
+          "query": "equestrian sponsorships",
+          "impressions": 5,
+          "clicks": 0,
+          "position": 71.4
+        }
+      ],
+      "rank": 24,
+      "basis": [],
+      "qualifies": false,
+      "status": "not_qualified",
+      "reason": "rank 24 of 76 by impressions; landing page at 44.5 position with 16 page impressions (needs <= 15 with >= 2)"
     },
     {
       "family": "horse sale contract @ /questions/horse-purchase-agreement-pdf/",
@@ -1839,193 +1333,288 @@
           "position": 50.7
         }
       ],
-      "rank": 32,
+      "rank": 25,
       "basis": [],
       "qualifies": false,
       "status": "not_qualified",
-      "reason": "rank 32 of 93 by impressions; landing page at 61.2 position with 12 page impressions (needs <= 15 with >= 2)"
+      "reason": "rank 25 of 76 by impressions; landing page at 61.2 position with 12 page impressions (needs <= 15 with >= 2)"
     },
     {
-      "family": "equine law @ /insights/",
-      "intent": "equine_law_general",
-      "head_term": "equine law",
-      "page": "/insights/",
-      "page_kind": "index",
-      "page_intent": "index",
-      "impressions": 11,
-      "clicks": 0,
-      "weighted_position": 87.6,
-      "best_position": 77,
-      "page_impressions": 36,
-      "page_position": 46.2,
-      "top_query": "equine law",
-      "query_count": 4,
-      "queries": [
-        {
-          "query": "equine law",
-          "impressions": 8,
-          "clicks": 0,
-          "position": 87.8
-        },
-        {
-          "query": "horse legal",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 77
-        },
-        {
-          "query": "equestrian law",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 87
-        },
-        {
-          "query": "equine law advice",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 97
-        }
-      ],
-      "rank": 33,
-      "basis": [],
-      "qualifies": false,
-      "status": "not_qualified",
-      "reason": "rank 33 of 93 by impressions; landing page at 46.2 position with 36 page impressions (needs <= 15 with >= 2)"
-    },
-    {
-      "family": "horse sale contract @ /faq/what-happens-if-a-horse-is-misrepresented-in-a-sale/",
+      "family": "horse sale contract @ /questions/horse-sales-agreement/",
       "intent": "sale_contract",
       "head_term": "horse sale contract",
-      "page": "/faq/what-happens-if-a-horse-is-misrepresented-in-a-sale/",
+      "page": "/questions/horse-sales-agreement/",
       "page_kind": "page",
       "page_intent": "sale_contract",
-      "impressions": 10,
+      "impressions": 12,
       "clicks": 0,
-      "weighted_position": 49.1,
-      "best_position": 16.3,
-      "page_impressions": 29,
-      "page_position": 28.7,
-      "top_query": "horse not as described",
-      "query_count": 2,
+      "weighted_position": 77.8,
+      "best_position": 10,
+      "page_impressions": 13,
+      "page_position": 75.8,
+      "top_query": "horse sale contract lawyer",
+      "query_count": 6,
       "queries": [
         {
-          "query": "horse not as described",
-          "impressions": 6,
-          "clicks": 0,
-          "position": 71
-        },
-        {
-          "query": "horse purchase dispute",
-          "impressions": 4,
-          "clicks": 0,
-          "position": 16.3
-        }
-      ],
-      "rank": 34,
-      "basis": [],
-      "qualifies": false,
-      "status": "not_qualified",
-      "reason": "rank 34 of 93 by impressions; landing page at 28.7 position with 29 page impressions (needs <= 15 with >= 2)"
-    },
-    {
-      "family": "horse sale contract @ /questions/basic-horse-sale-contract/",
-      "intent": "sale_contract",
-      "head_term": "horse sale contract",
-      "page": "/questions/basic-horse-sale-contract/",
-      "page_kind": "page",
-      "page_intent": "sale_contract",
-      "impressions": 10,
-      "clicks": 0,
-      "weighted_position": 52,
-      "best_position": 21,
-      "page_impressions": 15,
-      "page_position": 40.7,
-      "top_query": "horse sale contract",
-      "query_count": 7,
-      "queries": [
-        {
-          "query": "horse sale contract",
-          "impressions": 2,
-          "clicks": 0,
-          "position": 21
-        },
-        {
-          "query": "equine bill of sale",
-          "impressions": 2,
-          "clicks": 0,
-          "position": 26
-        },
-        {
-          "query": "horse sales contract",
-          "impressions": 2,
-          "clicks": 0,
-          "position": 61
-        },
-        {
-          "query": "horse sale contract with first right of refusal",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 39
-        },
-        {
-          "query": "equine sale agreements",
-          "impressions": 1,
+          "query": "horse sale contract lawyer",
+          "impressions": 7,
           "clicks": 0,
           "position": 86
         },
         {
-          "query": "horse sale agreement contract",
+          "query": "horse purchase agreement",
           "impressions": 1,
           "clicks": 0,
-          "position": 88
+          "position": 10
+        },
+        {
+          "query": "horse sale contract",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 57
         },
         {
           "query": "horse sales agreement",
           "impressions": 1,
           "clicks": 0,
+          "position": 82
+        },
+        {
+          "query": "horse sale agreement contract",
+          "impressions": 1,
+          "clicks": 0,
           "position": 91
+        },
+        {
+          "query": "horse sales contract",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 92
         }
       ],
-      "rank": 35,
+      "rank": 26,
       "basis": [],
       "qualifies": false,
       "status": "not_qualified",
-      "reason": "rank 35 of 93 by impressions; landing page at 40.7 position with 15 page impressions (needs <= 15 with >= 2)"
+      "reason": "rank 26 of 76 by impressions; landing page at 75.8 position with 13 page impressions (needs <= 15 with >= 2)"
     },
     {
-      "family": "horse sale contract @ /questions/horse-purchase-agreement-template/",
+      "family": "horse sale contract @ /questions/sales-contract-horse-agreement/",
       "intent": "sale_contract",
       "head_term": "horse sale contract",
-      "page": "/questions/horse-purchase-agreement-template/",
+      "page": "/questions/sales-contract-horse-agreement/",
+      "page_kind": "page",
+      "page_intent": "sale_contract",
+      "impressions": 11,
+      "clicks": 0,
+      "weighted_position": 63,
+      "best_position": 52.3,
+      "page_impressions": 23,
+      "page_position": 48,
+      "top_query": "horse sales contract",
+      "query_count": 5,
+      "queries": [
+        {
+          "query": "horse sales contract",
+          "impressions": 4,
+          "clicks": 0,
+          "position": 52.3
+        },
+        {
+          "query": "horse sale contract lawyer",
+          "impressions": 3,
+          "clicks": 0,
+          "position": 66.7
+        },
+        {
+          "query": "horse sale agreement contract",
+          "impressions": 2,
+          "clicks": 0,
+          "position": 60
+        },
+        {
+          "query": "horse sales agreement",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 65
+        },
+        {
+          "query": "what are the legal aspects of horse sale contracts",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 99
+        }
+      ],
+      "rank": 27,
+      "basis": [],
+      "qualifies": false,
+      "status": "not_qualified",
+      "reason": "rank 27 of 76 by impressions; landing page at 48 position with 23 page impressions (needs <= 15 with >= 2)"
+    },
+    {
+      "family": "equestrian brand protection @ /compare/use-of-image-rights-vs-copyright-ownership/",
+      "intent": "intellectual_property",
+      "head_term": "equestrian brand protection",
+      "page": "/compare/use-of-image-rights-vs-copyright-ownership/",
+      "page_kind": "page",
+      "page_intent": "intellectual_property",
+      "impressions": 10,
+      "clicks": 0,
+      "weighted_position": 39.8,
+      "best_position": 14.5,
+      "page_impressions": 16,
+      "page_position": 27.6,
+      "top_query": "image copyright ownership",
+      "query_count": 4,
+      "queries": [
+        {
+          "query": "image copyright ownership",
+          "impressions": 5,
+          "clicks": 0,
+          "position": 30.8
+        },
+        {
+          "query": "image rights management",
+          "impressions": 2,
+          "clicks": 0,
+          "position": 14.5
+        },
+        {
+          "query": "image right solicitors",
+          "impressions": 2,
+          "clicks": 0,
+          "position": 75
+        },
+        {
+          "query": "image rights",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 65
+        }
+      ],
+      "rank": 28,
+      "basis": [],
+      "qualifies": false,
+      "status": "not_qualified",
+      "reason": "rank 28 of 76 by impressions; landing page at 27.6 position with 16 page impressions (needs <= 15 with >= 2)"
+    },
+    {
+      "family": "horse sale contract @ /questions/how-to-write-a-horse-bill-of-sale/",
+      "intent": "sale_contract",
+      "head_term": "horse sale contract",
+      "page": "/questions/how-to-write-a-horse-bill-of-sale/",
       "page_kind": "page",
       "page_intent": "sale_contract",
       "impressions": 10,
       "clicks": 0,
-      "weighted_position": 81.6,
-      "best_position": 69.7,
-      "page_impressions": 15,
-      "page_position": 64.3,
-      "top_query": "horse purchase agreement",
-      "query_count": 2,
+      "weighted_position": 45.2,
+      "best_position": 14,
+      "page_impressions": 13,
+      "page_position": 36.5,
+      "top_query": "horse bill of sale",
+      "query_count": 5,
       "queries": [
         {
-          "query": "horse purchase agreement",
-          "impressions": 6,
+          "query": "horse bill of sale",
+          "impressions": 5,
           "clicks": 0,
-          "position": 69.7
+          "position": 38
         },
         {
-          "query": "black horse contract purchase",
-          "impressions": 4,
+          "query": "bill of sale for a horse",
+          "impressions": 2,
           "clicks": 0,
-          "position": 99.5
+          "position": 70.5
+        },
+        {
+          "query": "how to write a receipt for a horse",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 14
+        },
+        {
+          "query": "equine bill of sale",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 34
+        },
+        {
+          "query": "bill of sale horses",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 73
         }
       ],
-      "rank": 36,
+      "rank": 29,
       "basis": [],
       "qualifies": false,
       "status": "not_qualified",
-      "reason": "rank 36 of 93 by impressions; landing page at 64.3 position with 15 page impressions (needs <= 15 with >= 2)"
+      "reason": "rank 29 of 76 by impressions; landing page at 36.5 position with 13 page impressions (needs <= 15 with >= 2)"
+    },
+    {
+      "family": "horse lease agreement @ /hubs/horse-lease-and-trial/",
+      "intent": "lease_agreement",
+      "head_term": "horse lease agreement",
+      "page": "/hubs/horse-lease-and-trial/",
+      "page_kind": "hub",
+      "page_intent": "lease_agreement",
+      "impressions": 10,
+      "clicks": 0,
+      "weighted_position": 66.6,
+      "best_position": 14,
+      "page_impressions": 38,
+      "page_position": 38.2,
+      "top_query": "horse trial contract",
+      "query_count": 7,
+      "queries": [
+        {
+          "query": "horse trial contract",
+          "impressions": 2,
+          "clicks": 0,
+          "position": 18.5
+        },
+        {
+          "query": "horse lease agreement",
+          "impressions": 2,
+          "clicks": 0,
+          "position": 83.5
+        },
+        {
+          "query": "horse leasing agreement",
+          "impressions": 2,
+          "clicks": 0,
+          "position": 89
+        },
+        {
+          "query": "horse trial agreement",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 14
+        },
+        {
+          "query": "horse half lease agreement",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 79
+        },
+        {
+          "query": "equine lease agreement law firm wellington",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 95
+        },
+        {
+          "query": "leasing a horse contract",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 96
+        }
+      ],
+      "rank": 30,
+      "basis": [],
+      "qualifies": false,
+      "status": "not_qualified",
+      "reason": "rank 30 of 76 by impressions; landing page at 38.2 position with 38 page impressions (needs <= 15 with >= 2)"
     },
     {
       "family": "horse sale contract @ /questions/horse-sale-contract-free/",
@@ -2062,194 +1651,128 @@
           "position": 69
         }
       ],
-      "rank": 37,
+      "rank": 31,
       "basis": [],
       "qualifies": false,
       "status": "not_qualified",
-      "reason": "rank 37 of 93 by impressions; landing page at 33.3 position with 12 page impressions (needs <= 15 with >= 2)"
+      "reason": "rank 31 of 76 by impressions; landing page at 33.3 position with 12 page impressions (needs <= 15 with >= 2)"
     },
     {
-      "family": "horse sale contract @ /questions/horse-sale-contract-template/",
+      "family": "horse sale contract @ /questions/basic-horse-sale-contract/",
       "intent": "sale_contract",
       "head_term": "horse sale contract",
-      "page": "/questions/horse-sale-contract-template/",
+      "page": "/questions/basic-horse-sale-contract/",
       "page_kind": "page",
       "page_intent": "sale_contract",
       "impressions": 8,
       "clicks": 0,
-      "weighted_position": 65.1,
-      "best_position": 36,
-      "page_impressions": 15,
-      "page_position": 65.8,
+      "weighted_position": 49.4,
+      "best_position": 21,
+      "page_impressions": 10,
+      "page_position": 44.2,
       "top_query": "horse sale contract",
-      "query_count": 6,
+      "query_count": 5,
       "queries": [
         {
           "query": "horse sale contract",
           "impressions": 2,
           "clicks": 0,
-          "position": 40.5
+          "position": 21
+        },
+        {
+          "query": "equine bill of sale",
+          "impressions": 2,
+          "clicks": 0,
+          "position": 26
         },
         {
           "query": "horse sales contract",
           "impressions": 2,
           "clicks": 0,
-          "position": 86
-        },
-        {
-          "query": "horse sale contract template",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 36
-        },
-        {
-          "query": "horse sale contract with first right of refusal",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 46
+          "position": 61
         },
         {
           "query": "horse sale agreement contract",
           "impressions": 1,
           "clicks": 0,
-          "position": 93
+          "position": 88
         },
         {
           "query": "horse sales agreement",
           "impressions": 1,
           "clicks": 0,
-          "position": 93
+          "position": 91
         }
       ],
-      "rank": 38,
+      "rank": 32,
       "basis": [],
       "qualifies": false,
       "status": "not_qualified",
-      "reason": "rank 38 of 93 by impressions; landing page at 65.8 position with 15 page impressions (needs <= 15 with >= 2)"
+      "reason": "rank 32 of 76 by impressions; landing page at 44.2 position with 10 page impressions (needs <= 15 with >= 2)"
     },
     {
-      "family": "horse sale contract @ /questions/sample-horse-sale-contract/",
+      "family": "horse sale contract @ /questions/buying-a-horse-contract-advice/",
       "intent": "sale_contract",
       "head_term": "horse sale contract",
-      "page": "/questions/sample-horse-sale-contract/",
+      "page": "/questions/buying-a-horse-contract-advice/",
       "page_kind": "page",
-      "page_intent": "sale_contract",
-      "impressions": 8,
+      "page_intent": "topic:questions",
+      "impressions": 6,
       "clicks": 0,
-      "weighted_position": 73.3,
-      "best_position": 40,
-      "page_impressions": 14,
-      "page_position": 65.4,
-      "top_query": "horse sales contract",
-      "query_count": 7,
+      "weighted_position": 76.2,
+      "best_position": 76.2,
+      "page_impressions": 6,
+      "page_position": 76.2,
+      "top_query": "horse purchase agreement",
+      "query_count": 1,
       "queries": [
-        {
-          "query": "horse sales contract",
-          "impressions": 2,
-          "clicks": 0,
-          "position": 75
-        },
-        {
-          "query": "horse sale contract with first right of refusal",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 40
-        },
-        {
-          "query": "horse sale contract",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 58
-        },
-        {
-          "query": "horse sale agreement contract",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 77
-        },
-        {
-          "query": "equine sale agreements",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 82
-        },
-        {
-          "query": "horse sales agreement",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 87
-        },
-        {
-          "query": "what are the legal aspects of horse sale contracts",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 92
-        }
-      ],
-      "rank": 39,
-      "basis": [],
-      "qualifies": false,
-      "status": "not_qualified",
-      "reason": "rank 39 of 93 by impressions; landing page at 65.4 position with 14 page impressions (needs <= 15 with >= 2)"
-    },
-    {
-      "family": "horse sale contract @ /questions/horse-sale-agreement/",
-      "intent": "sale_contract",
-      "head_term": "horse sale contract",
-      "page": "/questions/horse-sale-agreement/",
-      "page_kind": "page",
-      "page_intent": "sale_contract",
-      "impressions": 7,
-      "clicks": 0,
-      "weighted_position": 64.3,
-      "best_position": 9,
-      "page_impressions": 15,
-      "page_position": 47.3,
-      "top_query": "horse sales contract",
-      "query_count": 6,
-      "queries": [
-        {
-          "query": "horse sales contract",
-          "impressions": 2,
-          "clicks": 0,
-          "position": 88.5
-        },
         {
           "query": "horse purchase agreement",
-          "impressions": 1,
+          "impressions": 6,
           "clicks": 0,
-          "position": 9
-        },
-        {
-          "query": "horse sale contract with first right of refusal",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 42
-        },
-        {
-          "query": "horse sale agreement contract",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 66
-        },
-        {
-          "query": "horse sales agreement",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 77
-        },
-        {
-          "query": "equine sale agreements",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 79
+          "position": 76.2
         }
       ],
-      "rank": 40,
+      "rank": 33,
       "basis": [],
       "qualifies": false,
       "status": "not_qualified",
-      "reason": "rank 40 of 93 by impressions; landing page at 47.3 position with 15 page impressions (needs <= 15 with >= 2)"
+      "reason": "rank 33 of 76 by impressions; landing page at 76.2 position with 6 page impressions (needs <= 15 with >= 2)"
+    },
+    {
+      "family": "horse sale contract @ /questions/horse-purchase-agreement-template/",
+      "intent": "sale_contract",
+      "head_term": "horse sale contract",
+      "page": "/questions/horse-purchase-agreement-template/",
+      "page_kind": "page",
+      "page_intent": "sale_contract",
+      "impressions": 6,
+      "clicks": 0,
+      "weighted_position": 79.4,
+      "best_position": 69.3,
+      "page_impressions": 8,
+      "page_position": 66.1,
+      "top_query": "horse purchase agreement",
+      "query_count": 2,
+      "queries": [
+        {
+          "query": "horse purchase agreement",
+          "impressions": 4,
+          "clicks": 0,
+          "position": 69.3
+        },
+        {
+          "query": "black horse contract purchase",
+          "impressions": 2,
+          "clicks": 0,
+          "position": 99.5
+        }
+      ],
+      "rank": 34,
+      "basis": [],
+      "qualifies": false,
+      "status": "not_qualified",
+      "reason": "rank 34 of 76 by impressions; landing page at 66.1 position with 8 page impressions (needs <= 15 with >= 2)"
     },
     {
       "family": "horse sale contract @ /faq/what-happens-if-a-horse-sale-goes-wrong/",
@@ -2274,11 +1797,58 @@
           "position": 32.6
         }
       ],
-      "rank": 41,
+      "rank": 35,
       "basis": [],
       "qualifies": false,
       "status": "not_qualified",
-      "reason": "rank 41 of 93 by impressions; landing page at 32.4 position with 9 page impressions (needs <= 15 with >= 2)"
+      "reason": "rank 35 of 76 by impressions; landing page at 32.4 position with 9 page impressions (needs <= 15 with >= 2)"
+    },
+    {
+      "family": "horse sale contract @ /questions/horse-sale-contract-template/",
+      "intent": "sale_contract",
+      "head_term": "horse sale contract",
+      "page": "/questions/horse-sale-contract-template/",
+      "page_kind": "page",
+      "page_intent": "sale_contract",
+      "impressions": 5,
+      "clicks": 0,
+      "weighted_position": 70.8,
+      "best_position": 40.5,
+      "page_impressions": 9,
+      "page_position": 76.6,
+      "top_query": "horse sale contract",
+      "query_count": 4,
+      "queries": [
+        {
+          "query": "horse sale contract",
+          "impressions": 2,
+          "clicks": 0,
+          "position": 40.5
+        },
+        {
+          "query": "horse sales contract",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 87
+        },
+        {
+          "query": "horse sale agreement contract",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 93
+        },
+        {
+          "query": "horse sales agreement",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 93
+        }
+      ],
+      "rank": 36,
+      "basis": [],
+      "qualifies": false,
+      "status": "not_qualified",
+      "reason": "rank 36 of 76 by impressions; landing page at 76.6 position with 9 page impressions (needs <= 15 with >= 2)"
     },
     {
       "family": "start an equestrian business @ /business/how-do-i-legally-start-a-horse-business/",
@@ -2321,153 +1891,105 @@
           "position": 83
         }
       ],
-      "rank": 42,
+      "rank": 37,
       "basis": [],
       "qualifies": false,
       "status": "not_qualified",
-      "reason": "rank 42 of 93 by impressions; landing page at 55.1 position with 7 page impressions (needs <= 15 with >= 2)"
+      "reason": "rank 37 of 76 by impressions; landing page at 55.1 position with 7 page impressions (needs <= 15 with >= 2)"
     },
     {
-      "family": "horse sale contract @ /insights/2026-05-02/why-what-happens-if-a-horse-is-misrepresented-in-a-sale-creates-confusion/",
+      "family": "horse sale contract @ /questions/sample-horse-sale-contract/",
       "intent": "sale_contract",
       "head_term": "horse sale contract",
-      "page": "/insights/2026-05-02/why-what-happens-if-a-horse-is-misrepresented-in-a-sale-creates-confusion/",
+      "page": "/questions/sample-horse-sale-contract/",
       "page_kind": "page",
       "page_intent": "sale_contract",
       "impressions": 5,
       "clicks": 0,
-      "weighted_position": 87.2,
-      "best_position": 87.2,
-      "page_impressions": 6,
-      "page_position": 73,
-      "top_query": "horse not as described",
-      "query_count": 1,
+      "weighted_position": 77.8,
+      "best_position": 58,
+      "page_impressions": 9,
+      "page_position": 69.7,
+      "top_query": "horse sale contract",
+      "query_count": 5,
       "queries": [
-        {
-          "query": "horse not as described",
-          "impressions": 5,
-          "clicks": 0,
-          "position": 87.2
-        }
-      ],
-      "rank": 43,
-      "basis": [],
-      "qualifies": false,
-      "status": "not_qualified",
-      "reason": "rank 43 of 93 by impressions; landing page at 73 position with 6 page impressions (needs <= 15 with >= 2)"
-    },
-    {
-      "family": "index @ /faq/",
-      "intent": "index",
-      "head_term": "index",
-      "page": "/faq/",
-      "page_kind": "index",
-      "page_intent": "index",
-      "impressions": 4,
-      "clicks": 0,
-      "weighted_position": 5.8,
-      "best_position": 5.8,
-      "page_impressions": 10,
-      "page_position": 6.1,
-      "top_query": "horse insurance for leasing",
-      "query_count": 1,
-      "queries": [
-        {
-          "query": "horse insurance for leasing",
-          "impressions": 4,
-          "clicks": 0,
-          "position": 5.8
-        }
-      ],
-      "rank": 44,
-      "basis": [
-        "ranking_page"
-      ],
-      "qualifies": true,
-      "status": "no_answer_page",
-      "reason": "lands on /faq/, a index page that lists other pages; no single-answer page there serves \"index\""
-    },
-    {
-      "family": "horse lease agreement @ /questions/lease-to-own-horse-contract-agreement/",
-      "intent": "lease_agreement",
-      "head_term": "horse lease agreement",
-      "page": "/questions/lease-to-own-horse-contract-agreement/",
-      "page_kind": "page",
-      "page_intent": "lease_agreement",
-      "impressions": 4,
-      "clicks": 0,
-      "weighted_position": 32,
-      "best_position": 10.3,
-      "page_impressions": 27,
-      "page_position": 12.4,
-      "top_query": "lease to own horse contract",
-      "query_count": 2,
-      "queries": [
-        {
-          "query": "lease to own horse contract",
-          "impressions": 3,
-          "clicks": 0,
-          "position": 10.3
-        },
-        {
-          "query": "leasing a horse contract",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 97
-        }
-      ],
-      "rank": 45,
-      "basis": [
-        "ranking_page"
-      ],
-      "qualifies": true,
-      "status": "pending_strengthening",
-      "qualified_on": "2026-12-02",
-      "reason": "qualified on 2026-12-02 (20 day(s) ago); no data/search_intelligence/strengthening.json entry yet. Allowed for 7 days, then the validator fails."
-    },
-    {
-      "family": "horse sale contract @ /questions/horse-sale-contract-with-buy-back/",
-      "intent": "sale_contract",
-      "head_term": "horse sale contract",
-      "page": "/questions/horse-sale-contract-with-buy-back/",
-      "page_kind": "page",
-      "page_intent": "sale_contract",
-      "impressions": 4,
-      "clicks": 0,
-      "weighted_position": 41,
-      "best_position": 18,
-      "page_impressions": 43,
-      "page_position": 10.3,
-      "top_query": "horse sale contract with first right of refusal",
-      "query_count": 3,
-      "queries": [
-        {
-          "query": "horse sale contract with first right of refusal",
-          "impressions": 2,
-          "clicks": 0,
-          "position": 55.5
-        },
         {
           "query": "horse sale contract",
           "impressions": 1,
           "clicks": 0,
-          "position": 18
+          "position": 58
         },
         {
           "query": "horse sales contract",
           "impressions": 1,
           "clicks": 0,
-          "position": 35
+          "position": 75
+        },
+        {
+          "query": "horse sale agreement contract",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 77
+        },
+        {
+          "query": "horse sales agreement",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 87
+        },
+        {
+          "query": "what are the legal aspects of horse sale contracts",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 92
         }
       ],
-      "rank": 46,
-      "basis": [
-        "ranking_page"
+      "rank": 38,
+      "basis": [],
+      "qualifies": false,
+      "status": "not_qualified",
+      "reason": "rank 38 of 76 by impressions; landing page at 69.7 position with 9 page impressions (needs <= 15 with >= 2)"
+    },
+    {
+      "family": "horse sale contract @ /questions/horse-purchase-contract/",
+      "intent": "sale_contract",
+      "head_term": "horse sale contract",
+      "page": "/questions/horse-purchase-contract/",
+      "page_kind": "page",
+      "page_intent": "sale_contract",
+      "impressions": 4,
+      "clicks": 0,
+      "weighted_position": 38.8,
+      "best_position": 31,
+      "page_impressions": 4,
+      "page_position": 38.8,
+      "top_query": "horse purchase agreement",
+      "query_count": 3,
+      "queries": [
+        {
+          "query": "horse purchase agreement",
+          "impressions": 2,
+          "clicks": 0,
+          "position": 42.5
+        },
+        {
+          "query": "black horse contract purchase",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 31
+        },
+        {
+          "query": "horse sale agreement contract",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 39
+        }
       ],
-      "qualifies": true,
-      "status": "pending_strengthening",
-      "qualified_on": "2026-12-02",
-      "reason": "qualified on 2026-12-02 (20 day(s) ago); no data/search_intelligence/strengthening.json entry yet. Allowed for 7 days, then the validator fails."
+      "rank": 39,
+      "basis": [],
+      "qualifies": false,
+      "status": "not_qualified",
+      "reason": "rank 39 of 76 by impressions; landing page at 38.8 position with 4 page impressions (needs <= 15 with >= 2)"
     },
     {
       "family": "equine liability @ /liability/what-does-equine-liability-law-actually-protect-me-from/",
@@ -2504,110 +2026,40 @@
           "position": 57
         }
       ],
-      "rank": 47,
+      "rank": 40,
       "basis": [],
       "qualifies": false,
       "status": "not_qualified",
-      "reason": "rank 47 of 93 by impressions; landing page at 28.4 position with 7 page impressions (needs <= 15 with >= 2)"
+      "reason": "rank 40 of 76 by impressions; landing page at 28.4 position with 7 page impressions (needs <= 15 with >= 2)"
     },
     {
-      "family": "horse lease agreement @ /compare/",
-      "intent": "lease_agreement",
-      "head_term": "horse lease agreement",
-      "page": "/compare/",
-      "page_kind": "index",
-      "page_intent": "index",
-      "impressions": 4,
-      "clicks": 0,
-      "weighted_position": 56.8,
-      "best_position": 56.8,
-      "page_impressions": 16,
-      "page_position": 43.7,
-      "top_query": "equine lease agreement law firm wellington",
-      "query_count": 1,
-      "queries": [
-        {
-          "query": "equine lease agreement law firm wellington",
-          "impressions": 4,
-          "clicks": 0,
-          "position": 56.8
-        }
-      ],
-      "rank": 48,
-      "basis": [],
-      "qualifies": false,
-      "status": "not_qualified",
-      "reason": "rank 48 of 93 by impressions; landing page at 43.7 position with 16 page impressions (needs <= 15 with >= 2)"
-    },
-    {
-      "family": "horse sale contract @ /questions/contract-for-buying-a-horse-checklist/",
+      "family": "horse sale contract @ /faq/what-happens-if-a-horse-is-misrepresented-in-a-sale/",
       "intent": "sale_contract",
       "head_term": "horse sale contract",
-      "page": "/questions/contract-for-buying-a-horse-checklist/",
+      "page": "/faq/what-happens-if-a-horse-is-misrepresented-in-a-sale/",
       "page_kind": "page",
-      "page_intent": "topic:questions",
-      "impressions": 4,
+      "page_intent": "sale_contract",
+      "impressions": 3,
       "clicks": 0,
-      "weighted_position": 85,
-      "best_position": 85,
-      "page_impressions": 5,
-      "page_position": 77,
-      "top_query": "black horse contract purchase",
+      "weighted_position": 16.3,
+      "best_position": 16.3,
+      "page_impressions": 16,
+      "page_position": 22.3,
+      "top_query": "horse purchase dispute",
       "query_count": 1,
       "queries": [
         {
-          "query": "black horse contract purchase",
-          "impressions": 4,
+          "query": "horse purchase dispute",
+          "impressions": 3,
           "clicks": 0,
-          "position": 85
+          "position": 16.3
         }
       ],
-      "rank": 49,
+      "rank": 41,
       "basis": [],
       "qualifies": false,
       "status": "not_qualified",
-      "reason": "rank 49 of 93 by impressions; landing page at 77 position with 5 page impressions (needs <= 15 with >= 2)"
-    },
-    {
-      "family": "equine law @ /articles/",
-      "intent": "equine_law_general",
-      "head_term": "equine law",
-      "page": "/articles/",
-      "page_kind": "index",
-      "page_intent": "index",
-      "impressions": 4,
-      "clicks": 0,
-      "weighted_position": 89,
-      "best_position": 85.5,
-      "page_impressions": 8,
-      "page_position": 65.3,
-      "top_query": "equine law advice",
-      "query_count": 3,
-      "queries": [
-        {
-          "query": "equine law advice",
-          "impressions": 2,
-          "clicks": 0,
-          "position": 85.5
-        },
-        {
-          "query": "horse law",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 88
-        },
-        {
-          "query": "horse laws",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 97
-        }
-      ],
-      "rank": 50,
-      "basis": [],
-      "qualifies": false,
-      "status": "not_qualified",
-      "reason": "rank 50 of 93 by impressions; landing page at 65.3 position with 8 page impressions (needs <= 15 with >= 2)"
+      "reason": "rank 41 of 76 by impressions; landing page at 22.3 position with 16 page impressions (needs <= 15 with >= 2)"
     },
     {
       "family": "horse lease agreement @ /compare/horse-lease-vs-horse-trial-agreement/",
@@ -2620,8 +2072,8 @@
       "clicks": 0,
       "weighted_position": 19.3,
       "best_position": 5.5,
-      "page_impressions": 14,
-      "page_position": 35.1,
+      "page_impressions": 11,
+      "page_position": 34.9,
       "top_query": "horse trial contract",
       "query_count": 2,
       "queries": [
@@ -2638,52 +2090,11 @@
           "position": 47
         }
       ],
-      "rank": 51,
+      "rank": 42,
       "basis": [],
       "qualifies": false,
       "status": "not_qualified",
-      "reason": "rank 51 of 93 by impressions; landing page at 35.1 position with 14 page impressions (needs <= 15 with >= 2)"
-    },
-    {
-      "family": "horse sale contract @ /questions/horse-purchase-contract-with-payments/",
-      "intent": "sale_contract",
-      "head_term": "horse sale contract",
-      "page": "/questions/horse-purchase-contract-with-payments/",
-      "page_kind": "page",
-      "page_intent": "sale_contract",
-      "impressions": 3,
-      "clicks": 0,
-      "weighted_position": 31.3,
-      "best_position": 7,
-      "page_impressions": 25,
-      "page_position": 23.8,
-      "top_query": "horse purchase agreement",
-      "query_count": 3,
-      "queries": [
-        {
-          "query": "horse purchase agreement",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 7
-        },
-        {
-          "query": "horse sale contract with payments",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 8
-        },
-        {
-          "query": "black horse contract purchase",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 79
-        }
-      ],
-      "rank": 52,
-      "basis": [],
-      "qualifies": false,
-      "status": "not_qualified",
-      "reason": "rank 52 of 93 by impressions; landing page at 23.8 position with 25 page impressions (needs <= 15 with >= 2)"
+      "reason": "rank 42 of 76 by impressions; landing page at 34.9 position with 11 page impressions (needs <= 15 with >= 2)"
     },
     {
       "family": "boarding and training contract @ /hubs/boarding-training-and-barn-operations/",
@@ -2696,8 +2107,8 @@
       "clicks": 0,
       "weighted_position": 51.7,
       "best_position": 51.7,
-      "page_impressions": 26,
-      "page_position": 30.3,
+      "page_impressions": 21,
+      "page_position": 25.3,
       "top_query": "how to vet a boarding barn",
       "query_count": 1,
       "queries": [
@@ -2708,46 +2119,52 @@
           "position": 51.7
         }
       ],
-      "rank": 53,
+      "rank": 43,
       "basis": [],
       "qualifies": false,
       "status": "not_qualified",
-      "reason": "rank 53 of 93 by impressions; landing page at 30.3 position with 26 page impressions (needs <= 15 with >= 2)"
+      "reason": "rank 43 of 76 by impressions; landing page at 25.3 position with 21 page impressions (needs <= 15 with >= 2)"
     },
     {
-      "family": "index @ /insights/",
-      "intent": "index",
-      "head_term": "index",
-      "page": "/insights/",
-      "page_kind": "index",
-      "page_intent": "index",
+      "family": "horse sale contract @ /questions/horse-sale-agreement/",
+      "intent": "sale_contract",
+      "head_term": "horse sale contract",
+      "page": "/questions/horse-sale-agreement/",
+      "page_kind": "page",
+      "page_intent": "sale_contract",
       "impressions": 3,
       "clicks": 0,
-      "weighted_position": 75.3,
-      "best_position": 55,
-      "page_impressions": 36,
-      "page_position": 46.2,
-      "top_query": "horse property lawsuit",
-      "query_count": 2,
+      "weighted_position": 77.3,
+      "best_position": 66,
+      "page_impressions": 5,
+      "page_position": 57.8,
+      "top_query": "horse sale agreement contract",
+      "query_count": 3,
       "queries": [
         {
-          "query": "horse property lawsuit",
-          "impressions": 2,
-          "clicks": 0,
-          "position": 85.5
-        },
-        {
-          "query": "law of the horse",
+          "query": "horse sale agreement contract",
           "impressions": 1,
           "clicks": 0,
-          "position": 55
+          "position": 66
+        },
+        {
+          "query": "horse sales agreement",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 77
+        },
+        {
+          "query": "horse sales contract",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 89
         }
       ],
-      "rank": 54,
+      "rank": 44,
       "basis": [],
       "qualifies": false,
       "status": "not_qualified",
-      "reason": "rank 54 of 93 by impressions; landing page at 46.2 position with 36 page impressions (needs <= 15 with >= 2)"
+      "reason": "rank 44 of 76 by impressions; landing page at 57.8 position with 5 page impressions (needs <= 15 with >= 2)"
     },
     {
       "family": "equestrian franchise @ /business/how-to-start-an-equine-apparel-business/",
@@ -2760,8 +2177,8 @@
       "clicks": 0,
       "weighted_position": 85.3,
       "best_position": 57,
-      "page_impressions": 59,
-      "page_position": 77.9,
+      "page_impressions": 43,
+      "page_position": 79,
       "top_query": "buy an equestrian franchise",
       "query_count": 2,
       "queries": [
@@ -2778,74 +2195,52 @@
           "position": 57
         }
       ],
-      "rank": 55,
+      "rank": 45,
       "basis": [],
       "qualifies": false,
       "status": "not_qualified",
-      "reason": "rank 55 of 93 by impressions; landing page at 77.9 position with 59 page impressions (needs <= 15 with >= 2)"
+      "reason": "rank 45 of 76 by impressions; landing page at 79 position with 43 page impressions (needs <= 15 with >= 2)"
     },
     {
-      "family": "horse sale contract @ /questions/legalities-of-returning-a-horse/",
-      "intent": "sale_contract",
-      "head_term": "horse sale contract",
-      "page": "/questions/legalities-of-returning-a-horse/",
-      "page_kind": "page",
-      "page_intent": "topic:questions",
-      "impressions": 2,
+      "family": "equine law @ /articles/",
+      "intent": "equine_law_general",
+      "head_term": "equine law",
+      "page": "/articles/",
+      "page_kind": "index",
+      "page_intent": "index",
+      "impressions": 3,
       "clicks": 0,
-      "weighted_position": 1,
-      "best_position": 1,
-      "page_impressions": 22,
-      "page_position": 7.9,
-      "top_query": "can you return a horse after purchase from a private seller",
-      "query_count": 1,
-      "queries": [
-        {
-          "query": "can you return a horse after purchase from a private seller",
-          "impressions": 2,
-          "clicks": 0,
-          "position": 1
-        }
-      ],
-      "rank": 56,
-      "basis": [
-        "ranking_page"
-      ],
-      "qualifies": true,
-      "status": "intent_mismatch",
-      "reason": "query intent sale_contract vs page intent topic:questions; strengthening /questions/legalities-of-returning-a-horse/ for it would blur the page. A new page for it is a content-lane decision (the query is now measured, so the publishing freeze lets it through)."
-    },
-    {
-      "family": "horse sale contract @ /questions/horse-sale-contract-with-first-right-of-refusal/",
-      "intent": "sale_contract",
-      "head_term": "horse sale contract",
-      "page": "/questions/horse-sale-contract-with-first-right-of-refusal/",
-      "page_kind": "page",
-      "page_intent": "sale_contract",
-      "impressions": 2,
-      "clicks": 0,
-      "weighted_position": 6.5,
-      "best_position": 6.5,
+      "weighted_position": 90.7,
+      "best_position": 87,
       "page_impressions": 7,
-      "page_position": 4.6,
-      "top_query": "horse sale contract with first right of refusal",
-      "query_count": 1,
+      "page_position": 62.6,
+      "top_query": "equine law advice",
+      "query_count": 3,
       "queries": [
         {
-          "query": "horse sale contract with first right of refusal",
-          "impressions": 2,
+          "query": "equine law advice",
+          "impressions": 1,
           "clicks": 0,
-          "position": 6.5
+          "position": 87
+        },
+        {
+          "query": "horse law",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 88
+        },
+        {
+          "query": "horse laws",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 97
         }
       ],
-      "rank": 57,
-      "basis": [
-        "ranking_page"
-      ],
-      "qualifies": true,
-      "status": "pending_strengthening",
-      "qualified_on": "2026-12-02",
-      "reason": "qualified on 2026-12-02 (20 day(s) ago); no data/search_intelligence/strengthening.json entry yet. Allowed for 7 days, then the validator fails."
+      "rank": 46,
+      "basis": [],
+      "qualifies": false,
+      "status": "not_qualified",
+      "reason": "rank 46 of 76 by impressions; landing page at 62.6 position with 7 page impressions (needs <= 15 with >= 2)"
     },
     {
       "family": "boarding and training contract @ /business/how-to-start-a-boarding-barn-legally/",
@@ -2858,8 +2253,8 @@
       "clicks": 0,
       "weighted_position": 7,
       "best_position": 4,
-      "page_impressions": 30,
-      "page_position": 51.5,
+      "page_impressions": 29,
+      "page_position": 52.9,
       "top_query": "boarding barn rules",
       "query_count": 2,
       "queries": [
@@ -2876,11 +2271,11 @@
           "position": 10
         }
       ],
-      "rank": 58,
+      "rank": 47,
       "basis": [],
       "qualifies": false,
       "status": "not_qualified",
-      "reason": "rank 58 of 93 by impressions; landing page at 51.5 position with 30 page impressions (needs <= 15 with >= 2)"
+      "reason": "rank 47 of 76 by impressions; landing page at 52.9 position with 29 page impressions (needs <= 15 with >= 2)"
     },
     {
       "family": "equine law @ /liability/what-does-equine-liability-law-actually-protect-me-from/",
@@ -2911,11 +2306,11 @@
           "position": 12
         }
       ],
-      "rank": 59,
+      "rank": 48,
       "basis": [],
       "qualifies": false,
       "status": "not_qualified",
-      "reason": "rank 59 of 93 by impressions; landing page at 28.4 position with 7 page impressions (needs <= 15 with >= 2)"
+      "reason": "rank 48 of 76 by impressions; landing page at 28.4 position with 7 page impressions (needs <= 15 with >= 2)"
     },
     {
       "family": "horse lease agreement @ /scenario/a-trial-horse-got-hurt-before-purchase-what-should-be-reviewed/",
@@ -2928,8 +2323,8 @@
       "clicks": 0,
       "weighted_position": 12.5,
       "best_position": 12.5,
-      "page_impressions": 7,
-      "page_position": 30.1,
+      "page_impressions": 6,
+      "page_position": 33,
       "top_query": "horse trial agreement",
       "query_count": 1,
       "queries": [
@@ -2940,78 +2335,11 @@
           "position": 12.5
         }
       ],
-      "rank": 60,
+      "rank": 49,
       "basis": [],
       "qualifies": false,
       "status": "not_qualified",
-      "reason": "rank 60 of 93 by impressions; landing page at 30.1 position with 7 page impressions (needs <= 15 with >= 2)"
-    },
-    {
-      "family": "horse sale contract @ /questions/horse-sale-agreement-first-right-of-refusal/",
-      "intent": "sale_contract",
-      "head_term": "horse sale contract",
-      "page": "/questions/horse-sale-agreement-first-right-of-refusal/",
-      "page_kind": "page",
-      "page_intent": "sale_contract",
-      "impressions": 2,
-      "clicks": 0,
-      "weighted_position": 18.5,
-      "best_position": 18.5,
-      "page_impressions": 28,
-      "page_position": 7.1,
-      "top_query": "horse sale contract with first right of refusal",
-      "query_count": 1,
-      "queries": [
-        {
-          "query": "horse sale contract with first right of refusal",
-          "impressions": 2,
-          "clicks": 0,
-          "position": 18.5
-        }
-      ],
-      "rank": 61,
-      "basis": [
-        "ranking_page"
-      ],
-      "qualifies": true,
-      "status": "pending_strengthening",
-      "qualified_on": "2026-12-02",
-      "reason": "qualified on 2026-12-02 (20 day(s) ago); no data/search_intelligence/strengthening.json entry yet. Allowed for 7 days, then the validator fails."
-    },
-    {
-      "family": "horse sale contract @ /questions/buying-a-horse-contract-clauses/",
-      "intent": "sale_contract",
-      "head_term": "horse sale contract",
-      "page": "/questions/buying-a-horse-contract-clauses/",
-      "page_kind": "page",
-      "page_intent": "topic:questions",
-      "impressions": 2,
-      "clicks": 0,
-      "weighted_position": 19,
-      "best_position": 8,
-      "page_impressions": 11,
-      "page_position": 21.1,
-      "top_query": "horse purchase agreement",
-      "query_count": 2,
-      "queries": [
-        {
-          "query": "horse purchase agreement",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 8
-        },
-        {
-          "query": "horse sale contract with first right of refusal",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 30
-        }
-      ],
-      "rank": 62,
-      "basis": [],
-      "qualifies": false,
-      "status": "not_qualified",
-      "reason": "rank 62 of 93 by impressions; landing page at 21.1 position with 11 page impressions (needs <= 15 with >= 2)"
+      "reason": "rank 49 of 76 by impressions; landing page at 33 position with 6 page impressions (needs <= 15 with >= 2)"
     },
     {
       "family": "horse sale contract @ /insights/",
@@ -3024,8 +2352,8 @@
       "clicks": 0,
       "weighted_position": 36,
       "best_position": 36,
-      "page_impressions": 36,
-      "page_position": 46.2,
+      "page_impressions": 23,
+      "page_position": 31.9,
       "top_query": "horse sale contracts law firm wellington",
       "query_count": 1,
       "queries": [
@@ -3036,46 +2364,46 @@
           "position": 36
         }
       ],
-      "rank": 63,
+      "rank": 50,
       "basis": [],
       "qualifies": false,
       "status": "not_qualified",
-      "reason": "rank 63 of 93 by impressions; landing page at 46.2 position with 36 page impressions (needs <= 15 with >= 2)"
+      "reason": "rank 50 of 76 by impressions; landing page at 31.9 position with 23 page impressions (needs <= 15 with >= 2)"
     },
     {
-      "family": "index @ /scenario/",
-      "intent": "index",
-      "head_term": "index",
-      "page": "/scenario/",
-      "page_kind": "index",
-      "page_intent": "index",
+      "family": "horse sale contract @ /questions/horse-purchase-contract-with-payments/",
+      "intent": "sale_contract",
+      "head_term": "horse sale contract",
+      "page": "/questions/horse-purchase-contract-with-payments/",
+      "page_kind": "page",
+      "page_intent": "sale_contract",
       "impressions": 2,
       "clicks": 0,
-      "weighted_position": 46,
-      "best_position": 46,
-      "page_impressions": 9,
-      "page_position": 25.4,
-      "top_query": "horse property lawsuit",
+      "weighted_position": 43.5,
+      "best_position": 8,
+      "page_impressions": 20,
+      "page_position": 27.7,
+      "top_query": "horse sale contract with payments",
       "query_count": 2,
       "queries": [
         {
-          "query": "horse property lawsuit",
+          "query": "horse sale contract with payments",
           "impressions": 1,
           "clicks": 0,
-          "position": 46
+          "position": 8
         },
         {
-          "query": "horseback riding lawsuit",
+          "query": "black horse contract purchase",
           "impressions": 1,
           "clicks": 0,
-          "position": 46
+          "position": 79
         }
       ],
-      "rank": 64,
+      "rank": 51,
       "basis": [],
       "qualifies": false,
       "status": "not_qualified",
-      "reason": "rank 64 of 93 by impressions; landing page at 25.4 position with 9 page impressions (needs <= 15 with >= 2)"
+      "reason": "rank 51 of 76 by impressions; landing page at 27.7 position with 20 page impressions (needs <= 15 with >= 2)"
     },
     {
       "family": "topic:hubs @ /hubs/therapeutic-riding-and-hipaa/",
@@ -3088,8 +2416,8 @@
       "clicks": 0,
       "weighted_position": 46,
       "best_position": 46,
-      "page_impressions": 13,
-      "page_position": 17.1,
+      "page_impressions": 12,
+      "page_position": 18.4,
       "top_query": "hipaa therapy horses",
       "query_count": 1,
       "queries": [
@@ -3100,72 +2428,139 @@
           "position": 46
         }
       ],
-      "rank": 65,
+      "rank": 52,
       "basis": [],
       "qualifies": false,
       "status": "not_qualified",
-      "reason": "rank 65 of 93 by impressions; landing page at 17.1 position with 13 page impressions (needs <= 15 with >= 2)"
+      "reason": "rank 52 of 76 by impressions; landing page at 18.4 position with 12 page impressions (needs <= 15 with >= 2)"
     },
     {
-      "family": "horse lease agreement @ /questions/terms-and-leasr-for-a-horse/",
-      "intent": "lease_agreement",
-      "head_term": "horse lease agreement",
-      "page": "/questions/terms-and-leasr-for-a-horse/",
+      "family": "horse sale contract @ /questions/free-contracts-for-selling-a-horse/",
+      "intent": "sale_contract",
+      "head_term": "horse sale contract",
+      "page": "/questions/free-contracts-for-selling-a-horse/",
       "page_kind": "page",
       "page_intent": "topic:questions",
       "impressions": 2,
       "clicks": 0,
-      "weighted_position": 57,
-      "best_position": 57,
-      "page_impressions": 6,
-      "page_position": 21.7,
-      "top_query": "horse lease agreement",
-      "query_count": 1,
+      "weighted_position": 61.5,
+      "best_position": 47,
+      "page_impressions": 4,
+      "page_position": 33.5,
+      "top_query": "horse sale contract",
+      "query_count": 2,
       "queries": [
         {
-          "query": "horse lease agreement",
-          "impressions": 2,
+          "query": "horse sale contract",
+          "impressions": 1,
           "clicks": 0,
-          "position": 57
+          "position": 47
+        },
+        {
+          "query": "equine sale agreements",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 76
         }
       ],
-      "rank": 66,
+      "rank": 53,
       "basis": [],
       "qualifies": false,
       "status": "not_qualified",
-      "reason": "rank 66 of 93 by impressions; landing page at 21.7 position with 6 page impressions (needs <= 15 with >= 2)"
+      "reason": "rank 53 of 76 by impressions; landing page at 33.5 position with 4 page impressions (needs <= 15 with >= 2)"
     },
     {
-      "family": "topic:questions @ /questions/legalities-of-returning-a-horse/",
-      "intent": "topic:questions",
-      "head_term": "topic:questions",
-      "page": "/questions/legalities-of-returning-a-horse/",
-      "page_kind": "page",
-      "page_intent": "topic:questions",
-      "impressions": 1,
+      "family": "index @ /insights/",
+      "intent": "index",
+      "head_term": "index",
+      "page": "/insights/",
+      "page_kind": "index",
+      "page_intent": "index",
+      "impressions": 2,
       "clicks": 0,
-      "weighted_position": 1,
-      "best_position": 1,
-      "page_impressions": 22,
-      "page_position": 7.9,
-      "top_query": "just horse riders returns",
+      "weighted_position": 75,
+      "best_position": 55,
+      "page_impressions": 23,
+      "page_position": 31.9,
+      "top_query": "law of the horse",
+      "query_count": 2,
+      "queries": [
+        {
+          "query": "law of the horse",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 55
+        },
+        {
+          "query": "horse property lawsuit",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 95
+        }
+      ],
+      "rank": 54,
+      "basis": [],
+      "qualifies": false,
+      "status": "not_qualified",
+      "reason": "rank 54 of 76 by impressions; landing page at 31.9 position with 23 page impressions (needs <= 15 with >= 2)"
+    },
+    {
+      "family": "equine law @ /insights/",
+      "intent": "equine_law_general",
+      "head_term": "equine law",
+      "page": "/insights/",
+      "page_kind": "index",
+      "page_intent": "index",
+      "impressions": 2,
+      "clicks": 0,
+      "weighted_position": 81.5,
+      "best_position": 81.5,
+      "page_impressions": 23,
+      "page_position": 31.9,
+      "top_query": "equine law",
       "query_count": 1,
       "queries": [
         {
-          "query": "just horse riders returns",
-          "impressions": 1,
+          "query": "equine law",
+          "impressions": 2,
           "clicks": 0,
-          "position": 1
+          "position": 81.5
         }
       ],
-      "rank": 67,
-      "basis": [
-        "ranking_page"
+      "rank": 55,
+      "basis": [],
+      "qualifies": false,
+      "status": "not_qualified",
+      "reason": "rank 55 of 76 by impressions; landing page at 31.9 position with 23 page impressions (needs <= 15 with >= 2)"
+    },
+    {
+      "family": "horse sale contract @ /questions/contract-for-buying-a-horse-checklist/",
+      "intent": "sale_contract",
+      "head_term": "horse sale contract",
+      "page": "/questions/contract-for-buying-a-horse-checklist/",
+      "page_kind": "page",
+      "page_intent": "topic:questions",
+      "impressions": 2,
+      "clicks": 0,
+      "weighted_position": 84,
+      "best_position": 84,
+      "page_impressions": 2,
+      "page_position": 84,
+      "top_query": "black horse contract purchase",
+      "query_count": 1,
+      "queries": [
+        {
+          "query": "black horse contract purchase",
+          "impressions": 2,
+          "clicks": 0,
+          "position": 84
+        }
       ],
-      "qualifies": true,
-      "status": "pending_strengthening",
-      "qualified_on": "2026-12-02",
-      "reason": "qualified on 2026-12-02 (20 day(s) ago); no data/search_intelligence/strengthening.json entry yet. Allowed for 7 days, then the validator fails."
+      "rank": 56,
+      "basis": [],
+      "qualifies": false,
+      "status": "not_qualified",
+      "reason": "rank 56 of 76 by impressions; landing page at 84 position with 2 page impressions (needs <= 15 with >= 2)"
     },
     {
       "family": "equestrian brand protection @ /ip/can-a-sponsor-use-my-image-without-permission/",
@@ -3190,14 +2585,45 @@
           "position": 3
         }
       ],
-      "rank": 68,
+      "rank": 57,
       "basis": [
         "ranking_page"
       ],
       "qualifies": true,
       "status": "pending_strengthening",
       "qualified_on": "2026-12-16",
-      "reason": "qualified on 2026-12-16 (6 day(s) ago); no data/search_intelligence/strengthening.json entry yet. Allowed for 7 days, then the validator fails."
+      "reason": "qualified on 2026-12-16 (13 day(s) ago); no data/search_intelligence/strengthening.json entry yet. Allowed for 7 days, then the validator fails."
+    },
+    {
+      "family": "index @ /faq/",
+      "intent": "index",
+      "head_term": "index",
+      "page": "/faq/",
+      "page_kind": "index",
+      "page_intent": "index",
+      "impressions": 1,
+      "clicks": 0,
+      "weighted_position": 5,
+      "best_position": 5,
+      "page_impressions": 6,
+      "page_position": 5.3,
+      "top_query": "horse insurance for leasing",
+      "query_count": 1,
+      "queries": [
+        {
+          "query": "horse insurance for leasing",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 5
+        }
+      ],
+      "rank": 58,
+      "basis": [
+        "ranking_page"
+      ],
+      "qualifies": true,
+      "status": "no_answer_page",
+      "reason": "lands on /faq/, a index page that lists other pages; no single-answer page there serves \"index\""
     },
     {
       "family": "topic:questions @ /questions/free-contracts-for-selling-a-horse/",
@@ -3210,8 +2636,8 @@
       "clicks": 0,
       "weighted_position": 5,
       "best_position": 5,
-      "page_impressions": 3,
-      "page_position": 19.3,
+      "page_impressions": 4,
+      "page_position": 33.5,
       "top_query": "horse trial contract",
       "query_count": 1,
       "queries": [
@@ -3222,11 +2648,11 @@
           "position": 5
         }
       ],
-      "rank": 69,
+      "rank": 59,
       "basis": [],
       "qualifies": false,
       "status": "not_qualified",
-      "reason": "rank 69 of 93 by impressions; landing page at 19.3 position with 3 page impressions (needs <= 15 with >= 2)"
+      "reason": "rank 59 of 76 by impressions; landing page at 33.5 position with 4 page impressions (needs <= 15 with >= 2)"
     },
     {
       "family": "horse lease agreement @ /questions/free-contracts-for-selling-a-horse/",
@@ -3239,8 +2665,8 @@
       "clicks": 0,
       "weighted_position": 6,
       "best_position": 6,
-      "page_impressions": 3,
-      "page_position": 19.3,
+      "page_impressions": 4,
+      "page_position": 33.5,
       "top_query": "horse trial agreement",
       "query_count": 1,
       "queries": [
@@ -3251,11 +2677,11 @@
           "position": 6
         }
       ],
-      "rank": 70,
+      "rank": 60,
       "basis": [],
       "qualifies": false,
       "status": "not_qualified",
-      "reason": "rank 70 of 93 by impressions; landing page at 19.3 position with 3 page impressions (needs <= 15 with >= 2)"
+      "reason": "rank 60 of 76 by impressions; landing page at 33.5 position with 4 page impressions (needs <= 15 with >= 2)"
     },
     {
       "family": "topic:therapeutic @ /therapeutic/how-do-i-start-an-equine-assisted-therapy-program-legally/",
@@ -3268,8 +2694,8 @@
       "clicks": 0,
       "weighted_position": 6,
       "best_position": 6,
-      "page_impressions": 13,
-      "page_position": 18.1,
+      "page_impressions": 11,
+      "page_position": 19.6,
       "top_query": "how to become an equine therapist",
       "query_count": 1,
       "queries": [
@@ -3280,69 +2706,42 @@
           "position": 6
         }
       ],
-      "rank": 71,
+      "rank": 61,
       "basis": [],
       "qualifies": false,
       "status": "not_qualified",
-      "reason": "rank 71 of 93 by impressions; landing page at 18.1 position with 13 page impressions (needs <= 15 with >= 2)"
+      "reason": "rank 61 of 76 by impressions; landing page at 19.6 position with 11 page impressions (needs <= 15 with >= 2)"
     },
     {
-      "family": "horse sale contract @ /questions/horse-purchase-agreement-payment-plan/",
+      "family": "horse sale contract @ /questions/buying-a-horse-contract-clauses/",
       "intent": "sale_contract",
       "head_term": "horse sale contract",
-      "page": "/questions/horse-purchase-agreement-payment-plan/",
+      "page": "/questions/buying-a-horse-contract-clauses/",
       "page_kind": "page",
-      "page_intent": "sale_contract",
+      "page_intent": "topic:questions",
       "impressions": 1,
       "clicks": 0,
-      "weighted_position": 9,
-      "best_position": 9,
-      "page_impressions": 7,
-      "page_position": 28.3,
-      "top_query": "horse payment plan contract",
+      "weighted_position": 8,
+      "best_position": 8,
+      "page_impressions": 3,
+      "page_position": 11.3,
+      "top_query": "horse purchase agreement",
       "query_count": 1,
       "queries": [
         {
-          "query": "horse payment plan contract",
+          "query": "horse purchase agreement",
           "impressions": 1,
           "clicks": 0,
-          "position": 9
+          "position": 8
         }
       ],
-      "rank": 72,
-      "basis": [],
-      "qualifies": false,
-      "status": "not_qualified",
-      "reason": "rank 72 of 93 by impressions; landing page at 28.3 position with 7 page impressions (needs <= 15 with >= 2)"
-    },
-    {
-      "family": "horse sale contract @ /scenario/a-trial-horse-got-hurt-before-purchase-what-should-be-reviewed/",
-      "intent": "sale_contract",
-      "head_term": "horse sale contract",
-      "page": "/scenario/a-trial-horse-got-hurt-before-purchase-what-should-be-reviewed/",
-      "page_kind": "page",
-      "page_intent": "sale_contract",
-      "impressions": 1,
-      "clicks": 0,
-      "weighted_position": 13,
-      "best_position": 13,
-      "page_impressions": 7,
-      "page_position": 30.1,
-      "top_query": "horse trial contract",
-      "query_count": 1,
-      "queries": [
-        {
-          "query": "horse trial contract",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 13
-        }
+      "rank": 62,
+      "basis": [
+        "ranking_page"
       ],
-      "rank": 73,
-      "basis": [],
-      "qualifies": false,
-      "status": "not_qualified",
-      "reason": "rank 73 of 93 by impressions; landing page at 30.1 position with 7 page impressions (needs <= 15 with >= 2)"
+      "qualifies": true,
+      "status": "intent_mismatch",
+      "reason": "query intent sale_contract vs page intent topic:questions; strengthening /questions/buying-a-horse-contract-clauses/ for it would blur the page. A new page for it is a content-lane decision (the query is now measured, so the publishing freeze lets it through)."
     },
     {
       "family": "topic:disputes @ /disputes/what-happens-if-i-do-not-respond-to-a-legal-letter/",
@@ -3367,104 +2766,14 @@
           "position": 16
         }
       ],
-      "rank": 74,
+      "rank": 63,
       "basis": [
         "ranking_page"
       ],
       "qualifies": true,
       "status": "pending_strengthening",
       "qualified_on": "2026-12-09",
-      "reason": "qualified on 2026-12-09 (13 day(s) ago); no data/search_intelligence/strengthening.json entry yet. Allowed for 7 days, then the validator fails."
-    },
-    {
-      "family": "horse sale contract @ /questions/who-pays-for-purchase-agreement/",
-      "intent": "sale_contract",
-      "head_term": "horse sale contract",
-      "page": "/questions/who-pays-for-purchase-agreement/",
-      "page_kind": "page",
-      "page_intent": "sale_contract",
-      "impressions": 1,
-      "clicks": 0,
-      "weighted_position": 20,
-      "best_position": 20,
-      "page_impressions": 2,
-      "page_position": 10.5,
-      "top_query": "horse purchase agreement",
-      "query_count": 1,
-      "queries": [
-        {
-          "query": "horse purchase agreement",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 20
-        }
-      ],
-      "rank": 75,
-      "basis": [
-        "ranking_page"
-      ],
-      "qualifies": true,
-      "status": "pending_strengthening",
-      "qualified_on": "2026-12-09",
-      "reason": "qualified on 2026-12-09 (13 day(s) ago); no data/search_intelligence/strengthening.json entry yet. Allowed for 7 days, then the validator fails."
-    },
-    {
-      "family": "horse lease agreement @ /questions/do-you-have-horse-purcase-agreement/",
-      "intent": "lease_agreement",
-      "head_term": "horse lease agreement",
-      "page": "/questions/do-you-have-horse-purcase-agreement/",
-      "page_kind": "page",
-      "page_intent": "topic:questions",
-      "impressions": 1,
-      "clicks": 0,
-      "weighted_position": 24,
-      "best_position": 24,
-      "page_impressions": 5,
-      "page_position": 27.4,
-      "top_query": "horse trial agreement",
-      "query_count": 1,
-      "queries": [
-        {
-          "query": "horse trial agreement",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 24
-        }
-      ],
-      "rank": 76,
-      "basis": [],
-      "qualifies": false,
-      "status": "not_qualified",
-      "reason": "rank 76 of 93 by impressions; landing page at 27.4 position with 5 page impressions (needs <= 15 with >= 2)"
-    },
-    {
-      "family": "horse lease agreement @ /questions/buying-a-horse-contract-clauses/",
-      "intent": "lease_agreement",
-      "head_term": "horse lease agreement",
-      "page": "/questions/buying-a-horse-contract-clauses/",
-      "page_kind": "page",
-      "page_intent": "topic:questions",
-      "impressions": 1,
-      "clicks": 0,
-      "weighted_position": 27,
-      "best_position": 27,
-      "page_impressions": 11,
-      "page_position": 21.1,
-      "top_query": "horse trial agreement",
-      "query_count": 1,
-      "queries": [
-        {
-          "query": "horse trial agreement",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 27
-        }
-      ],
-      "rank": 77,
-      "basis": [],
-      "qualifies": false,
-      "status": "not_qualified",
-      "reason": "rank 77 of 93 by impressions; landing page at 21.1 position with 11 page impressions (needs <= 15 with >= 2)"
+      "reason": "qualified on 2026-12-09 (20 day(s) ago); no data/search_intelligence/strengthening.json entry yet. Allowed for 7 days, then the validator fails."
     },
     {
       "family": "start an equestrian business @ /compare/trademark-vs-llc-name-horse-business/",
@@ -3489,72 +2798,11 @@
           "position": 27
         }
       ],
-      "rank": 78,
+      "rank": 64,
       "basis": [],
       "qualifies": false,
       "status": "not_qualified",
-      "reason": "rank 78 of 93 by impressions; landing page at 18 position with 2 page impressions (needs <= 15 with >= 2)"
-    },
-    {
-      "family": "horse sale contract @ /questions/horse-bill-of-sale-with-buy-back-clause/",
-      "intent": "sale_contract",
-      "head_term": "horse sale contract",
-      "page": "/questions/horse-bill-of-sale-with-buy-back-clause/",
-      "page_kind": "page",
-      "page_intent": "sale_contract",
-      "impressions": 1,
-      "clicks": 0,
-      "weighted_position": 29,
-      "best_position": 29,
-      "page_impressions": 21,
-      "page_position": 6,
-      "top_query": "horse sale contract with first right of refusal",
-      "query_count": 1,
-      "queries": [
-        {
-          "query": "horse sale contract with first right of refusal",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 29
-        }
-      ],
-      "rank": 79,
-      "basis": [
-        "ranking_page"
-      ],
-      "qualifies": true,
-      "status": "pending_strengthening",
-      "qualified_on": "2026-12-02",
-      "reason": "qualified on 2026-12-02 (20 day(s) ago); no data/search_intelligence/strengthening.json entry yet. Allowed for 7 days, then the validator fails."
-    },
-    {
-      "family": "horse lease agreement @ /questions/horse-sales-agreement-with-payment-plan/",
-      "intent": "lease_agreement",
-      "head_term": "horse lease agreement",
-      "page": "/questions/horse-sales-agreement-with-payment-plan/",
-      "page_kind": "page",
-      "page_intent": "sale_contract",
-      "impressions": 1,
-      "clicks": 0,
-      "weighted_position": 31,
-      "best_position": 31,
-      "page_impressions": 10,
-      "page_position": 19.4,
-      "top_query": "horse trial agreement",
-      "query_count": 1,
-      "queries": [
-        {
-          "query": "horse trial agreement",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 31
-        }
-      ],
-      "rank": 80,
-      "basis": [],
-      "qualifies": false,
-      "status": "not_qualified",
-      "reason": "rank 80 of 93 by impressions; landing page at 19.4 position with 10 page impressions (needs <= 15 with >= 2)"
+      "reason": "rank 64 of 76 by impressions; landing page at 18 position with 2 page impressions (needs <= 15 with >= 2)"
     },
     {
       "family": "horse lease agreement @ /questions/equine-purchase-agreement-template/",
@@ -3579,185 +2827,72 @@
           "position": 34
         }
       ],
-      "rank": 81,
+      "rank": 65,
       "basis": [],
       "qualifies": false,
       "status": "not_qualified",
-      "reason": "rank 81 of 93 by impressions; landing page at 38.6 position with 23 page impressions (needs <= 15 with >= 2)"
+      "reason": "rank 65 of 76 by impressions; landing page at 38.6 position with 23 page impressions (needs <= 15 with >= 2)"
     },
     {
-      "family": "horse lease agreement @ /questions/horse-purchase-agreement-template/",
-      "intent": "lease_agreement",
-      "head_term": "horse lease agreement",
-      "page": "/questions/horse-purchase-agreement-template/",
+      "family": "horse sale contract @ /questions/horse-sale-contract-with-buy-back/",
+      "intent": "sale_contract",
+      "head_term": "horse sale contract",
+      "page": "/questions/horse-sale-contract-with-buy-back/",
       "page_kind": "page",
       "page_intent": "sale_contract",
       "impressions": 1,
       "clicks": 0,
       "weighted_position": 35,
       "best_position": 35,
-      "page_impressions": 15,
-      "page_position": 64.3,
-      "top_query": "horse trial agreement",
+      "page_impressions": 30,
+      "page_position": 8.2,
+      "top_query": "horse sales contract",
       "query_count": 1,
       "queries": [
         {
-          "query": "horse trial agreement",
+          "query": "horse sales contract",
           "impressions": 1,
           "clicks": 0,
           "position": 35
         }
       ],
-      "rank": 82,
-      "basis": [],
-      "qualifies": false,
-      "status": "not_qualified",
-      "reason": "rank 82 of 93 by impressions; landing page at 64.3 position with 15 page impressions (needs <= 15 with >= 2)"
+      "rank": 66,
+      "basis": [
+        "ranking_page"
+      ],
+      "qualifies": true,
+      "status": "pending_strengthening",
+      "qualified_on": "2026-12-02",
+      "reason": "qualified on 2026-12-02 (27 day(s) ago); no data/search_intelligence/strengthening.json entry yet. Allowed for 7 days, then the validator fails."
     },
     {
-      "family": "horse lease agreement @ /questions/horse-purchase-contract/",
+      "family": "horse lease agreement @ /compare/",
       "intent": "lease_agreement",
       "head_term": "horse lease agreement",
-      "page": "/questions/horse-purchase-contract/",
-      "page_kind": "page",
-      "page_intent": "sale_contract",
+      "page": "/compare/",
+      "page_kind": "index",
+      "page_intent": "index",
       "impressions": 1,
       "clicks": 0,
-      "weighted_position": 38,
-      "best_position": 38,
-      "page_impressions": 22,
-      "page_position": 41.9,
-      "top_query": "horse trial agreement",
+      "weighted_position": 49,
+      "best_position": 49,
+      "page_impressions": 8,
+      "page_position": 36.8,
+      "top_query": "equine lease agreement law firm wellington",
       "query_count": 1,
       "queries": [
         {
-          "query": "horse trial agreement",
+          "query": "equine lease agreement law firm wellington",
           "impressions": 1,
           "clicks": 0,
-          "position": 38
+          "position": 49
         }
       ],
-      "rank": 83,
+      "rank": 67,
       "basis": [],
       "qualifies": false,
       "status": "not_qualified",
-      "reason": "rank 83 of 93 by impressions; landing page at 41.9 position with 22 page impressions (needs <= 15 with >= 2)"
-    },
-    {
-      "family": "horse lease agreement @ /questions/horse-purchase-agreement-payment-plan/",
-      "intent": "lease_agreement",
-      "head_term": "horse lease agreement",
-      "page": "/questions/horse-purchase-agreement-payment-plan/",
-      "page_kind": "page",
-      "page_intent": "sale_contract",
-      "impressions": 1,
-      "clicks": 0,
-      "weighted_position": 39,
-      "best_position": 39,
-      "page_impressions": 7,
-      "page_position": 28.3,
-      "top_query": "horse trial agreement",
-      "query_count": 1,
-      "queries": [
-        {
-          "query": "horse trial agreement",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 39
-        }
-      ],
-      "rank": 84,
-      "basis": [],
-      "qualifies": false,
-      "status": "not_qualified",
-      "reason": "rank 84 of 93 by impressions; landing page at 28.3 position with 7 page impressions (needs <= 15 with >= 2)"
-    },
-    {
-      "family": "horse sale contract @ /questions/free-contracts-for-selling-a-horse/",
-      "intent": "sale_contract",
-      "head_term": "horse sale contract",
-      "page": "/questions/free-contracts-for-selling-a-horse/",
-      "page_kind": "page",
-      "page_intent": "topic:questions",
-      "impressions": 1,
-      "clicks": 0,
-      "weighted_position": 47,
-      "best_position": 47,
-      "page_impressions": 3,
-      "page_position": 19.3,
-      "top_query": "horse sale contract",
-      "query_count": 1,
-      "queries": [
-        {
-          "query": "horse sale contract",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 47
-        }
-      ],
-      "rank": 85,
-      "basis": [],
-      "qualifies": false,
-      "status": "not_qualified",
-      "reason": "rank 85 of 93 by impressions; landing page at 19.3 position with 3 page impressions (needs <= 15 with >= 2)"
-    },
-    {
-      "family": "topic:questions @ /questions/buying-a-horse-contract-clauses/",
-      "intent": "topic:questions",
-      "head_term": "topic:questions",
-      "page": "/questions/buying-a-horse-contract-clauses/",
-      "page_kind": "page",
-      "page_intent": "topic:questions",
-      "impressions": 1,
-      "clicks": 0,
-      "weighted_position": 50,
-      "best_position": 50,
-      "page_impressions": 11,
-      "page_position": 21.1,
-      "top_query": "koopovereenkomst paard",
-      "query_count": 1,
-      "queries": [
-        {
-          "query": "koopovereenkomst paard",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 50
-        }
-      ],
-      "rank": 86,
-      "basis": [],
-      "qualifies": false,
-      "status": "not_qualified",
-      "reason": "rank 86 of 93 by impressions; landing page at 21.1 position with 11 page impressions (needs <= 15 with >= 2)"
-    },
-    {
-      "family": "horse sale contract @ /questions/horse-sales-agreement-with-payment-plan/",
-      "intent": "sale_contract",
-      "head_term": "horse sale contract",
-      "page": "/questions/horse-sales-agreement-with-payment-plan/",
-      "page_kind": "page",
-      "page_intent": "sale_contract",
-      "impressions": 1,
-      "clicks": 0,
-      "weighted_position": 51,
-      "best_position": 51,
-      "page_impressions": 10,
-      "page_position": 19.4,
-      "top_query": "equine sale agreements",
-      "query_count": 1,
-      "queries": [
-        {
-          "query": "equine sale agreements",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 51
-        }
-      ],
-      "rank": 87,
-      "basis": [],
-      "qualifies": false,
-      "status": "not_qualified",
-      "reason": "rank 87 of 93 by impressions; landing page at 19.4 position with 10 page impressions (needs <= 15 with >= 2)"
+      "reason": "rank 67 of 76 by impressions; landing page at 36.8 position with 8 page impressions (needs <= 15 with >= 2)"
     },
     {
       "family": "topic:hubs @ /hubs/equine-business-formation/",
@@ -3770,8 +2905,8 @@
       "clicks": 0,
       "weighted_position": 52,
       "best_position": 52,
-      "page_impressions": 66,
-      "page_position": 37.2,
+      "page_impressions": 50,
+      "page_position": 36.9,
       "top_query": "equine business",
       "query_count": 1,
       "queries": [
@@ -3782,11 +2917,42 @@
           "position": 52
         }
       ],
-      "rank": 88,
+      "rank": 68,
       "basis": [],
       "qualifies": false,
       "status": "not_qualified",
-      "reason": "rank 88 of 93 by impressions; landing page at 37.2 position with 66 page impressions (needs <= 15 with >= 2)"
+      "reason": "rank 68 of 76 by impressions; landing page at 36.9 position with 50 page impressions (needs <= 15 with >= 2)"
+    },
+    {
+      "family": "horse lease agreement @ /questions/terms-and-leasr-for-a-horse/",
+      "intent": "lease_agreement",
+      "head_term": "horse lease agreement",
+      "page": "/questions/terms-and-leasr-for-a-horse/",
+      "page_kind": "page",
+      "page_intent": "topic:questions",
+      "impressions": 1,
+      "clicks": 0,
+      "weighted_position": 55,
+      "best_position": 55,
+      "page_impressions": 5,
+      "page_position": 14.2,
+      "top_query": "horse lease agreement",
+      "query_count": 1,
+      "queries": [
+        {
+          "query": "horse lease agreement",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 55
+        }
+      ],
+      "rank": 69,
+      "basis": [
+        "ranking_page"
+      ],
+      "qualifies": true,
+      "status": "intent_mismatch",
+      "reason": "query intent lease_agreement vs page intent topic:questions; strengthening /questions/terms-and-leasr-for-a-horse/ for it would blur the page. A new page for it is a content-lane decision (the query is now measured, so the publishing freeze lets it through)."
     },
     {
       "family": "start an equestrian business @ /business/partnership-agreement-for-horse-business/",
@@ -3799,8 +2965,8 @@
       "clicks": 0,
       "weighted_position": 64,
       "best_position": 64,
-      "page_impressions": 5,
-      "page_position": 5,
+      "page_impressions": 4,
+      "page_position": 4.5,
       "top_query": "how do i create a partnership or syndicate for owning horses legally",
       "query_count": 1,
       "queries": [
@@ -3811,14 +2977,14 @@
           "position": 64
         }
       ],
-      "rank": 89,
+      "rank": 70,
       "basis": [
         "ranking_page"
       ],
       "qualifies": true,
       "status": "pending_strengthening",
       "qualified_on": "2026-12-22",
-      "reason": "qualified on 2026-12-22 (0 day(s) ago); no data/search_intelligence/strengthening.json entry yet. Allowed for 7 days, then the validator fails."
+      "reason": "qualified on 2026-12-22 (7 day(s) ago); no data/search_intelligence/strengthening.json entry yet. Allowed for 7 days, then the validator fails."
     },
     {
       "family": "start an equestrian business @ /therapeutic/how-do-i-start-an-equine-assisted-therapy-program-legally/",
@@ -3831,8 +2997,8 @@
       "clicks": 0,
       "weighted_position": 64,
       "best_position": 64,
-      "page_impressions": 13,
-      "page_position": 18.1,
+      "page_impressions": 11,
+      "page_position": 19.6,
       "top_query": "how to start an equine therapy business",
       "query_count": 1,
       "queries": [
@@ -3843,11 +3009,11 @@
           "position": 64
         }
       ],
-      "rank": 90,
+      "rank": 71,
       "basis": [],
       "qualifies": false,
       "status": "not_qualified",
-      "reason": "rank 90 of 93 by impressions; landing page at 18.1 position with 13 page impressions (needs <= 15 with >= 2)"
+      "reason": "rank 71 of 76 by impressions; landing page at 19.6 position with 11 page impressions (needs <= 15 with >= 2)"
     },
     {
       "family": "horse sale contract @ /reference/what-should-be-included-in-a-horse-sale-contract/",
@@ -3872,11 +3038,11 @@
           "position": 83
         }
       ],
-      "rank": 91,
+      "rank": 72,
       "basis": [],
       "qualifies": false,
       "status": "not_qualified",
-      "reason": "rank 91 of 93 by impressions; landing page at 83 position with 1 page impressions (needs <= 15 with >= 2)"
+      "reason": "rank 72 of 76 by impressions; landing page at 83 position with 1 page impressions (needs <= 15 with >= 2)"
     },
     {
       "family": "index @ /articles/",
@@ -3889,8 +3055,8 @@
       "clicks": 0,
       "weighted_position": 86,
       "best_position": 86,
-      "page_impressions": 8,
-      "page_position": 65.3,
+      "page_impressions": 7,
+      "page_position": 62.6,
       "top_query": "law of the horse",
       "query_count": 1,
       "queries": [
@@ -3901,11 +3067,11 @@
           "position": 86
         }
       ],
-      "rank": 92,
+      "rank": 73,
       "basis": [],
       "qualifies": false,
       "status": "not_qualified",
-      "reason": "rank 92 of 93 by impressions; landing page at 65.3 position with 8 page impressions (needs <= 15 with >= 2)"
+      "reason": "rank 73 of 76 by impressions; landing page at 62.6 position with 7 page impressions (needs <= 15 with >= 2)"
     },
     {
       "family": "horse sale contract @ /questions/horse-sale-agreement-pdf/",
@@ -3930,11 +3096,72 @@
           "position": 90
         }
       ],
-      "rank": 93,
+      "rank": 74,
       "basis": [],
       "qualifies": false,
       "status": "not_qualified",
-      "reason": "rank 93 of 93 by impressions; landing page at 90 position with 1 page impressions (needs <= 15 with >= 2)"
+      "reason": "rank 74 of 76 by impressions; landing page at 90 position with 1 page impressions (needs <= 15 with >= 2)"
+    },
+    {
+      "family": "horse sale contract @ /questions/who-pays-for-purchase-agreement/",
+      "intent": "sale_contract",
+      "head_term": "horse sale contract",
+      "page": "/questions/who-pays-for-purchase-agreement/",
+      "page_kind": "page",
+      "page_intent": "sale_contract",
+      "impressions": 1,
+      "clicks": 0,
+      "weighted_position": 95,
+      "best_position": 95,
+      "page_impressions": 2,
+      "page_position": 48,
+      "top_query": "horse sale contract lawyer",
+      "query_count": 1,
+      "queries": [
+        {
+          "query": "horse sale contract lawyer",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 95
+        }
+      ],
+      "rank": 75,
+      "basis": [],
+      "qualifies": false,
+      "status": "not_qualified",
+      "reason": "rank 75 of 76 by impressions; landing page at 48 position with 2 page impressions (needs <= 15 with >= 2)"
+    },
+    {
+      "family": "horse lease agreement @ /questions/lease-to-own-horse-contract-agreement/",
+      "intent": "lease_agreement",
+      "head_term": "horse lease agreement",
+      "page": "/questions/lease-to-own-horse-contract-agreement/",
+      "page_kind": "page",
+      "page_intent": "lease_agreement",
+      "impressions": 1,
+      "clicks": 0,
+      "weighted_position": 97,
+      "best_position": 97,
+      "page_impressions": 16,
+      "page_position": 13.9,
+      "top_query": "leasing a horse contract",
+      "query_count": 1,
+      "queries": [
+        {
+          "query": "leasing a horse contract",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 97
+        }
+      ],
+      "rank": 76,
+      "basis": [
+        "ranking_page"
+      ],
+      "qualifies": true,
+      "status": "pending_strengthening",
+      "qualified_on": "2026-12-02",
+      "reason": "qualified on 2026-12-02 (27 day(s) ago); no data/search_intelligence/strengthening.json entry yet. Allowed for 7 days, then the validator fails."
     }
   ]
 }
