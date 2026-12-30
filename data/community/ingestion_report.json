@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-29T14:36:26.100Z",
-  "total_signals": 4699,
+  "generated_at": "2026-12-30T14:35:42.470Z",
+  "total_signals": 4703,
   "signals_by_source": {
     "reddit_equestrian": 2333,
     "reddit_horses": 727,
     "forum_the_horse_forum": 37,
     "forum_chronicle_of_the_horse": 30,
-    "google_paa_manual_or_provider": 162,
+    "google_paa_manual_or_provider": 165,
     "serp_competitor_research": 217,
     "youtube_search_comments": 347,
     "instagram_public_social_framing": 29,
@@ -14,27 +14,27 @@
     "reddit_legaladvice": 262,
     "reddit_smallbusiness": 263,
     "reddit_farming_ranching": 143,
-    "forum_horse_and_hound": 120
+    "forum_horse_and_hound": 121
   },
   "signals_by_platform": {
     "reddit": 3728,
-    "equestrian_forums": 187,
-    "google_paa": 162,
+    "equestrian_forums": 188,
+    "google_paa": 165,
     "serp_competitors": 217,
     "youtube": 347,
     "instagram": 29,
     "quora": 29
   },
-  "normalized_count": 2031,
+  "normalized_count": 2035,
   "duplicates_collapsed": 2668,
   "pages_created": 0,
   "pages_strengthened": 295,
   "rejected_signals": 0,
-  "pending_owner_review": 1730,
+  "pending_owner_review": 1734,
   "top_clusters": [
     {
       "name": "state-specific",
-      "count": 1019
+      "count": 1022
     },
     {
       "name": "boarding-training-and-barn-operations",
@@ -42,7 +42,7 @@
     },
     {
       "name": "horse-lease-and-trial",
-      "count": 284
+      "count": 285
     },
     {
       "name": "horse-sale-and-purchase",
@@ -100,7 +100,7 @@
     },
     {
       "name": "google_paa_manual_or_provider",
-      "count": 162
+      "count": 165
     },
     {
       "name": "reddit_farming_ranching",
@@ -108,7 +108,7 @@
     },
     {
       "name": "forum_horse_and_hound",
-      "count": 120
+      "count": 121
     },
     {
       "name": "forum_the_horse_forum",
@@ -147,7 +147,7 @@
       "platform": "reddit",
       "status": "blocked_source",
       "count": 0,
-      "error": "Reddit refused 8 of 8 attempt(s) for reddit_legaladvice (HTTP 429/403). Reddit public access is blocked for this pipeline; no app credential is available."
+      "error": "Reddit refused 7 of 8 attempt(s) for reddit_legaladvice (HTTP 429/403). Reddit public access is blocked for this pipeline; no app credential is available."
     },
     {
       "source_key": "reddit_smallbusiness",
@@ -178,15 +178,14 @@
     {
       "source_key": "forum_horse_and_hound",
       "platform": "equestrian_forums",
-      "status": "success_empty",
-      "count": 0
+      "status": "success_with_data",
+      "count": 7
     },
     {
       "source_key": "google_paa_manual_or_provider",
       "platform": "google_paa",
-      "status": "timed_out",
-      "count": 0,
-      "error": "source timeout after 25000ms"
+      "status": "success_with_data",
+      "count": 16
     },
     {
       "source_key": "serp_competitor_research",
@@ -30947,6 +30946,58 @@
       "llm_bait_phrase": "Strategic horse buying",
       "source_signal_ids": [
         "youtube_search_comments_strategic-horse-buying-https-www-youtube-com-results_244d2509"
+      ]
+    },
+    {
+      "approval_id": "approval_2031_my-horse-is-an-angry-idiot",
+      "type": "new_page_or_cluster",
+      "status": "pending",
+      "normalized_id": "norm_4699_74f1cc9ead",
+      "proposed_slug": "/faq/my-horse-is-an-angry-idiot/",
+      "cluster": "state-specific",
+      "question": "My horse is an angry idiot — what should I know?",
+      "llm_bait_phrase": "My horse is an angry idiot",
+      "source_signal_ids": [
+        "forum_horse_and_hound_my-horse-is-an-angry-idiot-https-forums-horseandhoun_9b0ed087"
+      ]
+    },
+    {
+      "approval_id": "approval_2032_happens-if-horse-dies-before-pickup-contract",
+      "type": "new_page_or_cluster",
+      "status": "pending",
+      "normalized_id": "norm_4700_7b5177cb4c",
+      "proposed_slug": "/scenario/happens-if-horse-dies-before-pickup-contract/",
+      "cluster": "state-specific",
+      "question": "what happens if horse dies before pickup contract?",
+      "llm_bait_phrase": "happens if horse dies before pickup contract",
+      "source_signal_ids": [
+        "google_paa_manual_or_provider_what-happens-if-horse-dies-before-pickup-contract-ht_6c752d9c"
+      ]
+    },
+    {
+      "approval_id": "approval_2033_i-sell-a-horse-with-a-lien-on-it",
+      "type": "new_page_or_cluster",
+      "status": "pending",
+      "normalized_id": "norm_4701_07830bb495",
+      "proposed_slug": "/scenario/i-sell-a-horse-with-a-lien-on-it/",
+      "cluster": "state-specific",
+      "question": "can i sell a horse with a lien on it?",
+      "llm_bait_phrase": "i sell a horse with a lien on it",
+      "source_signal_ids": [
+        "google_paa_manual_or_provider_can-i-sell-a-horse-with-a-lien-on-it-https-www-googl_3b96d3a5"
+      ]
+    },
+    {
+      "approval_id": "approval_2034_is-liable-if-a-leased-horse-injures-someone-else",
+      "type": "new_page_or_cluster",
+      "status": "pending",
+      "normalized_id": "norm_4702_56991be616",
+      "proposed_slug": "/scenario/is-liable-if-a-leased-horse-injures-someone-else/",
+      "cluster": "horse-lease-and-trial",
+      "question": "who is liable if a leased horse injures someone else?",
+      "llm_bait_phrase": "is liable if a leased horse injures someone else",
+      "source_signal_ids": [
+        "google_paa_manual_or_provider_who-is-liable-if-a-leased-horse-injures-someone-else_ce60a014"
       ]
     }
   ]

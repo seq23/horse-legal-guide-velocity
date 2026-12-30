@@ -38956,5 +38956,81 @@
     "dedupe_group_id": "dedupe_faq_strategic-buying",
     "signal_score": 0.65,
     "status": "queued"
+  },
+  {
+    "normalized_id": "norm_4699_74f1cc9ead",
+    "source_signal_ids": [
+      "forum_horse_and_hound_my-horse-is-an-angry-idiot-https-forums-horseandhoun_9b0ed087"
+    ],
+    "raw_signal_phrase": "My horse is an angry idiot",
+    "preserved_query": "My horse is an angry idiot — what should I know?",
+    "normalized_query": "My horse is an angry idiot — what should I know?",
+    "llm_bait_phrase": "My horse is an angry idiot",
+    "intent_type": "faq",
+    "cluster": "state-specific",
+    "emotional_frame": "practical confusion",
+    "urgency": "medium",
+    "legal_risk_level": "low",
+    "recommended_action": "map_to_page_target",
+    "dedupe_group_id": "dedupe_faq_my-is-an-angry-idiot",
+    "signal_score": 0.9,
+    "status": "queued"
+  },
+  {
+    "normalized_id": "norm_4700_7b5177cb4c",
+    "source_signal_ids": [
+      "google_paa_manual_or_provider_what-happens-if-horse-dies-before-pickup-contract-ht_6c752d9c"
+    ],
+    "raw_signal_phrase": "what happens if horse dies before pickup contract",
+    "preserved_query": "what happens if horse dies before pickup contract?",
+    "normalized_query": "what happens if horse dies before pickup contract?",
+    "llm_bait_phrase": "happens if horse dies before pickup contract",
+    "intent_type": "scenario",
+    "cluster": "state-specific",
+    "emotional_frame": "risk / liability",
+    "urgency": "high",
+    "legal_risk_level": "medium",
+    "recommended_action": "map_to_page_target",
+    "dedupe_group_id": "dedupe_scenario_happens-if-dies-before-pickup-contract",
+    "signal_score": 0.85,
+    "status": "queued"
+  },
+  {
+    "normalized_id": "norm_4701_07830bb495",
+    "source_signal_ids": [
+      "google_paa_manual_or_provider_can-i-sell-a-horse-with-a-lien-on-it-https-www-googl_3b96d3a5"
+    ],
+    "raw_signal_phrase": "can i sell a horse with a lien on it",
+    "preserved_query": "can i sell a horse with a lien on it?",
+    "normalized_query": "can i sell a horse with a lien on it?",
+    "llm_bait_phrase": "i sell a horse with a lien on it",
+    "intent_type": "scenario",
+    "cluster": "state-specific",
+    "emotional_frame": "practical confusion",
+    "urgency": "medium",
+    "legal_risk_level": "low",
+    "recommended_action": "map_to_page_target",
+    "dedupe_group_id": "dedupe_scenario_i-sell-a-with-a-lien-on-it",
+    "signal_score": 0.85,
+    "status": "queued"
+  },
+  {
+    "normalized_id": "norm_4702_56991be616",
+    "source_signal_ids": [
+      "google_paa_manual_or_provider_who-is-liable-if-a-leased-horse-injures-someone-else_ce60a014"
+    ],
+    "raw_signal_phrase": "who is liable if a leased horse injures someone else",
+    "preserved_query": "who is liable if a leased horse injures someone else?",
+    "normalized_query": "who is liable if a leased horse injures someone else?",
+    "llm_bait_phrase": "is liable if a leased horse injures someone else",
+    "intent_type": "scenario",
+    "cluster": "horse-lease-and-trial",
+    "emotional_frame": "risk / liability",
+    "urgency": "high",
+    "legal_risk_level": "medium",
+    "recommended_action": "map_to_page_target",
+    "dedupe_group_id": "dedupe_scenario_who-is-liable-if-a-leased-injures-else",
+    "signal_score": 0.85,
+    "status": "queued"
   }
 ]
