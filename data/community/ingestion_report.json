@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-31T14:36:33.228Z",
-  "total_signals": 4709,
+  "generated_at": "2027-01-01T14:39:21.752Z",
+  "total_signals": 4712,
   "signals_by_source": {
     "reddit_equestrian": 2333,
     "reddit_horses": 727,
     "forum_the_horse_forum": 37,
     "forum_chronicle_of_the_horse": 30,
-    "google_paa_manual_or_provider": 171,
+    "google_paa_manual_or_provider": 173,
     "serp_competitor_research": 217,
-    "youtube_search_comments": 347,
+    "youtube_search_comments": 348,
     "instagram_public_social_framing": 29,
     "quora_question_patterns": 29,
     "reddit_legaladvice": 262,
@@ -19,18 +19,18 @@
   "signals_by_platform": {
     "reddit": 3728,
     "equestrian_forums": 188,
-    "google_paa": 171,
+    "google_paa": 173,
     "serp_competitors": 217,
-    "youtube": 347,
+    "youtube": 348,
     "instagram": 29,
     "quora": 29
   },
-  "normalized_count": 2041,
-  "duplicates_collapsed": 2668,
+  "normalized_count": 2043,
+  "duplicates_collapsed": 2669,
   "pages_created": 0,
   "pages_strengthened": 298,
   "rejected_signals": 0,
-  "pending_owner_review": 1737,
+  "pending_owner_review": 1739,
   "top_clusters": [
     {
       "name": "state-specific",
@@ -42,7 +42,7 @@
     },
     {
       "name": "horse-lease-and-trial",
-      "count": 288
+      "count": 290
     },
     {
       "name": "horse-sale-and-purchase",
@@ -84,7 +84,7 @@
     },
     {
       "name": "youtube_search_comments",
-      "count": 347
+      "count": 348
     },
     {
       "name": "reddit_smallbusiness",
@@ -100,7 +100,7 @@
     },
     {
       "name": "google_paa_manual_or_provider",
-      "count": 171
+      "count": 173
     },
     {
       "name": "reddit_farming_ranching",
@@ -154,7 +154,7 @@
       "platform": "reddit",
       "status": "blocked_source",
       "count": 0,
-      "error": "Reddit refused 7 of 8 attempt(s) for reddit_smallbusiness (HTTP 429/403). Reddit public access is blocked for this pipeline; no app credential is available."
+      "error": "Reddit refused 8 of 8 attempt(s) for reddit_smallbusiness (HTTP 429/403). Reddit public access is blocked for this pipeline; no app credential is available."
     },
     {
       "source_key": "reddit_farming_ranching",
@@ -178,14 +178,14 @@
     {
       "source_key": "forum_horse_and_hound",
       "platform": "equestrian_forums",
-      "status": "success_with_data",
-      "count": 6
+      "status": "success_empty",
+      "count": 0
     },
     {
       "source_key": "google_paa_manual_or_provider",
       "platform": "google_paa",
       "status": "success_with_data",
-      "count": 15
+      "count": 16
     },
     {
       "source_key": "serp_competitor_research",
@@ -31116,6 +31116,32 @@
       "llm_bait_phrase": "is a full lease vs partial lease legally",
       "source_signal_ids": [
         "google_paa_manual_or_provider_what-is-a-full-lease-vs-partial-lease-legally-https-_cb591c82"
+      ]
+    },
+    {
+      "approval_id": "approval_2041_happens-if-a-leased-horse-dies-or-becomes-permanen",
+      "type": "new_page_or_cluster",
+      "status": "pending",
+      "normalized_id": "norm_4709_92c94be07d",
+      "proposed_slug": "/scenario/happens-if-a-leased-horse-dies-or-becomes-permanently-lame/",
+      "cluster": "horse-lease-and-trial",
+      "question": "What happens if a leased horse dies or becomes permanently lame?",
+      "llm_bait_phrase": "happens if a leased horse dies or becomes permanently lame",
+      "source_signal_ids": [
+        "google_paa_manual_or_provider_what-happens-if-a-leased-horse-dies-or-becomes-perma_51c0b781"
+      ]
+    },
+    {
+      "approval_id": "approval_2042_i-need-insurance-for-a-leased-horse",
+      "type": "new_page_or_cluster",
+      "status": "pending",
+      "normalized_id": "norm_4710_bc833297d8",
+      "proposed_slug": "/faq/i-need-insurance-for-a-leased-horse/",
+      "cluster": "horse-lease-and-trial",
+      "question": "Do I need insurance for a leased horse?",
+      "llm_bait_phrase": "I need insurance for a leased horse",
+      "source_signal_ids": [
+        "google_paa_manual_or_provider_do-i-need-insurance-for-a-leased-horse-https-www-goo_4c55d452"
       ]
     }
   ]

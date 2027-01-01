@@ -51099,6 +51099,57 @@
     "reason": "No existing page answers this question; queued as a new page for owner review."
   },
   {
+    "queue_id": "queue_2041_happens-if-a-leased-horse-dies-or-becomes-permanently-lame",
+    "normalized_id": "norm_4709_92c94be07d",
+    "action": "hold_for_owner_review",
+    "source_signal_ids": [
+      "google_paa_manual_or_provider_what-happens-if-a-leased-horse-dies-or-becomes-perma_51c0b781"
+    ],
+    "preserved_query": "What happens if a leased horse dies or becomes permanently lame?",
+    "normalized_query": "What happens if a leased horse dies or becomes permanently lame?",
+    "llm_bait_phrase": "happens if a leased horse dies or becomes permanently lame",
+    "cluster": "horse-lease-and-trial",
+    "intent_type": "scenario",
+    "signal_score": 0.85,
+    "match_evidence": {
+      "best_page": "/faq/what-happens-if-a-horse-becomes-lame-after-sale/",
+      "shared_terms": [
+        "becom",
+        "lame"
+      ],
+      "question_coverage": 0.392,
+      "page_coverage": 0.789
+    },
+    "mapped_slug": "/scenario/happens-if-a-leased-horse-dies-or-becomes-permanently-lame/",
+    "status": "pending_owner_review",
+    "reason": "No existing page answers this question; queued as a new page for owner review."
+  },
+  {
+    "queue_id": "queue_2042_i-need-insurance-for-a-leased-horse",
+    "normalized_id": "norm_4710_bc833297d8",
+    "action": "hold_for_owner_review",
+    "source_signal_ids": [
+      "google_paa_manual_or_provider_do-i-need-insurance-for-a-leased-horse-https-www-goo_4c55d452"
+    ],
+    "preserved_query": "Do I need insurance for a leased horse?",
+    "normalized_query": "Do I need insurance for a leased horse?",
+    "llm_bait_phrase": "I need insurance for a leased horse",
+    "cluster": "horse-lease-and-trial",
+    "intent_type": "faq",
+    "signal_score": 0.85,
+    "match_evidence": {
+      "best_page": "/leases/what-happens-if-a-leased-horse-is-injured/",
+      "shared_terms": [
+        "leas"
+      ],
+      "question_coverage": 0.564,
+      "page_coverage": 0.548
+    },
+    "mapped_slug": "/faq/i-need-insurance-for-a-leased-horse/",
+    "status": "pending_owner_review",
+    "reason": "No existing page answers this question; queued as a new page for owner review."
+  },
+  {
     "queue_id": "queue_requeued_horse-lease-agreement",
     "requeued_id": "requeued_horse-lease-agreement",
     "action": "hold_for_owner_review",
