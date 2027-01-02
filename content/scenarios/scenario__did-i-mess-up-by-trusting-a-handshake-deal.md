@@ -12,13 +12,6 @@ People in the horse world often rely on trust, custom, or an online template and
 ## How this usually plays out
 In real life, these situations usually turn on the paper trail, what was disclosed, what was promised, what each side understood, and whether the people involved were acting personally or through a business entity. A good document does not eliminate all conflict, but it usually makes the conflict easier to understand and contain.
 
-## What to gather first
-- Any exact documents or messages about the deal
-- What was disclosed about the horse
-- What was promised, and by whom
-- What each side understood the terms to be
-- Whether each person was acting personally or through a business entity
-
 ## Where this can go wrong
 The biggest problems tend to show up when the parties leave out key terms, move too fast, use vague language, skip state-specific warnings, or assume that insurance, a waiver, an LLC, or a handshake solves every risk. It usually does not.
 
